@@ -100,13 +100,18 @@ def make_fig1_architecture(lat_geo):
 
     s1_items = [
         r"$\bullet$ $500 \to 250\,$Hz One-Way Stateful SOS Filter",
-        r"$\bullet$ Physical Fault Screen: Flatline / Bridge / Loose",
-        r"$\bullet$ Sensor-Space Neighbor Interpolation + CAR",
-        r"$\bullet$ Task-Free Pre-Session Rest (0 Target Labels):",
-        r"   Individual Alpha $\mathrm{IAF}_s$ & Resting Mean $\bar{\mathbf{S}}^{\mathrm{rest}}$",
+        r"$\bullet$ Physical Fault Screen + Neighbor Interp. + CAR",
+        r"$\bullet$ 30–60 s Quiet Rest (0 Labeled Trials):",
+        r"   Session Origin ($\mathrm{IAF}_s,\;\mu^{\mathrm{rest}},\;\bar{\mathbf{S}}^{\mathrm{rest}} \mapsto \mathbf{I}$)",
     ]
     for i, txt in enumerate(s1_items):
-        ax.text(2.1, 22.3 - i * 3.15, txt, ha="left", va="top", fontsize=7.7, color="#1E293B", zorder=4)
+        ax.text(2.1, 22.8 - i * 3.0, txt, ha="left", va="top", fontsize=7.5, color="#1E293B", zorder=4)
+
+    # Task-Free Direct Execution pill badge inside Stage 1
+    ax.add_patch(FancyBboxPatch((2.2, 7.1), 24.8, 3.3, boxstyle="round,pad=0.12,rounding_size=0.55",
+                                facecolor="#DBEAFE", edgecolor="#2B4C7E", lw=0.9, zorder=3))
+    ax.text(14.6, 8.75, r"Task-Free Calibration $\to$ Direct Task Execution", ha="center", va="center",
+            fontsize=7.3, fontweight="bold", color="#1E3A8A", zorder=4)
 
     # =========================================================================
     # STAGE 2a: Fast Central Branch (4 s) -- Exact SL+(d) Scale-Shape Split

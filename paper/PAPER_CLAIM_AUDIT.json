@@ -6,9 +6,9 @@
   "audited_input_hashes": {
     "main.tex": "sha256:c7d14bbe8bd7515c4317f5d85b293486ec3a2637cfc9fd2db50ee8a42be5feed",
     "sec/0_abstract.tex": "sha256:d7269c4cc0c34a652f618d51f4b645730d71bf1277af3b02adaa393ee947b0ae",
-    "sec/1_intro.tex": "sha256:6b62cff9706537efb46f0d033641def32b366cfcc7de5f1f45ec0a8f19a79f86",
+    "sec/1_intro.tex": "sha256:ff3bd3dc3fe88d381da3c7faa36950cba9511a854fe4441d3771383617a3388b",
     "sec/2_related.tex": "sha256:f851d78300f4cb05e78c2f17c781bb4eeff098c8667b1e53e7fba83df3e5641d",
-    "sec/3_method.tex": "sha256:7a5c5bb37fe030d41631bf78170edf62ac3e185b79c712267c286dea3914abe6",
+    "sec/3_method.tex": "sha256:72700d7e4d02ab7818b4d58e294e59164ef5d74c17e49cb13fa8db6d3d0fb905",
     "sec/4_experiments.tex": "sha256:4595828f30a9d16d1e48b345a0ffff5fb89c9ba77309aae22f9b9e58c5e60e42",
     "sec/5_conclusion.tex": "sha256:48cba457d95f33d9623f153515e2b2525126b1fbf98f7c86612c21761f6315d5",
     "C:/Users/39335/Desktop/\u7814\u7a76\u751f/\u8bfe\u7a0b/\u4fe1\u606f\u641c\u7d22\u4e0e\u4eba\u5de5\u667a\u80fd/\u671f\u672b\u4f5c\u4e1aARIS/ARIS-EEG-SpatialDecoding/results/latency_and_geometry_check.json": "sha256:d9e635cc9344b864e7ed23cd3bbac1b00b6430d3e6a9c226229ae0b5373d4768",

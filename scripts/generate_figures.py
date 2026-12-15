@@ -16,8 +16,9 @@ FIG_DIR = os.path.join(PROJ, "paper", "figures")
 os.makedirs(FIG_DIR, exist_ok=True)
 
 plt.rcParams.update({
-    "font.family": "sans-serif",
-    "font.sans-serif": ["Arial", "DejaVu Sans"],
+    "font.family": "serif",
+    "font.serif": ["Times New Roman", "DejaVu Serif"],
+    "mathtext.fontset": "stix",
     "font.size": 8.5,
     "axes.titlesize": 9.5,
     "axes.labelsize": 8.5,

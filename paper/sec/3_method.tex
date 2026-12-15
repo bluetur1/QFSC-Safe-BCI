@@ -6,9 +6,9 @@ Let $\mathbf{X}_t \in \mathbb{R}^{C \times L}$ denote a trailing $4\text{ s}$ EE
 \subsection{Stateful Causal Preprocessing and Biophysical SQI}
 \label{sec:sqi}
 
-To ensure offline-trained parameters deploy identically online without future-sample leakage, all filtering uses one-way stateful second-order-section (SOS) Butterworth filters initialized at $x[0]$ (\texttt{sosfilt\_zi}$\cdot x[0]$) to prevent startup transients: anti-aliased $500\to 250\text{ Hz}$ decimation ($95\text{ Hz}$ low-pass) followed by $1\text{--}40\text{ Hz}$ 4th-order EEG bandpass and $5\text{--}25\text{ Hz}$ 3rd-order ECG bandpass.
+To ensure offline-trained parameters deploy identically online without future-sample leakage, all filtering uses one-way stateful second-order-section (SOS) Butterworth filters initialized at $x[0]$ (sosfilt\_zi$\cdot x[0]$) to prevent startup transients: anti-aliased $500\to 250\text{ Hz}$ decimation ($95\text{ Hz}$ low-pass) followed by $1\text{--}40\text{ Hz}$ 4th-order EEG bandpass and $5\text{--}25\text{ Hz}$ 3rd-order ECG bandpass.
 
-Within each window $\mathbf{X}_t$, channels are screened for three physical faults: dead/saturated flatlines ($\sigma_c < 0.5\,\mu\text{V}$), nearest-neighbor conductive-gel bridging ($\sigma_{c_i-c_j} < 0.5\,\mu\text{V}$), and loose-contact noise ($\sigma_c > 110\,\mu\text{V}$). Rather than zero-filling bad rows (which collapses covariance rank and smears artifacts under matrix whitening), masked channels are reconstructed in sensor space via inverse-distance-squared neighbor interpolation over standard 2D scalp coordinates before computing valid-channel Common Average Reference (\texttt{CAR}).
+Within each window $\mathbf{X}_t$, channels are screened for three physical faults: dead/saturated flatlines ($\sigma_c < 0.5\,\mu\text{V}$), nearest-neighbor conductive-gel bridging ($\sigma_{c_i-c_j} < 0.5\,\mu\text{V}$), and loose-contact noise ($\sigma_c > 110\,\mu\text{V}$). Rather than zero-filling bad rows (which collapses covariance rank and smears artifacts under matrix whitening), masked channels are reconstructed in sensor space via inverse-distance-squared neighbor interpolation over standard 2D scalp coordinates before computing valid-channel Common Average Reference (CAR).
 
 To guard against frustration-induced jaw clenching and blinking, we compute a unified EEG signal quality index $q_{\text{eeg}}(t) \in [0.01, 1]$ combining valid-channel ratio $f_{\text{valid}}$, bipolar EOG/frontopolar excursion $A_{\text{EOG}}$, and fronto-temporal high-frequency EMG ratio $R_{\text{EMG}} = P_{24\text{--}40\text{ Hz}} / P_{4\text{--}14\text{ Hz}}$~\cite{goncharova2003emg}:
 \begin{equation}
@@ -18,7 +18,7 @@ To guard against frustration-induced jaw clenching and blinking, we compute a un
 \end{aligned}
 \label{eq:q_eeg}
 \end{equation}
-where $[u]_+ = \max(0, u)$. On the cardiac stream, skewness-aligned signed R-peak detection ($300\text{ ms}$ refractory period) followed by Lipponen-style ectopic/missed-beat rejection~\cite{lipponen2019hrv} yields valid normal-to-normal (\texttt{NN}) intervals and cardiac quality $q_{\text{ecg}}(t) \in [0, 1]$ (with $q_{\text{ecg}}(t)\equiv 0$ whenever ECG is absent or dropped out).
+where $[u]_+ = \max(0, u)$. On the cardiac stream, skewness-aligned signed R-peak detection ($300\text{ ms}$ refractory period) followed by Lipponen-style ectopic/missed-beat rejection~\cite{lipponen2019hrv} yields valid normal-to-normal (NN) intervals and cardiac quality $q_{\text{ecg}}(t) \in [0, 1]$ (with $q_{\text{ecg}}(t)\equiv 0$ whenever ECG is absent or dropped out).
 
 \subsection{Resting-Anchored Scale--Shape Alignment on \texorpdfstring{$\mathcal{S}_{++}^d = \mathbb{R}_{>0} \times SL^+(d)$}{S++^d = R+ x SL+(d)}}
 \label{sec:geometry}
@@ -27,9 +27,11 @@ From $\mathbf{X}_{\text{rest}}$, we estimate the Individual Alpha Frequency ($\t
 
 Under the Affine-Invariant Riemannian Metric (AIRM), $\mathcal{S}_{++}^d$ splits isometrically into the orthogonal product $\mathbb{R}_{>0}\times SL^+(d)$~\cite{paindaveine2008shape,sabbagh2020spd}, where $SL^+(d)=\{\mathbf{S}\in\mathcal{S}_{++}^d:\det(\mathbf{S})=1\}$ is the special positive-definite shape manifold:
 \begin{equation}
-  s_{t,b} = \frac{1}{d}\log\det(\mathbf{C}_{t,b}), \qquad
-  \mathbf{S}_{t,b} = \exp(-s_{t,b})\,\mathbf{C}_{t,b} \in SL^+(d).
-  \label{eq:sl_decomp}
+\begin{aligned}
+  s_{t,b} &= \frac{1}{d}\log\det(\mathbf{C}_{t,b}), \\
+  \mathbf{S}_{t,b} &= \exp(-s_{t,b})\,\mathbf{C}_{t,b} \in SL^+(d).
+\end{aligned}
+\label{eq:sl_decomp}
 \end{equation}
 From resting windows, we compute the resting log-volume statistics $(\mu_{s,b}^{\text{rest}},\sigma_{s,b}^{\text{rest}})$ and the Riemannian Karcher geometric mean $\bar{\mathbf{S}}_{s,b}^{\text{rest}}\in SL^+(d)$ via iterative traceless tangent updates. Each task window is then represented by its resting-standardized isotropic energy $z_{t,b}^{\text{scale}} = (s_{t,b}-\mu_{s,b}^{\text{rest}})/\sigma_{s,b}^{\text{rest}}$ concatenated with its aligned spatial shape tangent vector $\mathbf{v}_{t,b}^{\text{shape}} = \vech\big(\log\tilde{\mathbf{S}}_{t,b}\big)$, where $\tilde{\mathbf{S}}_{t,b} = (\bar{\mathbf{S}}_{s,b}^{\text{rest}})^{-1/2}\,\mathbf{S}_{t,b}\,(\bar{\mathbf{S}}_{s,b}^{\text{rest}})^{-1/2}$.
 
@@ -45,9 +47,9 @@ In contrast, whitening unit-trace matrices $\hat{\mathbf{C}} = \frac{d}{\tr(\mat
 \subsection{Fast--Slow Brain--Heart Coupling and Biophysical SQI-Gated Dirichlet Fusion}
 \label{sec:fusion}
 
-Over the $10\text{ s}$ fast cardiac and $16\text{ s}$ slow trailing buffers, we compute resting-standardized heart-rate step $z_{\text{HR}}(t)$ and vagal withdrawal $\Delta_{\text{vagal}}(t) = -(\ln\text{RMSSD}_t - \ln\text{RMSSD}_{\text{rest}})$. To capture brain--heart interactions~\cite{candiarivera2022pnas,candiarivera2026rbme} without volume-conducted cardiac field artifacts (\texttt{CFA}), we regress the $250\text{ Hz}$ ECG trace out of frontocentral (\texttt{Fz}/\texttt{Cz}) EEG over the $16\text{ s}$ buffer and extract the post-R-peak $[+200,+500]\text{ ms}$ Heartbeat-Evoked Potential amplitude $\text{HEP}_t$, alongside the multiplicative Brain--Heart Coupling index $\text{BHC}_t = z_{\text{front-}\theta/\alpha}(t)\cdot \frac{1}{2}(z_{\text{HR}}(t)+\Delta_{\text{vagal}}(t))$, forming $\mathbf{x}_t^{\text{slow}} = [z_{\text{HR}}, \Delta_{\text{vagal}}, \text{BHC}, \text{HEP}]^\top$. Separately, posterior $(\theta+\alpha)/\beta$ log-ratio tracks slow time-on-task drift.
+Over the $10\text{ s}$ fast cardiac and $16\text{ s}$ slow trailing buffers, we compute resting-standardized heart-rate step $z_{\text{HR}}(t)$ and vagal withdrawal $\Delta_{\text{vagal}}(t) = -(\ln\text{RMSSD}_t - \ln\text{RMSSD}_{\text{rest}})$. To capture brain--heart interactions~\cite{candiarivera2022pnas,candiarivera2026rbme} without volume-conducted cardiac field artifacts (CFA), we regress the $250\text{ Hz}$ ECG trace out of frontocentral (Fz/Cz) EEG over the $16\text{ s}$ buffer and extract the post-R-peak $[+200,+500]\text{ ms}$ Heartbeat-Evoked Potential amplitude $\text{HEP}_t$, alongside the multiplicative Brain--Heart Coupling index $\text{BHC}_t = z_{\text{front-}\theta/\alpha}(t)\cdot \frac{1}{2}(z_{\text{HR}}(t)+\Delta_{\text{vagal}}(t))$, forming $\mathbf{x}_t^{\text{slow}} = [z_{\text{HR}}, \Delta_{\text{vagal}}, \text{BHC}, \text{HEP}]^\top$. Separately, posterior $(\theta+\alpha)/\beta$ log-ratio tracks slow time-on-task drift.
 
-Each branch $m\in\{\text{fast},\text{slow}\}$ fits an $\ell_2$-regularized linear head yielding class logits $\boldsymbol{\ell}_m(t)\in\mathbb{R}^K$. To prevent modality-greedy collapse~\cite{ding2025greedy} without touching target labels, we learn source reliability priors $\alpha_m > 0$ strictly via 5-fold subject-grouped cross-validation (\texttt{GroupKFold}) on source subjects using inverse out-of-fold Brier score. At inference, physical $\text{SQI}$ multiplicatively gates Dirichlet Subjective-Logic evidence~\cite{han2023trusted}:
+Each branch $m\in\{\text{fast},\text{slow}\}$ fits an $\ell_2$-regularized linear head yielding class logits $\boldsymbol{\ell}_m(t)\in\mathbb{R}^K$. To prevent modality-greedy collapse~\cite{ding2025greedy} without touching target labels, we learn source reliability priors $\alpha_m > 0$ strictly via 5-fold subject-grouped cross-validation (GroupKFold) on source subjects using inverse out-of-fold Brier score. At inference, physical $\text{SQI}$ multiplicatively gates Dirichlet Subjective-Logic evidence~\cite{han2023trusted}:
 \begin{equation}
 \begin{aligned}
   \mathbf{e}_m(t) &= \alpha_m\,\frac{[q_m(t)-\tau_m]_+}{1-\tau_m}\,\operatorname{softplus}\!\left(\frac{\boldsymbol{\ell}_m(t)}{T}\right), \\
@@ -55,17 +57,24 @@ Each branch $m\in\{\text{fast},\text{slow}\}$ fits an $\ell_2$-regularized linea
 \end{aligned}
 \label{eq:sqi_dirichlet}
 \end{equation}
-When a sensor degrades ($q_m(t)\le\tau_m$, or $q_{\text{ecg}}\equiv 0$ when ECG is absent), $\mathbf{e}_m(t)\to\mathbf{0}$ and its epistemic uncertainty $u_m(t)\to 1$, so reduced Dempster--Shafer combination~\cite{han2023trusted} transfers full decision authority to the surviving clean stream automatically. We also evaluate a linear confidence-margin variant (\texttt{QFSC-LinearMargin-SQI}) with $w_m(t)\propto \alpha_m[q_m(t)-\tau_m]_+\max_k \hat{p}_{m,k}(t)$ to expose the accuracy--calibration Pareto frontier.
+When a sensor degrades ($q_m(t)\le\tau_m$, or $q_{\text{ecg}}\equiv 0$ when ECG is absent), $\mathbf{e}_m(t)\to\mathbf{0}$ and its epistemic uncertainty $u_m(t)\to 1$, so reduced Dempster--Shafer combination~\cite{han2023trusted} transfers full decision authority to the surviving clean stream automatically. We also evaluate a linear confidence-margin variant (QFSC-LinearMargin-SQI) with $w_m(t)\propto \alpha_m[q_m(t)-\tau_m]_+\max_k \hat{p}_{m,k}(t)$ to expose the accuracy--calibration Pareto frontier.
 
 \subsection{Delay- and Uncertainty-Aware Safe Closed-Loop Control}
 \label{sec:closedloop}
 
-For downstream closed-loop adaptation across a $5\times 5$ Spatial $\times$ Temporal difficulty grid ($|\mathcal{A}|=6$: \texttt{HOLD}, \texttt{SPATIAL\_UP/DOWN}, \texttt{TEMPORAL\_UP/DOWN}, \texttt{PROTECT\_REST}), we construct a 13-D lag- and quality-augmented state $\mathbf{s}_k = [\hat{L}_k,\Delta\hat{L}_k,\hat{F}_k,\Delta\hat{F}_k,\text{Acc}_{2,k},\tilde{\text{RT}}_{2,k},d^{\text{sp}}_k,d^{\text{tp}}_k,\Delta k_{\text{last}},a_{k-1},q_{\text{eeg},k},q_{\text{ecg},k},Q_k]^\top$. We train a lightweight 2-layer MLP Q-network offline on source-subject trajectories via Uncertainty-Penalized Conservative Q-Learning (\texttt{CQL}~\cite{kumar2020cql}) whose conservatism scales inversely with global signal quality $Q_k$:
+For downstream closed-loop adaptation across a $5\times 5$ Spatial $\times$ Temporal difficulty grid ($|\mathcal{A}|=6$: \textsc{hold}, \textsc{spatial\_up/down}, \textsc{temporal\_up/down}, \textsc{protect\_rest}), we construct a 13-D lag- and quality-augmented state vector:
+\begin{equation*}
+\begin{aligned}
+  \mathbf{s}_k = \big[&\hat{L}_k,\;\Delta\hat{L}_k,\;\hat{F}_k,\;\Delta\hat{F}_k,\;\mathrm{Acc}_{2,k},\;\tilde{\mathrm{RT}}_{2,k}, \\
+  &d^{\text{sp}}_k,\;d^{\text{tp}}_k,\;\Delta k_{\text{last}},\;a_{k-1},\;q_{\text{eeg},k},\;q_{\text{ecg},k},\;Q_k\big]^\top.
+\end{aligned}
+\end{equation*}
+We train a lightweight 2-layer MLP Q-network offline on source-subject trajectories via Uncertainty-Penalized Conservative Q-Learning (CQL~\cite{kumar2020cql}) whose conservatism scales inversely with global signal quality $Q_k$:
 \begin{equation}
 \begin{aligned}
-  \mathcal{L}(\theta) =\;& \mathbb{E}_{\mathcal{D}}\!\left[\frac{\alpha_{\text{cql}}}{Q_k+\epsilon_0}\!\left(\log\!\sum_{a\in\mathcal{A}} e^{\hat{Q}_\theta(\mathbf{s}_k,a)} - \hat{Q}_\theta(\mathbf{s}_k,a_k)\right)\right] \\
-  &+ \frac{1}{2}\mathcal{L}_{\text{Bellman}}(\theta).
+  \mathcal{L}(\theta) =\;& \mathbb{E}_{\mathcal{D}}\!\Big[\tfrac{\alpha_{\text{cql}}}{Q_k+\epsilon_0}\big(\log\!\textstyle\sum_{a\in\mathcal{A}} e^{\hat{Q}_\theta(\mathbf{s}_k,a)} - \hat{Q}_\theta(\mathbf{s}_k,a_k)\big)\Big] \\
+  &+ \tfrac{1}{2}\,\mathcal{L}_{\text{Bellman}}(\theta).
 \end{aligned}
 \label{eq:cql}
 \end{equation}
-Every raw policy action $a_k^{\text{raw}} = \argmax_a \hat{Q}_\theta(\mathbf{s}_k,a)$ passes through a \textbf{3-Lock Deterministic Safety Shield}: \textbf{Lock 1} enforces a 2-trial cooldown ($\Delta k_{\text{last}}<2\Rightarrow\texttt{HOLD}$); \textbf{Lock 2} blocks escalations and triggers \texttt{PROTECT\_REST} when $\hat{F}_k>0.66$; \textbf{Lock 3} blocks all escalations when $Q_k<0.52$ (low-$\text{SQI}$ artifact fuse).
+Every raw policy action $a_k^{\text{raw}} = \argmax_a \hat{Q}_\theta(\mathbf{s}_k,a)$ passes through a \textbf{3-Lock Deterministic Safety Shield}: \textbf{Lock 1} enforces a 2-trial cooldown ($\Delta k_{\text{last}}<2\Rightarrow\textsc{hold}$); \textbf{Lock 2} blocks escalations and triggers \textsc{protect\_rest} when $\hat{F}_k>0.66$; \textbf{Lock 3} blocks all escalations when $Q_k<0.52$ (low-$\text{SQI}$ artifact fuse).

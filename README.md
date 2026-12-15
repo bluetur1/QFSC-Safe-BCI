@@ -1,4 +1,4 @@
-# QFSC-Safe: Scale–Shape Resting Alignment and Biophysical Signal-Quality-Gated Fast–Slow Coupling for Safe Closed-Loop Cognitive State Decoding
+# QFSC-Safe: Scale–Shape Resting Alignment and Biophysical Signal-Quality-Gated Fast–Slow Fusion for Calibration-Free Cognitive State Decoding
 
 [![CVPR 2026 Format](https://img.shields.io/badge/Manuscript-CVPR%202026%20LaTeX-blue)](paper/main.pdf)
 [![ARIS Workflow](https://img.shields.io/badge/Research%20Pipeline-ARIS%20Audited-0B6E4F)](NARRATIVE_REPORT.md)
@@ -10,11 +10,10 @@ Official implementation, reproducible benchmarks, compiled **CVPR 2026** manuscr
 
 ## Overview
 
-**QFSC-Safe** addresses three coupled failure modes of calibration-free multimodal cognitive state decoding and neuroadaptive control in sustained spatial visual computing:
+**QFSC-Safe** resolves two coupled failure modes of calibration-free multimodal cognitive state decoding from non-invasive EEG and cardiac signals:
 
 1. **Exact $SL^+(d)$ Scale–Shape Resting Alignment (`src/geometry_and_coupling.py`)**: Decomposes sub-band EEG spatial covariances on the orthogonal Riemannian product $\mathcal{S}_{++}^d = \mathbb{R}_{>0} \times SL^+(d)$, guaranteeing exact determinant-one closure ($|\log\det| \le 1.60\times 10^{-14}$ vs.\ $10.94$ unit-trace congruence drift) under task-free resting whitening.
-2. **Biophysical SQI-Gated Fast–Slow Dirichlet Fusion (`src/preprocessing.py`, `src/models.py`)**: Combines causal stateful SOS filtering, physical bad-channel interpolation, fronto-temporal $24\text{--}40\text{ Hz}$ EMG/EOG quality indices, and Lipponen cardiac quality with source-cross-validated (`GroupKFold`) reliability priors inside a Dirichlet Subjective-Logic fusion head (automatically zeroing missing peripheral streams via $q_{\text{ecg}} \equiv 0$).
-3. **Delay- & Uncertainty-Aware Safe Closed-Loop Control (`src/closed_loop.py`)**: Pairs Uncertainty-Penalized Offline Conservative Q-Learning (`CQL`) with a **3-Lock Deterministic Safety Shield** (2-trial cooldown, fatigue protection, low-SQI EMG escalation fuse).
+2. **Biophysical SQI-Gated Fast–Slow Dirichlet Fusion (`src/preprocessing.py`, `src/models.py`)**: Combines causal stateful SOS filtering, physical bad-channel interpolation, fronto-temporal $24\text{--}40\text{ Hz}$ EMG/EOG quality indices, and Lipponen cardiac quality with source-cross-validated (`GroupKFold`) reliability priors inside a Dirichlet Subjective-Logic fusion head—defeating broadband surface-EMG overconfidence and automatically zeroing absent peripheral streams ($q_{\text{ecg}} \equiv 0$).
 
 ---
 

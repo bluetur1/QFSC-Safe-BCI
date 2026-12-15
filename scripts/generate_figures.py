@@ -46,81 +46,74 @@ def load_json(name):
 
 
 def make_fig1_architecture(lat_geo):
-    """Publication-grade CVPR architecture diagram with embedded signal/manifold visuals & feedback loop."""
-    from matplotlib.patches import Circle, Polygon, FancyArrowPatch
+    """Focused 3-stage CVPR architecture diagram for QFSC-Safe causal multimodal decoding."""
+    from matplotlib.patches import FancyArrowPatch
 
-    fig, ax = plt.subplots(figsize=(11.4, 4.15))
+    fig, ax = plt.subplots(figsize=(11.2, 3.85))
     ax.set_xlim(0, 100)
-    ax.set_ylim(0, 42)
+    ax.set_ylim(0, 39)
     ax.axis("off")
 
-    def card(x, y, w, h, title, header_fc, body_fc, ec, lw=1.1):
-        # Soft drop shadow
-        sh = FancyBboxPatch((x + 0.35, y - 0.38), w, h, boxstyle="round,pad=0.25,rounding_size=0.9",
+    def card(x, y, w, h, title, header_fc, body_fc, ec, lw=1.15):
+        sh = FancyBboxPatch((x + 0.38, y - 0.38), w, h, boxstyle="round,pad=0.25,rounding_size=0.95",
                             facecolor="#CBD5E1", edgecolor="none", alpha=0.45, zorder=1)
         ax.add_patch(sh)
-        # Main card body
-        body = FancyBboxPatch((x, y), w, h, boxstyle="round,pad=0.25,rounding_size=0.9",
+        body = FancyBboxPatch((x, y), w, h, boxstyle="round,pad=0.25,rounding_size=0.95",
                               facecolor=body_fc, edgecolor=ec, linewidth=lw, zorder=2)
         ax.add_patch(body)
-        # Colored header strip
-        hh = 3.7
-        hdr = FancyBboxPatch((x, y + h - hh), w, hh, boxstyle="round,pad=0.25,rounding_size=0.9",
+        hh = 3.8
+        hdr = FancyBboxPatch((x, y + h - hh), w, hh, boxstyle="round,pad=0.25,rounding_size=0.95",
                              facecolor=header_fc, edgecolor=ec, linewidth=lw, zorder=3)
         ax.add_patch(hdr)
-        # Flatten bottom corners of header strip cleanly
         ax.add_patch(plt.Rectangle((x - 0.2, y + h - hh - 0.2), w + 0.4, 1.3, facecolor=header_fc, edgecolor="none", zorder=3))
-        ax.plot([x - 0.2, x + w + 0.2], [y + h - hh - 0.2, y + h - hh - 0.2], color=ec, lw=0.75, zorder=4)
+        ax.plot([x - 0.2, x + w + 0.2], [y + h - hh - 0.2, y + h - hh - 0.2], color=ec, lw=0.8, zorder=4)
         ax.text(x + w / 2, y + h - hh / 2 + 0.05, title, ha="center", va="center",
-                fontsize=8.2, fontweight="bold", color="white", zorder=5)
+                fontsize=8.6, fontweight="bold", color="white", zorder=5)
 
-    def arrow(x0, y0, x1, y1, color="#334155", rad=0.0, ls="-", lw=1.35):
+    def arrow(x0, y0, x1, y1, color="#334155", lw=1.45):
         arr = FancyArrowPatch((x0, y0), (x1, y1),
-                              connectionstyle=f"arc3,rad={rad}",
-                              arrowstyle="-|>,head_length=4.5,head_width=2.6",
-                              color=color, linewidth=lw, linestyle=ls, zorder=6)
+                              arrowstyle="-|>,head_length=5.0,head_width=2.8",
+                              color=color, linewidth=lw, zorder=6)
         ax.add_patch(arr)
 
     # =========================================================================
-    # STAGE 1: Sustained Spatial Interaction & Causal Stream (Work I -> II)
+    # STAGE 1: Causal Preprocessing & Task-Free Resting Calibration
     # =========================================================================
-    card(0.8, 9.2, 20.6, 31.2, "1. Causal Multimodal Stream (Work I/II)", "#2B4C7E", "#F8FAFC", "#2B4C7E")
+    card(0.8, 5.8, 27.6, 31.8, "1. Causal Stream & Task-Free Calibration", "#2B4C7E", "#F8FAFC", "#2B4C7E")
 
-    # Embedded mini multi-channel EEG + ECG waveform box
-    wf_x, wf_y, wf_w, wf_h = 2.0, 27.6, 18.2, 7.6
-    ax.add_patch(FancyBboxPatch((wf_x, wf_y), wf_w, wf_h, boxstyle="round,pad=0.15,rounding_size=0.5",
-                                facecolor="white", edgecolor="#CBD5E1", lw=0.8, zorder=3))
-    t = np.linspace(0, 1, 140)
+    # Embedded mini EEG / EOG / ECG waveform trace
+    wf_x, wf_y, wf_w, wf_h = 2.2, 24.4, 24.8, 8.0
+    ax.add_patch(FancyBboxPatch((wf_x, wf_y), wf_w, wf_h, boxstyle="round,pad=0.15,rounding_size=0.55",
+                                facecolor="white", edgecolor="#CBD5E1", lw=0.85, zorder=3))
+    t = np.linspace(0, 1, 160)
     eeg1 = 0.45 * np.sin(2 * np.pi * 6 * t) + 0.22 * np.sin(2 * np.pi * 15 * t + 0.4)
     eeg2 = 0.35 * np.sin(2 * np.pi * 8 * t + 1.1) + 0.20 * np.cos(2 * np.pi * 13 * t)
-    # Synthetic clean ECG R-peaks
     ecg = np.zeros_like(t)
     for pk in (0.16, 0.48, 0.80):
         ecg += 1.15 * np.exp(-((t - pk) / 0.015) ** 2) - 0.28 * np.exp(-((t - pk - 0.025) / 0.018) ** 2) + 0.25 * np.exp(-((t - pk - 0.11) / 0.04) ** 2)
-    ax.plot(wf_x + 3.8 + t * 13.8, wf_y + 5.7 + 0.75 * eeg1, color="#0B6E4F", lw=0.95, zorder=4)
-    ax.plot(wf_x + 3.8 + t * 13.8, wf_y + 3.8 + 0.75 * eeg2, color="#2B4C7E", lw=0.95, zorder=4)
-    ax.plot(wf_x + 3.8 + t * 13.8, wf_y + 1.5 + 0.95 * ecg, color="#C2410C", lw=1.0, zorder=4)
-    ax.text(wf_x + 0.5, wf_y + 5.7, "EEG", fontsize=6.6, fontweight="bold", color="#0B6E4F", va="center", zorder=4)
-    ax.text(wf_x + 0.5, wf_y + 3.8, "EOG", fontsize=6.6, fontweight="bold", color="#2B4C7E", va="center", zorder=4)
-    ax.text(wf_x + 0.5, wf_y + 1.5, "ECG", fontsize=6.6, fontweight="bold", color="#C2410C", va="center", zorder=4)
+    ax.plot(wf_x + 4.4 + t * 19.6, wf_y + 6.0 + 0.78 * eeg1, color="#0B6E4F", lw=1.05, zorder=4)
+    ax.plot(wf_x + 4.4 + t * 19.6, wf_y + 3.9 + 0.78 * eeg2, color="#2B4C7E", lw=1.05, zorder=4)
+    ax.plot(wf_x + 4.4 + t * 19.6, wf_y + 1.5 + 0.98 * ecg, color="#C2410C", lw=1.1, zorder=4)
+    ax.text(wf_x + 0.7, wf_y + 6.0, "EEG", fontsize=7.2, fontweight="bold", color="#0B6E4F", va="center", zorder=4)
+    ax.text(wf_x + 0.7, wf_y + 3.9, "EOG", fontsize=7.2, fontweight="bold", color="#2B4C7E", va="center", zorder=4)
+    ax.text(wf_x + 0.7, wf_y + 1.5, "ECG", fontsize=7.2, fontweight="bold", color="#C2410C", va="center", zorder=4)
 
     s1_items = [
-        r"$\bullet$ Wide-FOV VID Spatial Blocks",
-        r"$\bullet$ $500 \to 250\,$Hz Stateful SOS Filter",
-        r"$\bullet$ Bad-Ch Neighbor Interp. + CAR",
-        r"$\bullet$ Task-Free Rest (0 Target Labels):",
-        r"   $\mathrm{IAF}_s$ & Resting Reference $\bar{\mathbf{S}}^{\mathrm{rest}}$",
+        r"$\bullet$ $500 \to 250\,$Hz One-Way Stateful SOS Filter",
+        r"$\bullet$ Physical Fault Screen: Flatline / Bridge / Loose",
+        r"$\bullet$ Sensor-Space Neighbor Interpolation + CAR",
+        r"$\bullet$ Task-Free Pre-Session Rest (0 Target Labels):",
+        r"   Individual Alpha $\mathrm{IAF}_s$ & Resting Mean $\bar{\mathbf{S}}^{\mathrm{rest}}$",
     ]
     for i, txt in enumerate(s1_items):
-        ax.text(1.9, 25.4 - i * 3.1, txt, ha="left", va="top", fontsize=7.3, color="#1E293B", zorder=4)
+        ax.text(2.1, 22.3 - i * 3.15, txt, ha="left", va="top", fontsize=7.7, color="#1E293B", zorder=4)
 
     # =========================================================================
-    # STAGE 2a: Fast Central Branch (4 s) -- SL+(d) Scale-Shape Geometry
+    # STAGE 2a: Fast Central Branch (4 s) -- Exact SL+(d) Scale-Shape Split
     # =========================================================================
-    card(24.0, 25.4, 25.4, 15.0, r"2a. Fast Cortical Branch (4 s): $\mathcal{S}_{++}^d$ Split", "#0B6E4F", "#F0FDF9", "#0B6E4F")
+    card(31.6, 22.2, 35.6, 15.4, r"2a. Fast Cortical Geometry (4 s): $\mathcal{S}_{++}^d = \mathbb{R}_{>0} \times SL^+(d)$", "#0B6E4F", "#F0FDF9", "#0B6E4F")
 
-    # Mini SPD matrix visual on left side of Stage 2a
-    mx, my, ms = 25.2, 27.2, 6.2
+    mx, my, ms = 33.0, 24.4, 6.8
     grid_vals = np.array([[0.95, 0.55, 0.25, 0.15],
                           [0.55, 0.92, 0.48, 0.20],
                           [0.25, 0.48, 0.94, 0.52],
@@ -131,111 +124,77 @@ def make_fig1_architecture(lat_geo):
             v = grid_vals[r, c]
             col = plt.cm.YlGn(0.18 + 0.68 * v)
             ax.add_patch(plt.Rectangle((mx + c * cell, my + (3 - r) * cell), cell, cell,
-                                       facecolor=col, edgecolor="white", lw=0.45, zorder=4))
-    ax.add_patch(plt.Rectangle((mx, my), ms, ms, fill=False, edgecolor="#0B6E4F", lw=0.85, zorder=5))
-    ax.text(mx + ms / 2, my - 0.55, r"$\mathbf{C}_{t,b} \in \mathcal{S}_{++}^d$", ha="center", va="top",
-            fontsize=6.9, fontweight="bold", color="#0B6E4F", zorder=5)
+                                       facecolor=col, edgecolor="white", lw=0.5, zorder=4))
+    ax.add_patch(plt.Rectangle((mx, my), ms, ms, fill=False, edgecolor="#0B6E4F", lw=0.95, zorder=5))
+    ax.text(mx + ms / 2, my - 0.5, r"$\mathbf{C}_{t,b} \in \mathcal{S}_{++}^d$", ha="center", va="top",
+            fontsize=7.3, fontweight="bold", color="#0B6E4F", zorder=5)
 
     s2a_items = [
-        r"4 Sub-bands ($\theta, \alpha, \beta_1, \beta_2$)",
-        r"$\mathbb{R}_{>0}: \; z^{\mathrm{scale}}_{t,b} = z(\frac{1}{d}\log\det\mathbf{C}_{t,b})$",
-        r"$SL^+(d): \; \tilde{\mathbf{S}}_{t,b} = (\bar{\mathbf{S}}^{\mathrm{rest}})^{-1/2}\mathbf{S}(\bar{\mathbf{S}}^{\mathrm{rest}})^{-1/2}$",
-        r"Exact $\det(\tilde{\mathbf{S}}_{t,b}) = 1$ Closure",
+        r"4 IAF Sub-bands ($\theta, \alpha, \beta_1, \beta_2 \leq 27.5\,$Hz)",
+        r"Isotropic Scale ($\mathbb{R}_{>0}$): $z^{\mathrm{scale}}_{t,b} = z(\frac{1}{d}\log\det\mathbf{C}_{t,b})$",
+        r"Aligned Shape ($SL^+(d)$): $\tilde{\mathbf{S}}_{t,b} = (\bar{\mathbf{S}}^{\mathrm{rest}})^{-1/2}\mathbf{S}(\bar{\mathbf{S}}^{\mathrm{rest}})^{-1/2}$",
+        r"Exact Closure: $\det(\tilde{\mathbf{S}}_{t,b})=1$, $\mathrm{tr}(\log\tilde{\mathbf{S}}_{t,b})=0$",
     ]
     for i, txt in enumerate(s2a_items):
-        ax.text(32.5, 35.1 - i * 2.35, txt, ha="left", va="top", fontsize=7.0, color="#134E4A", zorder=4)
+        ax.text(41.2, 32.5 - i * 2.45, txt, ha="left", va="top", fontsize=7.5, color="#134E4A", zorder=4)
 
     # =========================================================================
-    # STAGE 2b: Slow Brain-Body & Drift Branch (16-60 s)
+    # STAGE 2b: Slow Brain-Heart Coupling & Drift Branch (16 s)
     # =========================================================================
-    card(24.0, 9.2, 25.4, 14.5, "2b. Slow Brain–Heart & Drift (16–60 s)", "#B45309", "#FFFBEB", "#B45309")
+    card(31.6, 5.8, 35.6, 14.6, "2b. Slow Brain–Heart Coupling & Drift (16 s)", "#B45309", "#FFFBEB", "#B45309")
 
     s2b_items = [
-        r"$\bullet$ Signed-QRS $\Delta\mathrm{HR}$ & Vagal $\ln\mathrm{RMSSD}$ (10–16 s)",
-        r"$\bullet$ CFA-Regressed Post-R $[+200,+500]\,$ms HEP",
-        r"$\bullet$ Multiplicative Brain–Heart Coupling (BHC)",
-        r"$\bullet$ Posterior $\log_{10}((\theta+\alpha)/\beta)$ Slow Drift",
+        r"$\bullet$ Skewness-Aligned Signed QRS: $\Delta\mathrm{HR}$ & Vagal $\ln\mathrm{RMSSD}$ (10–16 s)",
+        r"$\bullet$ CFA-Regressed Frontocentral Post-R $[+200,+500]\,$ms HEP",
+        r"$\bullet$ Multiplicative Brain–Heart Coupling Index (BHC)",
+        r"$\bullet$ Posterior $\log_{10}((\theta+\alpha)/\beta)$ Slow Drift Monitor ($|r_{\mathrm{orth}}|=0.076$)",
     ]
     for i, txt in enumerate(s2b_items):
-        ax.text(25.2, 18.8 - i * 2.35, txt, ha="left", va="top", fontsize=7.2, color="#78350F", zorder=4)
+        ax.text(33.0, 15.6 - i * 2.45, txt, ha="left", va="top", fontsize=7.6, color="#78350F", zorder=4)
 
     # =========================================================================
-    # STAGE 3: Biophysical SQI-Gated Dirichlet Fusion (Work II)
+    # STAGE 3: Biophysical SQI-Gated Dirichlet Subjective-Logic Fusion
     # =========================================================================
-    card(52.0, 9.2, 21.8, 31.2, "3. SQI-Gated Dirichlet Fusion", "#0F766E", "#F0FDFA", "#0F766E", lw=1.25)
+    card(70.4, 5.8, 28.8, 31.8, "3. Biophysical SQI-Gated Dirichlet Fusion", "#0F766E", "#F0FDFA", "#0F766E", lw=1.3)
 
-    # Two SQI physical sensor pill boxes
-    ax.add_patch(FancyBboxPatch((53.2, 30.8), 19.4, 4.6, boxstyle="round,pad=0.15,rounding_size=0.5",
-                                facecolor="white", edgecolor="#0F766E", lw=0.85, zorder=3))
-    ax.text(62.9, 34.4, r"Physical EEG Quality $q_{\mathrm{eeg}}(t)$", ha="center", va="top", fontsize=7.2, fontweight="bold", color="#0F766E", zorder=4)
-    ax.text(62.9, 32.3, r"Valid-Ch $\times$ EOG $\times$ 24–40 Hz EMG", ha="center", va="top", fontsize=6.8, color="#334155", zorder=4)
+    # Physical EEG & ECG SQI boxes
+    ax.add_patch(FancyBboxPatch((71.9, 27.6), 25.8, 4.8, boxstyle="round,pad=0.15,rounding_size=0.55",
+                                facecolor="white", edgecolor="#0F766E", lw=0.9, zorder=3))
+    ax.text(84.8, 31.5, r"Physical EEG Quality $q_{\mathrm{eeg}}(t) \in [0.01, 1]$", ha="center", va="top",
+            fontsize=7.6, fontweight="bold", color="#0F766E", zorder=4)
+    ax.text(84.8, 29.2, r"Valid-Ch Ratio $\times$ EOG Gate $\times$ 24–40 Hz EMG Gate", ha="center", va="top",
+            fontsize=7.1, color="#334155", zorder=4)
 
-    ax.add_patch(FancyBboxPatch((53.2, 24.8), 19.4, 4.6, boxstyle="round,pad=0.15,rounding_size=0.5",
-                                facecolor="white", edgecolor="#B45309", lw=0.85, zorder=3))
-    ax.text(62.9, 28.4, r"Cardiac Quality $q_{\mathrm{ecg}}(t)$", ha="center", va="top", fontsize=7.2, fontweight="bold", color="#B45309", zorder=4)
-    ax.text(62.9, 26.3, r"QRS Skew & Lipponen NN ($0$ if absent)", ha="center", va="top", fontsize=6.8, color="#334155", zorder=4)
+    ax.add_patch(FancyBboxPatch((71.9, 21.4), 25.8, 4.8, boxstyle="round,pad=0.15,rounding_size=0.55",
+                                facecolor="white", edgecolor="#B45309", lw=0.9, zorder=3))
+    ax.text(84.8, 25.3, r"Cardiac Quality $q_{\mathrm{ecg}}(t) \in [0, 1]$", ha="center", va="top",
+            fontsize=7.6, fontweight="bold", color="#B45309", zorder=4)
+    ax.text(84.8, 23.0, r"QRS Skewness & Lipponen NN ($q_{\mathrm{ecg}} \equiv 0$ if absent)", ha="center", va="top",
+            fontsize=7.1, color="#334155", zorder=4)
 
-    # Dirichlet Evidence Formula Box
-    ax.add_patch(FancyBboxPatch((53.2, 16.0), 19.4, 7.2, boxstyle="round,pad=0.15,rounding_size=0.5",
-                                facecolor="#CCFBF1", edgecolor="#0F766E", lw=0.95, zorder=3))
-    ax.text(62.9, 22.3, "Source-Prior Subjective Logic", ha="center", va="top", fontsize=7.3, fontweight="bold", color="#115E59", zorder=4)
-    ax.text(62.9, 19.8, r"$\mathbf{e}_m = \alpha_m \frac{[q_m-\tau_m]_+}{1-\tau_m}\mathrm{softplus}(\boldsymbol{\ell}_m/T)$",
-            ha="center", va="top", fontsize=7.3, color="#0F172A", zorder=4)
-    ax.text(62.9, 17.3, r"Dempster–Shafer $\oplus$ ($q_m \leq \tau_m \Rightarrow u_m \to 1$)",
-            ha="center", va="top", fontsize=6.8, color="#134E4A", zorder=4)
+    # Source-Prior Subjective Logic box
+    ax.add_patch(FancyBboxPatch((71.9, 12.6), 25.8, 7.4, boxstyle="round,pad=0.15,rounding_size=0.55",
+                                facecolor="#CCFBF1", edgecolor="#0F766E", lw=1.0, zorder=3))
+    ax.text(84.8, 19.1, "Source-Prior Dirichlet Evidence (GroupKFold)", ha="center", va="top",
+            fontsize=7.6, fontweight="bold", color="#115E59", zorder=4)
+    ax.text(84.8, 16.5, r"$\mathbf{e}_m = \alpha_m \frac{[q_m - \tau_m]_+}{1 - \tau_m}\,\mathrm{softplus}(\boldsymbol{\ell}_m / T)$",
+            ha="center", va="top", fontsize=7.9, color="#0F172A", zorder=4)
+    ax.text(84.8, 13.8, r"Reduced Dempster–Shafer $\oplus$ ($q_m \leq \tau_m \Rightarrow u_m \to 1$)",
+            ha="center", va="top", fontsize=7.2, color="#134E4A", zorder=4)
 
-    # Output tuple badge
-    ax.add_patch(FancyBboxPatch((53.8, 10.6), 18.2, 3.8, boxstyle="round,pad=0.15,rounding_size=0.6",
+    # Output pill
+    ax.add_patch(FancyBboxPatch((72.6, 7.2), 24.4, 4.0, boxstyle="round,pad=0.15,rounding_size=0.65",
                                 facecolor="#0F766E", edgecolor="none", zorder=3))
-    ax.text(62.9, 12.5, r"State Tuple: $(\hat{L}_k,\; \hat{F}_k,\; \mathbf{q}_k)$", ha="center", va="center",
-            fontsize=7.6, fontweight="bold", color="white", zorder=4)
+    ax.text(84.8, 9.2, r"Artifact-Safe Output: $\hat{y}_t,\; \hat{p}_t,\; u_t$", ha="center", va="center",
+            fontsize=8.1, fontweight="bold", color="white", zorder=4)
 
     # =========================================================================
-    # STAGE 4: Delay- & Uncertainty-Aware Safe Closed Loop (Work III)
+    # INTER-STAGE ARROWS
     # =========================================================================
-    card(76.4, 9.2, 22.8, 31.2, "4. Safe Closed Loop (Work III)", "#4C1D95", "#FAF5FF", "#4C1D95", lw=1.2)
-
-    # Offline CQL Policy sub-box
-    ax.add_patch(FancyBboxPatch((77.7, 27.0), 20.2, 8.4, boxstyle="round,pad=0.15,rounding_size=0.5",
-                                facecolor="white", edgecolor="#6D28D9", lw=0.9, zorder=3))
-    ax.text(87.8, 34.4, "Uncertainty-Penalized Offline CQL", ha="center", va="top", fontsize=7.4, fontweight="bold", color="#4C1D95", zorder=4)
-    ax.text(87.8, 31.8, r"13-D Lag-Augmented State $\mathbf{s}_k$", ha="center", va="top", fontsize=7.0, color="#334155", zorder=4)
-    ax.text(87.8, 29.4, r"Penalty $\propto \alpha_{\mathrm{cql}} / (Q_k + \epsilon_0)$", ha="center", va="top", fontsize=7.2, color="#5B21B6", zorder=4)
-
-    arrow(87.8, 26.8, 87.8, 24.4, color="#4C1D95", lw=1.2)
-
-    # 3-Lock Deterministic Safety Shield sub-box
-    ax.add_patch(FancyBboxPatch((77.7, 10.6), 20.2, 13.4, boxstyle="round,pad=0.15,rounding_size=0.6",
-                                facecolor="#EDE9FE", edgecolor="#5B21B6", lw=1.05, zorder=3))
-    ax.text(87.8, 23.0, "3-Lock Deterministic Safety Shield", ha="center", va="top", fontsize=7.5, fontweight="bold", color="#3B0764", zorder=4)
-    locks = [
-        ("L1", "2-Trial Cooldown", r"($\Delta k_{\mathrm{last}}<2 \Rightarrow \mathrm{HOLD}$)"),
-        ("L2", "Fatigue Guard", r"($\hat{F}_k > 0.66 \Rightarrow \mathrm{REST}$)"),
-        ("L3", "Low-SQI EMG Fuse", r"($Q_k < 0.52 \Rightarrow 0\%$ Esc.)"),
-    ]
-    for i, (tag, nm, cond) in enumerate(locks):
-        ly = 19.6 - i * 3.55
-        ax.add_patch(FancyBboxPatch((78.5, ly - 1.25), 2.5, 2.3, boxstyle="round,pad=0.08,rounding_size=0.35",
-                                    facecolor="#5B21B6", edgecolor="none", zorder=4))
-        ax.text(79.75, ly - 0.1, tag, ha="center", va="center", fontsize=6.7, fontweight="bold", color="white", zorder=5)
-        ax.text(81.6, ly + 0.35, nm, ha="left", va="center", fontsize=7.0, fontweight="bold", color="#1E1B4B", zorder=5)
-        ax.text(81.6, ly - 0.95, cond, ha="left", va="center", fontsize=6.5, color="#4C1D95", zorder=5)
-
-    # =========================================================================
-    # INTER-STAGE ARROWS & CLOSED-LOOP FEEDBACK ARC
-    # =========================================================================
-    arrow(21.7, 32.5, 23.7, 32.5, color="#0B6E4F")
-    arrow(21.7, 16.5, 23.7, 16.5, color="#B45309")
-    arrow(49.7, 32.5, 51.7, 30.5, color="#0B6E4F")
-    arrow(49.7, 16.5, 51.7, 19.5, color="#B45309")
-    arrow(74.1, 24.8, 76.1, 24.8, color="#4C1D95")
-
-    # Closed-loop feedback path from Stage 4 back to Stage 1
-    ax.plot([87.8, 87.8, 11.1], [8.9, 5.7, 5.7], color="#4C1D95", lw=1.25, ls="--", zorder=5)
-    arrow(11.1, 5.7, 11.1, 8.9, color="#4C1D95", ls="--", lw=1.25)
-    ax.text(49.5, 5.7, "Safe Closed-Loop Spatial / Temporal Difficulty Adaptation (0.00% Artifact False Escalations)",
-            ha="center", va="center", fontsize=7.2, fontweight="bold", color="#4C1D95",
-            bbox=dict(boxstyle="round,pad=0.25", facecolor="white", edgecolor="#C4B5FD", lw=0.8), zorder=6)
+    arrow(28.8, 29.8, 31.2, 29.8, color="#0B6E4F")
+    arrow(28.8, 13.2, 31.2, 13.2, color="#B45309")
+    arrow(67.6, 29.8, 70.0, 26.5, color="#0B6E4F")
+    arrow(67.6, 13.2, 70.0, 16.5, color="#B45309")
 
     # =========================================================================
     # BOTTOM VERIFIED METRICS SUMMARY STRIP
@@ -247,10 +206,10 @@ def make_fig1_architecture(lat_geo):
     banner = (
         f"Verified 4-Band Causal 1s-Hop CPU Latency: {mean_ms:.2f} ms Mean / {p95_ms:.2f} ms P95 (<0.6% Duty)   "
         f"•   SL+(d) Closure |log det| ≤ {det_err:.1e} (vs. {ut_err:.2f} Unit-Trace Drift)   "
-        f"•   EEGMAT Unseen: 87.00% Acc | BNCI Cross-Day: 70.49% Acc"
+        f"•   EEGMAT: 87.00% Acc | 30% EMG: 86.00% | BNCI Cross-Day: 70.49%"
     )
-    ax.text(50.0, 1.85, banner, ha="center", va="center", fontsize=7.5, fontweight="bold",
-            color="#0F172A", bbox=dict(boxstyle="round,pad=0.38", facecolor="#F1F5F9", edgecolor="#94A3B8", lw=0.9), zorder=5)
+    ax.text(50.0, 2.0, banner, ha="center", va="center", fontsize=7.6, fontweight="bold",
+            color="#0F172A", bbox=dict(boxstyle="round,pad=0.4", facecolor="#F1F5F9", edgecolor="#94A3B8", lw=0.9), zorder=5)
 
     fig.tight_layout(pad=0.1)
     fig.savefig(os.path.join(FIG_DIR, "fig1_architecture.pdf"), bbox_inches="tight")

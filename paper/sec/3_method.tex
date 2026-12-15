@@ -6,7 +6,7 @@ Let $\mathbf{X}_t \in \mathbb{R}^{C \times L}$ denote a trailing $4\text{ s}$ EE
 \subsection{Stateful Causal Preprocessing and Biophysical SQI}
 \label{sec:sqi}
 
-To ensure offline-trained parameters deploy identically online without future-sample leakage, all filtering uses one-way stateful second-order-section (SOS) Butterworth filters initialized at $x[0]$ (sosfilt\_zi$\cdot x[0]$) to prevent startup transients: anti-aliased $500\to 250\text{ Hz}$ decimation ($95\text{ Hz}$ low-pass) followed by $1\text{--}40\text{ Hz}$ 4th-order EEG bandpass and $5\text{--}25\text{ Hz}$ 3rd-order ECG bandpass.
+To ensure offline-trained parameters deploy identically in online streaming without future-sample leakage, all filtering uses one-way stateful second-order-section (SOS) Butterworth filters initialized at $x[0]$ ($\mathrm{sosfilt\_zi}\cdot x[0]$) to eliminate startup transients: anti-aliased $500\to 250\text{ Hz}$ decimation ($95\text{ Hz}$ low-pass) followed by $1\text{--}40\text{ Hz}$ 4th-order EEG bandpass and $5\text{--}25\text{ Hz}$ 3rd-order ECG bandpass.
 
 Within each window $\mathbf{X}_t$, channels are screened for three physical faults: dead/saturated flatlines ($\sigma_c < 0.5\,\mu\text{V}$), nearest-neighbor conductive-gel bridging ($\sigma_{c_i-c_j} < 0.5\,\mu\text{V}$), and loose-contact noise ($\sigma_c > 110\,\mu\text{V}$). Rather than zero-filling bad rows (which collapses covariance rank and smears artifacts under matrix whitening), masked channels are reconstructed in sensor space via inverse-distance-squared neighbor interpolation over standard 2D scalp coordinates before computing valid-channel Common Average Reference (CAR).
 
@@ -58,23 +58,3 @@ Each branch $m\in\{\text{fast},\text{slow}\}$ fits an $\ell_2$-regularized linea
 \label{eq:sqi_dirichlet}
 \end{equation}
 When a sensor degrades ($q_m(t)\le\tau_m$, or $q_{\text{ecg}}\equiv 0$ when ECG is absent), $\mathbf{e}_m(t)\to\mathbf{0}$ and its epistemic uncertainty $u_m(t)\to 1$, so reduced Dempster--Shafer combination~\cite{han2023trusted} transfers full decision authority to the surviving clean stream automatically. We also evaluate a linear confidence-margin variant (QFSC-LinearMargin-SQI) with $w_m(t)\propto \alpha_m[q_m(t)-\tau_m]_+\max_k \hat{p}_{m,k}(t)$ to expose the accuracy--calibration Pareto frontier.
-
-\subsection{Delay- and Uncertainty-Aware Safe Closed-Loop Control}
-\label{sec:closedloop}
-
-For downstream closed-loop adaptation across a $5\times 5$ Spatial $\times$ Temporal difficulty grid ($|\mathcal{A}|=6$: \textsc{hold}, \textsc{spatial\_up/down}, \textsc{temporal\_up/down}, \textsc{protect\_rest}), we construct a 13-D lag- and quality-augmented state vector:
-\begin{equation*}
-\begin{aligned}
-  \mathbf{s}_k = \big[&\hat{L}_k,\;\Delta\hat{L}_k,\;\hat{F}_k,\;\Delta\hat{F}_k,\;\mathrm{Acc}_{2,k},\;\tilde{\mathrm{RT}}_{2,k}, \\
-  &d^{\text{sp}}_k,\;d^{\text{tp}}_k,\;\Delta k_{\text{last}},\;a_{k-1},\;q_{\text{eeg},k},\;q_{\text{ecg},k},\;Q_k\big]^\top.
-\end{aligned}
-\end{equation*}
-We train a lightweight 2-layer MLP Q-network offline on source-subject trajectories via Uncertainty-Penalized Conservative Q-Learning (CQL~\cite{kumar2020cql}) whose conservatism scales inversely with global signal quality $Q_k$:
-\begin{equation}
-\begin{aligned}
-  \mathcal{L}(\theta) =\;& \mathbb{E}_{\mathcal{D}}\!\Big[\tfrac{\alpha_{\text{cql}}}{Q_k+\epsilon_0}\big(\log\!\textstyle\sum_{a\in\mathcal{A}} e^{\hat{Q}_\theta(\mathbf{s}_k,a)} - \hat{Q}_\theta(\mathbf{s}_k,a_k)\big)\Big] \\
-  &+ \tfrac{1}{2}\,\mathcal{L}_{\text{Bellman}}(\theta).
-\end{aligned}
-\label{eq:cql}
-\end{equation}
-Every raw policy action $a_k^{\text{raw}} = \argmax_a \hat{Q}_\theta(\mathbf{s}_k,a)$ passes through a \textbf{3-Lock Deterministic Safety Shield}: \textbf{Lock 1} enforces a 2-trial cooldown ($\Delta k_{\text{last}}<2\Rightarrow\textsc{hold}$); \textbf{Lock 2} blocks escalations and triggers \textsc{protect\_rest} when $\hat{F}_k>0.66$; \textbf{Lock 3} blocks all escalations when $Q_k<0.52$ (low-$\text{SQI}$ artifact fuse).

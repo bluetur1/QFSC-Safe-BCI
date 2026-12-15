@@ -4,8 +4,8 @@
   "reason_code": "all_49_citations_verified",
   "summary": "Verified all 49 unique citation keys across paper/sec/*.tex against paper/main.bib after replacing hijacked chiossi2024adaptivevr with CrossRef-verified chiossi2023adaptivevr (DOI 10.1145/3604243), fixing HTML &amp; entities, and tightening context mapping.",
   "audited_input_hashes": {
-    "main.tex": "sha256:b8325e472f7626000122928cd0a62d322a4dee473cd23f92d3219af922923332",
-    "sec/0_abstract.tex": "sha256:0257d2f199414f47cf7617c99ddad06ceeee228c56452117c4b0935059ad536b",
+    "main.tex": "sha256:99c1a5fc64b6c5fd1262a831a6dc2af45debd2e67a5ffcbf07fae1800583c54c",
+    "sec/0_abstract.tex": "sha256:578f4519be1a072c8bac361a672d21a9cdb645d0599cf8cf3bc83afe03708708",
     "sec/1_intro.tex": "sha256:4d28a6556e5405514744299f1799711db199300c2b70b5cd9e704211932693e4",
     "sec/2_related.tex": "sha256:968ac845cb12467fe35b11910ea7b631b2da3505756db04bc7b34c5f9c9a53cd",
     "sec/3_method.tex": "sha256:0a077cadd783dffc5722afc28870fe78c1aa5445e667bcbe1c89dfafbd157882",

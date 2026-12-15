@@ -1,0 +1,4 @@
+﻿version	1
+repo_root	C:\Users\39335\Desktop\研究生\课程\信息搜索与人工智能\期末作业ARIS\ARIS-framework
+platform	antigravity
+

@@ -1,0 +1,8 @@
+{
+  "audit_skill": "paper-claim-audit",
+  "agent_id": "508fd402-3626-46bf-86ce-a4c8d465676e",
+  "verdict": "PASS",
+  "generated_at": "2026-12-15T05:17:22Z",
+  "review_independence": "same-family",
+  "acceptance_status": "provisional"
+}

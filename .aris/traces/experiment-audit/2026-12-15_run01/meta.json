@@ -1,0 +1,8 @@
+{
+  "audit_skill": "experiment-audit",
+  "agent_id": "8437c914-0fa3-4d1b-b28d-67d3a1be3abb",
+  "verdict": "PASS",
+  "generated_at": "2026-12-15T05:17:22Z",
+  "review_independence": "same-family",
+  "acceptance_status": "provisional"
+}

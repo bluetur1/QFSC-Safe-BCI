@@ -1,0 +1,950 @@
+{
+  "verdict": "WARN",
+  "hallucination_rate": 0.0109,
+  "pending_rate": 0.0213,
+  "warnings": [
+    "transient_failures_present"
+  ],
+  "papers": [
+    {
+      "id": "p01",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.1161/01.cir.101.23.e215"
+      }
+    },
+    {
+      "id": "p02",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.1088/1741-2552/aace8c"
+      }
+    },
+    {
+      "id": "p03",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.1007/978-3-319-49409-8_35"
+      }
+    },
+    {
+      "id": "p04",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.1002/hbm.23730"
+      }
+    },
+    {
+      "id": "p05",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.1016/s0047-259x(03)00096-4"
+      }
+    },
+    {
+      "id": "p06",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.1109/tbme.2004.827072"
+      }
+    },
+    {
+      "id": "p07",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.1609/aaai.v30i1.10306"
+      }
+    },
+    {
+      "id": "p08",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.1088/1741-2552/aab2f2"
+      }
+    },
+    {
+      "id": "p09",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.1109/msp.2008.4408441"
+      }
+    },
+    {
+      "id": "p10",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.1167/8.3.33"
+      }
+    },
+    {
+      "id": "p11",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.1109/tnsre.2022.3230250"
+      }
+    },
+    {
+      "id": "p12",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.3389/fnins.2012.00055"
+      }
+    },
+    {
+      "id": "p13",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.1109/tbme.2011.2172210"
+      }
+    },
+    {
+      "id": "p14",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.1088/1741-2560/8/2/025005"
+      }
+    },
+    {
+      "id": "p15",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.1109/ijcnn.2008.4634130"
+      }
+    },
+    {
+      "id": "p16",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.1523/jneurosci.2586-16.2016"
+      }
+    },
+    {
+      "id": "p17",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.1109/tpami.2022.3171983"
+      }
+    },
+    {
+      "id": "p18",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.1109/tbme.2019.2913914"
+      }
+    },
+    {
+      "id": "p19",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.1016/j.intcom.2008.10.011"
+      }
+    },
+    {
+      "id": "p20",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.1109/tbme.2017.2742541"
+      }
+    },
+    {
+      "id": "p21",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.1109/rbme.2021.3066072"
+      }
+    },
+    {
+      "id": "p22",
+      "status": "verify_pending",
+      "method": null,
+      "confidence": null,
+      "reason": "crossref_unverified_s2_pending",
+      "identifiers": {
+        "doi": "10.48550/arxiv.2104.01233"
+      }
+    },
+    {
+      "id": "p23",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.3390/data4010014"
+      }
+    },
+    {
+      "id": "p24",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.1109/tbme.2018.2889705"
+      }
+    },
+    {
+      "id": "p25",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.1038/s44360-026-00096-z"
+      }
+    },
+    {
+      "id": "p26",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.5334/jors.bi"
+      }
+    },
+    {
+      "id": "p27",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.1088/1741-2552/aadea0"
+      }
+    },
+    {
+      "id": "p28",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.1038/sdata.2018.3"
+      }
+    },
+    {
+      "id": "p29",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.1111/psyp.13064"
+      }
+    },
+    {
+      "id": "p30",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.1109/cvpr52688.2022.02005"
+      }
+    },
+    {
+      "id": "p31",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.1016/s1053-8119(03)00178-2"
+      }
+    },
+    {
+      "id": "p32",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.1109/tcyb.2019.2939399"
+      }
+    },
+    {
+      "id": "p33",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.7554/elife.70907"
+      }
+    },
+    {
+      "id": "p34",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.1016/j.neunet.2022.06.008"
+      }
+    },
+    {
+      "id": "p35",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.1016/j.neuroimage.2011.09.084"
+      }
+    },
+    {
+      "id": "p36",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.1371/journal.pbio.3001457"
+      }
+    },
+    {
+      "id": "p37",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.1073/pnas.2119599119"
+      }
+    },
+    {
+      "id": "p38",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.1109/tnsre.2023.3241846"
+      }
+    },
+    {
+      "id": "p39",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.52202/068431-0450"
+      }
+    },
+    {
+      "id": "p40",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.1109/tnsre.2023.3342331"
+      }
+    },
+    {
+      "id": "p41",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.1109/tnsre.2022.3149899"
+      }
+    },
+    {
+      "id": "p42",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.1016/j.neuroimage.2013.12.006"
+      }
+    },
+    {
+      "id": "p43",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.1109/icassp.2019.8682852"
+      }
+    },
+    {
+      "id": "p44",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.3390/e22010096"
+      }
+    },
+    {
+      "id": "p45",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.1109/tpami.2020.2973153"
+      }
+    },
+    {
+      "id": "p46",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.1109/tnsre.2023.3330911"
+      }
+    },
+    {
+      "id": "p47",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.1109/tmm.2021.3124080"
+      }
+    },
+    {
+      "id": "p48",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.1016/j.neuroimage.2020.116622"
+      }
+    },
+    {
+      "id": "p49",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.1016/j.neuroimage.2022.118994"
+      }
+    },
+    {
+      "id": "p50",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.1016/j.neuroimage.2017.10.055"
+      }
+    },
+    {
+      "id": "p51",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.1109/tbme.2020.2971679"
+      }
+    },
+    {
+      "id": "p52",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.1109/iww-bci.2019.8737349"
+      }
+    },
+    {
+      "id": "p53",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.1109/jbhi.2023.3346205"
+      }
+    },
+    {
+      "id": "p54",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.1016/j.inffus.2025.103023"
+      }
+    },
+    {
+      "id": "p55",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.1109/rbme.2025.3529363"
+      }
+    },
+    {
+      "id": "p56",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.1109/jbhi.2025.3527964"
+      }
+    },
+    {
+      "id": "p57",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.1016/j.neuroimage.2021.118853"
+      }
+    },
+    {
+      "id": "p58",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.1109/tbme.2022.3204718"
+      }
+    },
+    {
+      "id": "p59",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.1109/tnsre.2023.3330963"
+      }
+    },
+    {
+      "id": "p60",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.1016/j.inffus.2023.101955"
+      }
+    },
+    {
+      "id": "p61",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.1145/3581783.3612555"
+      }
+    },
+    {
+      "id": "p62",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.1109/tvcg.2025.3549850"
+      }
+    },
+    {
+      "id": "p63",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.1109/iceet53442.2021.9659607"
+      }
+    },
+    {
+      "id": "p64",
+      "status": "verify_pending",
+      "method": null,
+      "confidence": null,
+      "reason": "crossref_unverified_s2_pending",
+      "identifiers": {
+        "doi": "10.48550/arxiv.2411.07249"
+      }
+    },
+    {
+      "id": "p65",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.1109/tnsre.2024.3355121"
+      }
+    },
+    {
+      "id": "p66",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.1609/aaai.v39i2.32134"
+      }
+    },
+    {
+      "id": "p67",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.1016/j.ijhcs.2024.103364"
+      }
+    },
+    {
+      "id": "p68",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.1109/tits.2024.3451144"
+      }
+    },
+    {
+      "id": "p69",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.1109/taffc.2020.2995769"
+      }
+    },
+    {
+      "id": "p70",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.1109/tnsre.2024.3365197"
+      }
+    },
+    {
+      "id": "p71",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.1109/smc52423.2021.9658731"
+      }
+    },
+    {
+      "id": "p72",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.1038/s41467-025-67657-w"
+      }
+    },
+    {
+      "id": "p73",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.1371/journal.pone.0076923"
+      }
+    },
+    {
+      "id": "p74",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.3390/math10091588"
+      }
+    },
+    {
+      "id": "p75",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.1016/j.aei.2024.102563"
+      }
+    },
+    {
+      "id": "p76",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.1016/j.cmpb.2026.109251"
+      }
+    },
+    {
+      "id": "p77",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.1109/tvcg.2025.3549581"
+      }
+    },
+    {
+      "id": "p78",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.1186/s13040-023-00336-y"
+      }
+    },
+    {
+      "id": "p79",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.1016/j.bspc.2025.108783"
+      }
+    },
+    {
+      "id": "p80",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.1145/3746027.3754820"
+      }
+    },
+    {
+      "id": "p81",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.1109/icftic54370.2021.9647102"
+      }
+    },
+    {
+      "id": "p82",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.1016/j.inffus.2026.104187"
+      }
+    },
+    {
+      "id": "p83",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.1016/j.neunet.2026.109076"
+      }
+    },
+    {
+      "id": "p84",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.15680/ijirset.2014.0312047"
+      }
+    },
+    {
+      "id": "p85",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.1101/2024.12.11.627386"
+      }
+    },
+    {
+      "id": "p86",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.1049/ic.2008.0691"
+      }
+    },
+    {
+      "id": "p87",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.1109/tnsre.2026.3692911"
+      }
+    },
+    {
+      "id": "p88",
+      "status": "unverified",
+      "method": null,
+      "confidence": null,
+      "reason": "crossref_unverified",
+      "identifiers": {
+        "doi": "10.5281/zenodo.6522746"
+      }
+    },
+    {
+      "id": "p89",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.1109/cyber59472.2023.10256504"
+      }
+    },
+    {
+      "id": "p90",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.1109/jiot.2026.3701990/mm1"
+      }
+    },
+    {
+      "id": "p91",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.1088/1742-6596/3366/1/012027"
+      }
+    },
+    {
+      "id": "p92",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.1016/j.inffus.2026.104729"
+      }
+    },
+    {
+      "id": "p93",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.1145/3767308.3835554"
+      }
+    },
+    {
+      "id": "p94",
+      "status": "verified",
+      "method": "crossref",
+      "confidence": "high",
+      "reason": null,
+      "identifiers": {
+        "doi": "10.1145/3767308.3836589"
+      }
+    }
+  ]
+}

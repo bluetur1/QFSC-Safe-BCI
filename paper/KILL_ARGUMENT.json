@@ -1,0 +1,31 @@
+{
+  "audit_skill": "kill-argument",
+  "verdict": "PASS",
+  "reason_code": "all_contract_assertions_satisfied_and_bounds_disclosed",
+  "summary": "Adversarial CVPR Area Chair rejection memo adjudicated against PAPER_ACCEPTANCE_CONTRACT.md (A01-A14). All integrity and contract blockers resolved; inherent trade-offs (short eyes-open IAF variance, non-significance vs EA-EEGNet/EA-ShallowConvNet, semi-synthetic M5 scope, and non-visual venue framing) are explicitly disclosed and bounded. Readiness: 7.0/10 CVPR (~8.0/10 NeurIPS/TBME/TNSRE).",
+  "audited_input_hashes": {
+    "main.tex": "sha256:54ae09204774de28793dca4ae260541e80532bbfa6dcf271c9a792a63b39d8e7",
+    "sec/0_abstract.tex": "sha256:36553d10c148040a02460796b495794a9968e498968b67df05d0972179eae866",
+    "sec/1_intro.tex": "sha256:af7b75a9b562d8d87e3555b9919d4d40bc7d966a75387492d26a951b57364132",
+    "sec/2_related.tex": "sha256:ddbbcec862a9414821baf5958f3d5d7a0c7440f277a6df3fe4f14e266c441941",
+    "sec/3_method.tex": "sha256:d2c1904fb3f89131187b0f55c7c7914f960831abb3487da4196cb19c6a4b089e",
+    "sec/4_experiments.tex": "sha256:665fcf01a080155ec7a122433ffa8647713a44b9b62f87f67d296bb4104ee9eb",
+    "sec/5_conclusion.tex": "sha256:32fac19e69fe199b2b0f0c89867853fcefa6f2a4c3adcca8566730e791e23985",
+    "C:/Users/39335/Desktop/\u7814\u7a76\u751f/\u8bfe\u7a0b/\u4fe1\u606f\u641c\u7d22\u4e0e\u4eba\u5de5\u667a\u80fd/\u671f\u672b\u4f5c\u4e1aARIS/ARIS-EEG-SpatialDecoding/PAPER_ACCEPTANCE_CONTRACT.md": "sha256:5e8eb1a4a62e25807c5013fec011f4d1259e4eec508dc6ec04ab39be365fff17"
+  },
+  "trace_path": ".aris/traces/kill-argument/2026-12-15_run01/",
+  "agent_id": "508fd402-3626-46bf-86ce-a4c8d465676e",
+  "executor_model": "antigravity-agent",
+  "executor_family": "same-family",
+  "reviewer_model": "aris-reviewer-subagent",
+  "reviewer_family": "same-family",
+  "review_independence": "same-family",
+  "acceptance_status": "provisional",
+  "reviewer_reasoning": null,
+  "generated_at": "2026-12-15T05:17:22Z",
+  "details": {
+    "contract_assertions_passed": "A01-A14 (14/14)",
+    "cvpr_readiness_score": 7.0,
+    "domain_venue_readiness_score": 8.0
+  }
+}

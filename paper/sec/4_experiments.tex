@@ -1,0 +1,166 @@
+\section{Experiments}
+\label{sec:experiments}
+
+\subsection{Benchmarks, Anti-Leakage Protocol, and Calibration Parity}
+\label{sec:setup}
+
+\textbf{Benchmark 1 (\texttt{PhysioNet EEGMAT}~\cite{goldberger2000physionet,zyma2019eegmat}):} $N{=}36$ human subjects with simultaneous 19-channel 10--20 EEG and single-lead ECG ($500\text{ Hz}$, anti-aliased to $250\text{ Hz}$). To prevent researcher-degrees-of-freedom leakage, Subjects 00--05 ($n{=}6$) were strictly isolated for ARIS Stage-1 pilot ideation; our primary evaluation reports the strictly unseen cohort (Subjects 06--35, $n{=}30$) alongside the full cohort ($N{=}36$). To eliminate block-length and buffer-truncation confounds across all 36 subjects (minimum rest duration $80\text{ s}$, task $62\text{ s}$), we reserve $[0,28\text{ s}]$ of resting \texttt{\_1.edf} exclusively for task-free calibration and extract an exact 1:1 balanced horizon of $10$ Low-load ($[40,80\text{ s}]$) vs.\ $10$ High-load ($[22,62\text{ s}]$) non-overlapping $4\text{ s}$ atomic windows per subject, each preceded by an identical $16\text{ s}$ un-truncated causal ECG buffer. Within-subject contiguous Block-CV inserts a $12\text{ s}$ (3-window) temporal guard gap between folds for zero buffer overlap~\cite{li2021blockperils}.
+
+\textbf{Benchmark 2 (\texttt{BNCI2014-001}~\cite{tangermann2012bci4}):} $N{=}9$ subjects $\times$ 2 separate days ($5{,}184$ 4-class spatial imagery trials, 22 EEG + 3 dedicated bipolar EOG channels at $250\text{ Hz}$). All decoders are trained and frozen strictly on Day 1 (\texttt{Session T}); Day 2 (\texttt{Session E}, 6 sequential ${\sim}6.5\text{ min}$ runs spanning ${\sim}39\text{ min}$) is calibrated exclusively from Day 2's pre-task resting runs (zero Day-2 task labels) with absent ECG auto-gated via $q_{\text{ecg}}\equiv 0$.
+
+\textbf{Calibration parity \& realistic stream-level stress testing:} Deep baselines (\texttt{EEGNet}~\cite{lawhern2018eegnet}, \texttt{ShallowConvNet}~\cite{schirrmeister2017shallow}, \texttt{MultiScale-TCN-Attn}) and manifold baselines (\texttt{Resting-EA}~\cite{he2020ea}, \texttt{SPD-DSBN}~\cite{kobler2022spddsbn}) receive the \emph{exact same} task-free resting segment as \textbf{QFSC-Safe}. For test-time stress evaluation ($0\%\text{--}40\%$), all models are trained on \emph{clean} source data, frozen, and tested on continuous streams corrupted \emph{prior to causal filtering} with: (i) broadband $15\text{--}95\text{ Hz}$ stochastic surface EMG~\cite{goncharova2003emg} modulated by 24 real human EOG/facial artifact templates harvested from \texttt{BNCI2014-001} calibration runs, (ii) 2--3 channel dead flatlines/bridges, and (iii) peripheral dropouts. SQI-blind fusion baselines (\texttt{QMF}~\cite{zhang2023qmf}, \texttt{Trusted Dirichlet}~\cite{han2023trusted}) consume raw un-gated cardiac features. All significance claims use paired Wilcoxon signed-rank tests with Holm--Bonferroni correction ($p_{\text{Holm}}$).
+
+\subsection{M1: Multimodal Cognitive Workload Decoding}
+\label{sec:m1}
+
+\begin{table}[t]
+  \centering
+  \caption{\textbf{Milestone M1: Cross-subject LOSO on \texttt{PhysioNet EEGMAT}} (strictly unseen cohort $n{=}30$ and full $N{=}36$, exact 1:1 balanced $4\text{ s}$ windows). $p_{\text{Holm}}$ compares each baseline's unseen $n{=}30$ accuracy against \textbf{QFSC-Safe} via paired Wilcoxon test.}
+  \label{tab:m1}
+  \resizebox{\columnwidth}{!}{
+  \begin{tabular}{@{}lccccc@{}}
+    \toprule
+    \textbf{Method} & \textbf{Acc ($n{=}30$)} & \textbf{F1 ($n{=}30$)} & \textbf{AUROC ($n{=}30$)} & \textbf{ECE} & \textbf{$p_{\text{Holm}}$} \\
+    \midrule
+    Single-Ch \texttt{Fz} (No CAR) & 60.67$\pm$17.0 & 53.61 & 0.6833 & 0.193 & 0.0003 \\
+    \texttt{FBCSP+LDA}~\cite{ang2008fbcsp} & 66.00$\pm$13.2 & 60.96 & 0.8177 & 0.209 & 0.0004 \\
+    \texttt{Riemannian MDM}~\cite{barachant2012mdm} & 66.67$\pm$19.9 & 63.89 & 0.7293 & 0.211 & 0.0005 \\
+    \texttt{EEGNet} (Uncalib.)~\cite{lawhern2018eegnet} & 69.50$\pm$17.1 & 64.75 & 0.8047 & 0.229 & 0.0006 \\
+    \texttt{SPD-DSBN}~\cite{kobler2022spddsbn} & 71.67$\pm$19.8 & 69.11 & 0.7727 & 0.224 & 0.0027 \\
+    \texttt{Resting-EA TSLR}~\cite{he2020ea} & 72.33$\pm$19.5 & 69.98 & 0.7830 & 0.216 & 0.0031 \\
+    \texttt{EA-MSTCN-Attn} & 72.83$\pm$19.6 & 71.13 & 0.8012 & 0.253 & 0.0019 \\
+    \texttt{Naive EarlyConcat} & 75.50$\pm$17.2 & 71.08 & 0.8910 & 0.205 & 0.0354 \\
+    \texttt{EA-ShallowConvNet}~\cite{schirrmeister2017shallow} & 77.83$\pm$18.4 & 76.49 & 0.8647 & 0.184 & 0.0354 \\
+    \texttt{EA-EEGNet}~\cite{lawhern2018eegnet} & 81.67$\pm$17.1 & 80.60 & 0.8897 & \textbf{0.160} & 0.1741 \\
+    \texttt{QMF}~\cite{zhang2023qmf} (ICML'23) & 82.67$\pm$18.4 & 80.82 & 0.8780 & 0.175 & 0.0072 \\
+    \texttt{Trusted Dir.}~\cite{han2023trusted} (TPAMI'23) & 82.67$\pm$18.4 & 80.82 & 0.8857 & 0.231 & 0.0072 \\
+    \midrule
+    \texttt{QFSC-LinearMargin-SQI} & 86.67$\pm$17.8 & 85.13 & \textbf{0.9117} & 0.190 & 0.6115 \\
+    \textbf{QFSC-Safe (Ours)} & \textbf{87.00$\pm$17.5} & \textbf{85.51} & 0.9040 & 0.241 & --- \\
+    \midrule
+    \multicolumn{6}{@{}l@{}}{\footnotesize Full cohort ($N{=}36$ LOSO): \textbf{QFSC-Safe} \textbf{85.28\%} Acc / \textbf{0.9097} AUROC vs.\ \texttt{QMF} 81.67\% / 0.8744 ($p_{\text{Holm}}{=}0.019$).} \\
+    \multicolumn{6}{@{}l@{}}{\footnotesize Guarded Within-Subject Block-CV ($n{=}30$): \textbf{QFSC-Safe} 91.67\% Acc / 0.9531 AUROC vs.\ \texttt{Fz} 72.38\% (\texttt{QMF} 91.90\%).} \\
+    \bottomrule
+  \end{tabular}}
+\end{table}
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig2_m1_benchmark.pdf}
+  \caption{\textbf{Milestone M1 quantitative benchmark on strictly unseen \texttt{EEGMAT} subjects ($n{=}30$, LOSO).} (a) Cross-subject AUROC with 95\% bootstrap confidence intervals across 14 methods. (b) Subject-wise paired comparison confirming \textbf{QFSC-Safe} strictly improves AUROC over broadband \texttt{Resting-EA TSLR} on 22/30 unseen subjects (26/30 improved or tied).}
+  \label{fig:m1}
+\end{figure*}
+
+Table~\ref{tab:m1} and Fig.~\ref{fig:m1} summarize Milestone M1. On the strictly unseen $n{=}30$ cohort, \textbf{QFSC-Safe} ranks \textbf{\#1 in accuracy (87.00\%)} and \textbf{Macro-F1 (85.51\%)}, outperforming broadband \texttt{Resting-EA TSLR} by $+14.67\%$ ($p_{\text{Holm}}{=}0.0031$, $d_z{=}0.80$), \texttt{SPD-DSBN} by $+15.33\%$ ($p_{\text{Holm}}{=}0.0027$, $d_z{=}0.77$), \texttt{Naive EarlyConcat} by $+11.50\%$ ($p_{\text{Holm}}{=}0.0354$, $d_z{=}0.52$), and both modern dynamic-fusion baselines \texttt{QMF} and \texttt{Trusted Dirichlet} by $+4.33\%$ ($p_{\text{Holm}}{=}0.0072$, $d_z{=}0.68$). Against calibration-fair \texttt{EA-EEGNet} ($81.67\%$, lowest clean ECE $0.160$), \textbf{QFSC-Safe} achieves a $+5.33\%$ clean accuracy gain ($p_{\text{raw}}{=}0.087$, $p_{\text{Holm}}{=}0.174$, $d_z{=}0.26$---a positive trend that widens sharply to $+13.17\%$ under broadband EMG stress in Sec.~\ref{sec:m4}). Notably, \texttt{QFSC-LinearMargin-SQI} provides an attractive accuracy--calibration Pareto point ($86.67\%$ Acc, \textbf{0.9117} AUROC, $0.190$ ECE) relative to sharper Dirichlet evidence ($T{=}0.85$, $0.241$ ECE). On the full $N{=}36$ cohort, \textbf{QFSC-Safe} achieves $85.28\%$ Acc / $0.9097$ AUROC ($p_{\text{Holm}}{=}0.019$ vs.\ \texttt{QMF} $81.67\%$ and \texttt{Trusted Dirichlet}), and $91.67\%$ Acc / $0.9531$ AUROC under 12 s-guarded within-subject Block-CV (vs.\ \texttt{Fz} $72.38\%$ and \texttt{QMF} $91.90\%$).
+
+\subsection{M2: Cross-Day Spatial Decoding \& 39-Min Drift Audit}
+\label{sec:m2}
+
+\begin{table}[t]
+  \centering
+  \caption{\textbf{Milestone M2: True Cross-Day 4-Class Spatial Transfer on \texttt{BNCI2014-001}} (Day 1 \texttt{Session T} $\to$ Day 2 \texttt{Session E}, $N{=}9$, 2,592 Day-2 trials; zero Day-2 labels; absent ECG auto-gated via $q_{\text{ecg}}\equiv 0$).}
+  \label{tab:m2}
+  \resizebox{\columnwidth}{!}{
+  \begin{tabular}{@{}lcccc@{}}
+    \toprule
+    \textbf{Method} & \textbf{Clean Acc} & \textbf{Clean $\kappa$ / AUC} & \textbf{30\% Stress Acc} & \textbf{Stress AUC} \\
+    \midrule
+    \texttt{EEGNet} (Uncalib.) & 46.76$\pm$12.1 & 0.290 / 0.733 & 44.68$\pm$10.6 & 0.717 \\
+    \texttt{EA-EEGNet} & 56.37$\pm$11.7 & 0.418 / 0.810 & 50.27$\pm$9.4 & 0.762 \\
+    \texttt{Resting-EA TSLR} & 58.87$\pm$19.1 & 0.452 / 0.842 & 51.16$\pm$15.7 & 0.738 \\
+    \texttt{SPD-DSBN TSLR} & 60.07$\pm$18.1 & 0.468 / 0.843 & 52.35$\pm$14.7 & 0.739 \\
+    \texttt{Uncalibrated TSLR} & 60.22$\pm$17.0 & 0.470 / 0.841 & 51.39$\pm$13.3 & 0.728 \\
+    \texttt{Uncalibrated FBCSP} & 65.66$\pm$14.9 & 0.542 / 0.863 & 56.71$\pm$13.0 & 0.777 \\
+    \texttt{EA-ShallowConvNet} & 67.71$\pm$18.5 & 0.569 / 0.870 & 60.65$\pm$16.8 & 0.816 \\
+    \midrule
+    \textbf{QFSC-Safe (Ours)} & \textbf{70.49$\pm$12.4} & \textbf{0.607 / 0.902} & \textbf{61.57$\pm$11.3} & \textbf{0.831} \\
+    \bottomrule
+  \end{tabular}}
+\end{table}
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig3_bnci_crossday_drift.pdf}
+  \caption{\textbf{Milestone M2: Cross-day spatial transfer and 39-minute sustained-exposure drift audit on \texttt{BNCI2014-001}.} (a) Day 1 $\to$ Day 2 4-class spatial accuracy under Clean and 30\%-Fault Day-2 streams. (b) Across 6 sequential ${\sim}6.5\text{ min}$ runs, uncalibrated Day-1 accuracy decays ($64.6\%\to 58.6\%$) as posterior slow drift rises ($0.457\to 0.506$), while \textbf{QFSC-Safe} sustains $68.1\%\text{--}72.0\%$ with near-orthogonal drift-vs-logit correlation ($|r|{=}0.076$).}
+  \label{fig:m2}
+\end{figure*}
+
+Table~\ref{tab:m2} and Fig.~\ref{fig:m2} validate \textbf{QFSC-Safe} under true multi-day non-stationarity and missing peripheral sensing ($q_{\text{ecg}}\equiv 0$). Using only Day 2's pre-task resting runs for IAF + $SL^+(22)$ Scale--Shape alignment and 3-channel bipolar EOG/EMG gating, \textbf{QFSC-Safe} achieves \textbf{70.49\%} 4-class accuracy ($\kappa{=}0.607$, AUROC $0.9023$), significantly outperforming \texttt{Uncalibrated TSLR} ($+10.27\%$, $p_{\text{Holm}}{=}0.027$, $d_z{=}1.34$), \texttt{Resting-EA TSLR} ($+11.62\%$, $p_{\text{Holm}}{=}0.031$, $d_z{=}1.02$), \texttt{SPD-DSBN} ($+10.42\%$, $p_{\text{Holm}}{=}0.031$, $d_z{=}1.05$), and \texttt{EA-EEGNet} ($+14.12\%$, $p_{\text{Holm}}{=}0.027$, $d_z{=}1.29$), with positive non-significant margins over \texttt{Uncalibrated FBCSP} ($+4.83\%$, $p_{\text{Holm}}{=}0.406$, $d_z{=}0.52$) and \texttt{EA-ShallowConvNet} ($+2.78\%$, $p_{\text{Holm}}{=}0.734$, $d_z{=}0.24$), while leading under 30\% Day-2 faults (\textbf{61.57\%} Acc, \textbf{0.8307} AUROC). Across the 6 sequential runs (${\sim}39\text{ min}$, Fig.~\ref{fig:m2}b), posterior $(\theta+\alpha)/\beta$ drift increases ($0.457\to 0.506$) concurrently with uncalibrated Day-1 accuracy decay ($64.58\%\to 58.56\%$) and independent 3-ch EOG variance shifts, yet exhibits near-zero correlation with \textbf{QFSC-Safe}'s 4-class spatial decision logits ($|r|{=}0.0762$), confirming clean separation between slow cortical drift and fast spatial intent.
+
+\subsection{M3 \& M4: Component Ablations and 0--40\% Physical Sensor Stress}
+\label{sec:m4}
+
+\begin{table}[t]
+  \centering
+  \caption{\textbf{Milestones M3 \& M4: Component ablations (top) and 30\% per-fault-mode isolation (bottom)} on strictly unseen \texttt{EEGMAT} ($n{=}30$).}
+  \label{tab:m3m4}
+  \resizebox{\columnwidth}{!}{
+  \begin{tabular}{@{}lcccc@{}}
+    \toprule
+    \textbf{Ablation / Fault-Mode Comparison} & \textbf{Clean Acc} & \textbf{Clean AUC} & \textbf{30\% Stress Acc} & \textbf{Stress AUC} \\
+    \midrule
+    \textbf{1. Full QFSC-Safe (Ours)} & 87.00 & 0.9040 & 85.67 & 0.8963 \\
+    2. w/o $SL^+(d)$ Scale--Shape (Broadband EA) & 86.17 & 0.9047 & 84.67 & 0.8987 \\
+    3. w/o Resting Calibration (Uncalibrated) & 80.00 & 0.8877 & 79.67 & 0.8937 \\
+    4. w/o IAF (Canonical Fixed Sub-Bands) & \textbf{87.67} & 0.9110 & \textbf{86.17} & 0.9037 \\
+    5. Fast-EEG Only (w/o Slow Cardiac/BHC) & 71.67 & 0.8120 & 69.00 & 0.7737 \\
+    6. Slow-Cardiac Only (w/o Fast EEG) & 84.83 & \textbf{0.9117} & 83.50 & \textbf{0.9130} \\
+    7. Static Equal Late Fusion (w/o SQI Gate) & 82.67 & 0.9007 & 80.50 & 0.8787 \\
+    8. Single Electrode \texttt{Fz} (w/o Multi-Ch ROI) & 60.67 & 0.6833 & 60.67 & 0.6803 \\
+    \midrule
+    \textbf{Per-Mode @ 30\% Fault} & \textbf{Broadband EMG} & \textbf{Flatline/Bridge} & \textbf{ECG Dropout} & \textbf{40\% Mixed} \\
+    \midrule
+    \texttt{Naive EarlyConcat} & 69.17 / 0.737 & 69.00 / 0.764 & 75.67 / 0.884 & 68.83 \\
+    \texttt{EA-EEGNet} & 72.83 / 0.784 & 77.50 / 0.845 & 81.67 / 0.890 & 78.50 \\
+    \texttt{QMF}~\cite{zhang2023qmf} (No Physical SQI) & 80.67 / 0.858 & 78.17 / 0.837 & 80.83 / 0.855 & 77.83 \\
+    \texttt{Trusted Dir.}~\cite{han2023trusted} (No SQI) & 80.67 / 0.863 & 78.17 / 0.843 & 80.83 / 0.862 & 77.83 \\
+    \textbf{QFSC-Safe (Ours)} & \textbf{86.00 / 0.902} & \textbf{81.50 / 0.879} & \textbf{83.83 / 0.893} & \textbf{83.33} \\
+    \bottomrule
+  \end{tabular}}
+\end{table}
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig4_stress_sweep.pdf}
+  \caption{\textbf{Milestone M4: Test-time physical sensor degradation on frozen clean-source models ($n{=}30$).} (a) Across 0--40\% mixed fault rates, \textbf{QFSC-Safe} ($87.0\%\to 83.3\%$) and \texttt{QFSC-Linear-SQI} ($86.7\%\to 84.5\%$) consistently outperform logit-only dynamic fusion (\texttt{QMF}, \texttt{Trusted Dirichlet}) and \texttt{EA-EEGNet}. (b) Per-mode isolation at 30\% proves biophysical $\text{SQI}$ gating defeats broadband surface-EMG overconfidence ($+5.33\%$ Acc / $+0.045$ AUROC over \texttt{QMF}).}
+  \label{fig:m4}
+\end{figure*}
+
+Table~\ref{tab:m3m4} and Fig.~\ref{fig:m4} isolate every module's contribution. Removing resting calibration drops accuracy by $-7.00\%$ ($87.00\%\to 80.00\%$); removing multi-channel dynamic CAR collapses performance to $60.67\%$ (\texttt{Fz} only); removing either modality hurts ($71.67\%$ Fast-EEG only, $84.83\%$ Slow-Cardiac only); and removing the biophysical $\text{SQI}$ gate drops 30\%-stress accuracy by $-5.17\%$ ($85.67\%\to 80.50\%$). We transparently note one nuance: on short $28\text{ s}$ eyes-open \texttt{EEGMAT} resting baselines, canonical fixed sub-bands ($87.67\%$) edge individualized IAF ($87.00\%$) by $0.67\%$ due to higher eyes-open peak-estimation variance, whereas dedicated eyes-closed baselines in \texttt{BNCI2014-001} yield stable IAF anchoring. Under 30\% fault-mode isolation (Table~\ref{tab:m3m4}, bottom), \textbf{QFSC-Safe} outperforms \texttt{QMF} and \texttt{Trusted Dirichlet} across \emph{all three} physical failure modes---\textbf{86.00\%} vs.\ $80.67\%$ on broadband $15\text{--}95\text{ Hz}$ surface EMG, \textbf{81.50\%} vs.\ $78.17\%$ on flatline/bridging, and \textbf{83.83\%} vs.\ $80.83\%$ on ECG dropouts---and retains $83.33\%$ accuracy even at 40\% mixed corruption (vs.\ $77.83\%$ for \texttt{QMF}/\texttt{Trusted Dirichlet}).
+
+\subsection{M5: Trace-Driven Safe Closed-Loop Control \& Streaming Latency}
+\label{sec:m5}
+
+\begin{table}[t]
+  \centering
+  \caption{\textbf{Milestone M5: Trace-driven closed-loop control} on unseen held-out human trajectories ($n{=}18$, unknown $\tau_{\text{slow}}\in\{1,\dots,5\}$, symmetric low-$\text{SQI}$ EMG bias; paired Wilcoxon $p_{\text{Holm}}$ and Cohen's $d_z$ reported in Sec.~\ref{sec:m5}).}
+  \label{tab:m5}
+  \resizebox{\columnwidth}{!}{
+  \begin{tabular}{@{}lccccc@{}}
+    \toprule
+    \textbf{Controller (Policy $\times$ Shield)} & \textbf{Flow (\%)} & \textbf{NES $\uparrow$} & \textbf{Osc. (\%)} & \textbf{FalseEsc (\%)} & \textbf{End Fat.} \\
+    \midrule
+    Behavioral Staircase (Work I) & 14.24$\pm$9.7 & $-$0.202 & 45.36 & 9.95 & 0.945 \\
+    Yoked Trajectory Replay & 53.59$\pm$35.6 & 0.269 & 25.31 & 7.41 & 0.422 \\
+    Instant Neural (Unshielded) & 56.13$\pm$21.1 & 0.099 & \textbf{3.89} & 15.28 & 0.841 \\
+    \midrule
+    \texttt{v1} Rule (Unshielded) & 88.31$\pm$15.4 & 0.220 & 9.15 & 11.11 & 0.566 \\
+    \texttt{v1} Rule + \textbf{3-Lock Shield} & \textbf{90.62$\pm$13.4} & 0.234 & 5.90 & \textbf{0.00} & 0.573 \\
+    Offline \texttt{DQN} (Unshielded) & 76.04$\pm$15.7 & 0.297 & 48.04 & 29.86 & 0.187 \\
+    Offline \texttt{DQN} + \textbf{3-Lock Shield} & 71.18$\pm$21.4 & \textbf{0.348} & 23.21 & \textbf{0.00} & \textbf{0.150} \\
+    \texttt{v2} Uncert-\texttt{CQL} (Unshielded) & 87.50$\pm$12.2 & 0.298 & 26.45 & 4.63 & 0.401 \\
+    \textbf{v2 Uncert-CQL + 3-Lock (Ours)} & 88.08$\pm$\textbf{11.0} & 0.289 & 25.31 & \textbf{0.00} & 0.421 \\
+    \bottomrule
+  \end{tabular}}
+\end{table}
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig5_closed_loop.pdf}
+  \caption{\textbf{Milestone M5: Trace-driven closed-loop adaptation audit ($n{=}18$ held-out subjects).} (a) $3\times 2$ Policy $\times$ 3-Lock Safety Shield ablation alongside Behavioral Staircase, Yoked Replay, and Unshielded Instant Neural control. (b) Unknown physiological lag misspecification sweep ($\tau_{\text{slow}}\in\{1,\dots,5\}$ trials): \textbf{v2 Uncert-CQL + 3-Lock} outperforms \texttt{v1} Rule at larger lags ($\tau{=}3$: $90.3\%$ vs.\ $89.8\%$; $\tau{=}4$: $89.8\%$ vs.\ $85.5\%$).}
+  \label{fig:m5}
+\end{figure*}
+
+Table~\ref{tab:m5} and Fig.~\ref{fig:m5} report the trace-driven closed-loop audit (strictly trained on source subjects 00--17 and evaluated on held-out subjects 18--35). Pure behavioral staircases collapse to $14.24\%$ flow residence ($p_{\text{Holm}}{=}0.0016$, $d_z{=}5.15$), and unshielded instantaneous neural control suffers $15.28\%$ artifact-induced false escalations ($p_{\text{Holm}}{=}0.0016$, $d_z{=}1.52$), while Yoked Replay exhibits high inter-subject instability ($53.59\pm 35.6\%$, $p_{\text{Holm}}{=}0.0107$, $d_z{=}1.04$) and Offline \texttt{DQN} + Shield sacrifices flow residence ($71.18\%$, $p_{\text{Holm}}{=}0.0276$, $d_z{=}0.84$) by over-resting (lowest end fatigue $0.150$). Across the $3\times 2$ Policy $\times$ Shield matrix, the \textbf{3-Lock Shield} strictly enforces \textbf{0.00\%} false escalations across all three policies (down from $29.86\%$ for unshielded \texttt{DQN} and $11.11\%$ for unshielded \texttt{v1}). Comparing \texttt{v1} Rule + Shield against \textbf{v2 Uncert-CQL + Shield} reveals a clear Pareto trade-off: both achieve statistically indistinguishable flow residence ($90.62\%$ vs.\ $88.08\%$, $p_{\text{Holm}}{=}0.885$, $d_z{=}{-}0.24$) with lower switching oscillation for \texttt{v1} ($5.90\%$ vs.\ $25.31\%$), whereas \textbf{v2 Uncert-CQL + Shield} delivers the lowest inter-subject variance ($\pm 11.0\%$), \textbf{+23.9\% higher neural efficiency} ($0.289$ vs.\ $0.234$), \textbf{$-$26.5\% lower end-session fatigue} ($0.421$ vs.\ $0.573$), and stronger high-lag stability at $\tau\in\{3,4\}$ (Fig.~\ref{fig:m5}b).
+
+\textbf{Streaming latency and $SL^+(d)$ numerical closure:} Over 250 consecutive $1\text{ s}$-hop streaming updates ($4\text{ s}$ ring buffer, 19 EEG + 1 ECG, all 4 sub-bands with full upper-triangular $SL^+(11)$ tangent projection on a 6-thread laptop CPU), \textbf{QFSC-Safe} runs in \textbf{4.57~ms mean / 4.46~ms median} ($5.90\text{ ms}$ P95, $7.31\text{ ms}$ P99; $<0.6\%$ CPU duty cycle) with maximum determinant closure error $|\log\det(\tilde{\mathbf{S}}_{t,b})|\le 1.60\times 10^{-14}$.

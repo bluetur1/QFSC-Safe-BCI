@@ -1,0 +1,14 @@
+{
+  "n_calls": 250,
+  "n_subbands": 4,
+  "full_upper_tangent": true,
+  "streaming_hop_sec": 1.0,
+  "window_sec": 4.0,
+  "latency_mean_ms": 4.572,
+  "latency_median_ms": 4.46,
+  "latency_p95_ms": 5.895,
+  "latency_p99_ms": 7.31,
+  "meets_sub_5ms_budget": false,
+  "sl_plus_max_logdet_error": 1.5987211554602254e-14,
+  "unit_trace_congruence_trace_drift": 10.9415
+}

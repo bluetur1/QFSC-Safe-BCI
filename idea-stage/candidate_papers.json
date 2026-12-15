@@ -1,0 +1,1630 @@
+[
+  {
+    "title": "PhysioBank, PhysioToolkit, and PhysioNet",
+    "authors": [
+      "Ary L. Goldberger",
+      "Luis A. N. Amaral",
+      "Leon Glass",
+      "Jeffrey M. Hausdorff",
+      "Plamen Ch. Ivanov",
+      "Roger G. Mark",
+      "Joseph E. Mietus",
+      "George B. Moody",
+      "Chung-Kang Peng",
+      "H. Eugene Stanley"
+    ],
+    "year": 2000,
+    "venue": "Circulation",
+    "doi": "10.1161/01.cir.101.23.e215",
+    "cited_by_count": 12858,
+    "source": "crossref_direct",
+    "id": "p01",
+    "arxiv_id": null
+  },
+  {
+    "title": "EEGNet: a compact convolutional neural network for EEG-based brain–computer interfaces",
+    "authors": [
+      "Vernon J Lawhern",
+      "Amelia J Solon",
+      "Nicholas R Waytowich",
+      "Stephen M Gordon",
+      "Chou P Hung",
+      "Brent J Lance"
+    ],
+    "year": 2018,
+    "venue": "Journal of Neural Engineering",
+    "doi": "10.1088/1741-2552/aace8c",
+    "cited_by_count": 5323,
+    "source": "crossref",
+    "id": "p02",
+    "arxiv_id": null
+  },
+  {
+    "title": "Deep CORAL: Correlation Alignment for Deep Domain Adaptation",
+    "authors": [
+      "Baochen Sun",
+      "Kate Saenko"
+    ],
+    "year": 2016,
+    "venue": "Lecture notes in computer science",
+    "doi": "10.1007/978-3-319-49409-8_35",
+    "cited_by_count": 5265,
+    "openalex_id": "https://openalex.org/W2964288524",
+    "query": "Return of frustratingly easy domain adaptation Sun CORAL",
+    "id": "p03",
+    "arxiv_id": null
+  },
+  {
+    "title": "Deep learning with convolutional neural networks for EEG decoding and visualization",
+    "authors": [
+      "Robin Tibor Schirrmeister",
+      "Jost Tobias Springenberg",
+      "Lukas Dominique Josef Fiederer",
+      "Martin Glasstetter",
+      "Katharina Eggensperger",
+      "Michael Tangermann",
+      "Frank Hutter",
+      "Wolfram Burgard",
+      "Tonio Ball"
+    ],
+    "year": 2017,
+    "venue": "Human Brain Mapping",
+    "doi": "10.1002/hbm.23730",
+    "cited_by_count": 3885,
+    "source": "crossref_direct",
+    "id": "p04",
+    "arxiv_id": null
+  },
+  {
+    "title": "A well-conditioned estimator for large-dimensional covariance matrices",
+    "authors": [
+      "Olivier Ledoit",
+      "Michael Wolf"
+    ],
+    "year": 2004,
+    "venue": "Journal of Multivariate Analysis",
+    "doi": "10.1016/s0047-259x(03)00096-4",
+    "cited_by_count": 2883,
+    "source": "crossref_direct",
+    "id": "p05",
+    "arxiv_id": null
+  },
+  {
+    "title": "BCI2000: A General-Purpose Brain-Computer Interface (BCI) System",
+    "authors": [
+      "G. Schalk",
+      "D.J. McFarland",
+      "T. Hinterberger",
+      "N. Birbaumer",
+      "J.R. Wolpaw"
+    ],
+    "year": 2004,
+    "venue": "IEEE Transactions on Biomedical Engineering",
+    "doi": "10.1109/tbme.2004.827072",
+    "cited_by_count": 2665,
+    "source": "crossref_direct",
+    "id": "p06",
+    "arxiv_id": null
+  },
+  {
+    "title": "Return of Frustratingly Easy Domain Adaptation",
+    "authors": [
+      "Baochen Sun",
+      "Jiashi Feng",
+      "Kate Saenko"
+    ],
+    "year": 2016,
+    "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+    "doi": "10.1609/aaai.v30i1.10306",
+    "cited_by_count": 2416,
+    "openalex_id": "https://openalex.org/W2963275094",
+    "query": "Return of frustratingly easy domain adaptation Sun CORAL",
+    "id": "p07",
+    "arxiv_id": null
+  },
+  {
+    "title": "A review of classification algorithms for EEG-based brain–computer interfaces: a 10 year update",
+    "authors": [
+      "F Lotte",
+      "L Bougrain",
+      "A Cichocki",
+      "M Clerc",
+      "M Congedo",
+      "A Rakotomamonjy",
+      "F Yger"
+    ],
+    "year": 2018,
+    "venue": "Journal of Neural Engineering",
+    "doi": "10.1088/1741-2552/aab2f2",
+    "cited_by_count": 2266,
+    "source": "crossref_direct",
+    "id": "p08",
+    "arxiv_id": null
+  },
+  {
+    "title": "Optimizing Spatial filters for Robust EEG Single-Trial Analysis",
+    "authors": [
+      "Benjamin Blankertz",
+      "Ryota Tomioka",
+      "Steven Lemm",
+      "Motoaki Kawanabe",
+      "Klaus-robert Muller"
+    ],
+    "year": 2008,
+    "venue": "IEEE Signal Processing Magazine",
+    "doi": "10.1109/msp.2008.4408441",
+    "cited_by_count": 1923,
+    "source": "crossref_direct",
+    "id": "p09",
+    "arxiv_id": null
+  },
+  {
+    "title": "Vergence–accommodation conflicts hinder visual performance and cause visual fatigue",
+    "authors": [
+      "David M. Hoffman",
+      "Ahna R. Girshick",
+      "Kurt Akeley",
+      "Martin S. Banks"
+    ],
+    "year": 2008,
+    "venue": "Journal of Vision",
+    "doi": "10.1167/8.3.33",
+    "cited_by_count": 1443,
+    "source": "crossref_direct",
+    "id": "p10",
+    "arxiv_id": null
+  },
+  {
+    "title": "EEG Conformer: Convolutional Transformer for EEG Decoding and Visualization",
+    "authors": [
+      "Yonghao Song",
+      "Qingqing Zheng",
+      "Bingchuan Liu",
+      "Xiaorong Gao"
+    ],
+    "year": 2023,
+    "venue": "IEEE Transactions on Neural Systems and Rehabilitation Engineering",
+    "doi": "10.1109/tnsre.2022.3230250",
+    "cited_by_count": 1337,
+    "source": "crossref_direct",
+    "id": "p11",
+    "arxiv_id": null
+  },
+  {
+    "title": "Review of the BCI Competition IV",
+    "authors": [
+      "Michael Tangermann",
+      "Klaus-Robert Müller",
+      "Ad Aertsen",
+      "Niels Birbaumer",
+      "Christoph Braun",
+      "Clemens Brunner",
+      "Robert Leeb",
+      "Carsten Mehring",
+      "Kai J. Miller",
+      "Gernot R. Müller-Putz",
+      "Guido Nolte",
+      "Gert Pfurtscheller",
+      "Hubert Preissl",
+      "Gerwin Schalk",
+      "Alois Schlögl",
+      "Carmen Vidaurre",
+      "Stephan Waldert",
+      "Benjamin Blankertz"
+    ],
+    "year": 2012,
+    "venue": "Frontiers in Neuroscience",
+    "doi": "10.3389/fnins.2012.00055",
+    "cited_by_count": 1220,
+    "source": "crossref_direct",
+    "id": "p12",
+    "arxiv_id": null
+  },
+  {
+    "title": "Multiclass Brain–Computer Interface Classification by Riemannian Geometry",
+    "authors": [
+      "A. Barachant",
+      "S. Bonnet",
+      "M. Congedo",
+      "C. Jutten"
+    ],
+    "year": 2012,
+    "venue": "IEEE Transactions on Biomedical Engineering",
+    "doi": "10.1109/tbme.2011.2172210",
+    "cited_by_count": 898,
+    "source": "crossref",
+    "id": "p13",
+    "arxiv_id": null
+  },
+  {
+    "title": "Towards passive brain–computer interfaces: applying brain–computer interface technology to human–machine systems in general",
+    "authors": [
+      "Thorsten O Zander",
+      "Christian Kothe"
+    ],
+    "year": 2011,
+    "venue": "Journal of Neural Engineering",
+    "doi": "10.1088/1741-2560/8/2/025005",
+    "cited_by_count": 813,
+    "source": "crossref_direct",
+    "id": "p14",
+    "arxiv_id": null
+  },
+  {
+    "title": "Filter Bank Common Spatial Pattern (FBCSP) in Brain-Computer Interface",
+    "authors": [
+      "Kai Keng Ang",
+      "Zhang Yang Chin",
+      "Haihong Zhang",
+      "Cuntai Guan"
+    ],
+    "year": 2008,
+    "venue": "2008 IEEE International Joint Conference on Neural Networks (IEEE World Congress on Computational Intelligence)",
+    "doi": "10.1109/ijcnn.2008.4634130",
+    "cited_by_count": 660,
+    "source": "crossref_direct",
+    "id": "p15",
+    "arxiv_id": null
+  },
+  {
+    "title": "Nasal Respiration Entrains Human Limbic Oscillations and Modulates Cognitive Function",
+    "authors": [
+      "Christina Zelano",
+      "Heidi Jiang",
+      "Guangyu Zhou",
+      "Nikita Arora",
+      "Stephan Schuele",
+      "Joshua Rosenow",
+      "Jay A. Gottfried"
+    ],
+    "year": 2016,
+    "venue": "The Journal of Neuroscience",
+    "doi": "10.1523/jneurosci.2586-16.2016",
+    "cited_by_count": 635,
+    "source": "work2_zotero_crossref",
+    "id": "p16",
+    "arxiv_id": null
+  },
+  {
+    "title": "Trusted Multi-View Classification With Dynamic Evidential Fusion",
+    "authors": [
+      "Zongbo Han",
+      "Changqing Zhang",
+      "Huazhu Fu",
+      "Joey Tianyi Zhou"
+    ],
+    "year": 2023,
+    "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+    "doi": "10.1109/tpami.2022.3171983",
+    "cited_by_count": 597,
+    "source": "work2_zotero_crossref",
+    "id": "p17",
+    "arxiv_id": null
+  },
+  {
+    "title": "Transfer Learning for Brain–Computer Interfaces: A Euclidean Space Data Alignment Approach",
+    "authors": [
+      "He He",
+      "Dongrui Wu"
+    ],
+    "year": 2020,
+    "venue": "IEEE Transactions on Biomedical Engineering",
+    "doi": "10.1109/tbme.2019.2913914",
+    "cited_by_count": 557,
+    "source": "crossref_direct",
+    "id": "p18",
+    "arxiv_id": null
+  },
+  {
+    "title": "Fundamentals of physiological computing",
+    "authors": [
+      "Stephen H. Fairclough"
+    ],
+    "year": 2009,
+    "venue": "Interacting with Computers",
+    "doi": "10.1016/j.intcom.2008.10.011",
+    "cited_by_count": 539,
+    "source": "work2_zotero_crossref",
+    "id": "p19",
+    "arxiv_id": null
+  },
+  {
+    "title": "Transfer Learning: A Riemannian Geometry Framework With Applications to Brain–Computer Interfaces",
+    "authors": [
+      "Paolo Zanini",
+      "Marco Congedo",
+      "Christian Jutten",
+      "Salem Said",
+      "Yannick Berthoumieu"
+    ],
+    "year": 2018,
+    "venue": "IEEE Transactions on Biomedical Engineering",
+    "doi": "10.1109/tbme.2017.2742541",
+    "cited_by_count": 425,
+    "source": "crossref",
+    "id": "p20",
+    "arxiv_id": null
+  },
+  {
+    "title": "Review of Eye Tracking Metrics Involved in Emotional and Cognitive Processes",
+    "authors": [
+      "Vasileios Skaramagkas",
+      "Giorgos Giannakakis",
+      "Emmanouil Ktistakis",
+      "Dimitris Manousos",
+      "Ioannis Karatzanis",
+      "Nikolaos Tachos",
+      "Evanthia Tripoliti",
+      "Kostas Marias",
+      "Dimitrios I. Fotiadis",
+      "Manolis Tsiknakis"
+    ],
+    "year": 2023,
+    "venue": "IEEE Reviews in Biomedical Engineering",
+    "doi": "10.1109/rbme.2021.3066072",
+    "cited_by_count": 425,
+    "source": "work2_zotero_crossref",
+    "id": "p21",
+    "arxiv_id": null
+  },
+  {
+    "title": "FBCNet: A Multi-view Convolutional Neural Network for Brain-Computer Interface",
+    "authors": [
+      "Ravikiran Mane",
+      "Effie Chew",
+      "Karen Sui Geok Chua",
+      "Kai Keng Ang",
+      "Neethu Robinson",
+      "A. P. Vinod",
+      "Seong–Whan Lee",
+      "Cuntai Guan"
+    ],
+    "year": 2021,
+    "venue": "arXiv",
+    "doi": "10.48550/arxiv.2104.01233",
+    "cited_by_count": 399,
+    "openalex_id": "https://openalex.org/W3148095804",
+    "query": "FBCNet A multi-view convolutional neural network for brain-computer interface Mane",
+    "id": "p22",
+    "arxiv_id": null
+  },
+  {
+    "title": "Electroencephalograms during Mental Arithmetic Task Performance",
+    "authors": [
+      "Igor Zyma",
+      "Sergii Tukaev",
+      "Ivan Seleznov",
+      "Ken Kiyono",
+      "Anton Popov",
+      "Mariia Chernykh",
+      "Oleksii Shpenkov"
+    ],
+    "year": 2019,
+    "venue": "Data",
+    "doi": "10.3390/data4010014",
+    "cited_by_count": 315,
+    "source": "work2_zotero_crossref",
+    "id": "p23",
+    "arxiv_id": null
+  },
+  {
+    "title": "Riemannian Procrustes Analysis: Transfer Learning for Brain–Computer Interfaces",
+    "authors": [
+      "Pedro Luiz Coelho Rodrigues",
+      "Christian Jutten",
+      "Marco Congedo"
+    ],
+    "year": 2018,
+    "venue": "IEEE Transactions on Biomedical Engineering",
+    "doi": "10.1109/tbme.2018.2889705",
+    "cited_by_count": 309,
+    "openalex_id": "https://openalex.org/W2906104384",
+    "query": "Riemannian Procrustes Analysis Transfer Learning for Brain-Computer Interfaces Rodrigues",
+    "id": "p24",
+    "arxiv_id": null
+  },
+  {
+    "title": "PhysioNet as a global platform for biomedical research",
+    "authors": [
+      "Tom Pollard",
+      "Benjamin Moody",
+      "Li-wei H. Lehman",
+      "Brian J. Gow",
+      "Chrystinne Oliveira Fernandes",
+      "Chen Xie",
+      "Alistair E. W. Johnson",
+      "Roger G. Mark",
+      "Thomas Heldt"
+    ],
+    "year": 2026,
+    "venue": "Nature Health",
+    "doi": "10.1038/s44360-026-00096-z",
+    "cited_by_count": 272,
+    "openalex_id": "https://openalex.org/W7140405555",
+    "query": "PhysioBank PhysioToolkit and PhysioNet Components of a New Research Resource Goldberger",
+    "id": "p25",
+    "arxiv_id": null
+  },
+  {
+    "title": "An Open-source Toolbox for Analysing and Processing PhysioNet Databases in MATLAB and Octave",
+    "authors": [
+      "Ikaro Silva",
+      "George B Moody"
+    ],
+    "year": 2014,
+    "venue": "Journal of Open Research Software",
+    "doi": "10.5334/jors.bi",
+    "cited_by_count": 258,
+    "openalex_id": "https://openalex.org/W2127913883",
+    "query": "PhysioBank PhysioToolkit and PhysioNet Components of a New Research Resource Goldberger",
+    "id": "p26",
+    "arxiv_id": null
+  },
+  {
+    "title": "MOABB: trustworthy algorithm benchmarking for BCIs",
+    "authors": [
+      "Vinay Jayaram",
+      "Alexandre Barachant"
+    ],
+    "year": 2018,
+    "venue": "Journal of Neural Engineering",
+    "doi": "10.1088/1741-2552/aadea0",
+    "cited_by_count": 254,
+    "source": "crossref_direct",
+    "id": "p27",
+    "arxiv_id": null
+  },
+  {
+    "title": "Simultaneous acquisition of EEG and NIRS during cognitive tasks for an open access dataset",
+    "authors": [
+      "Jaeyoung Shin",
+      "Alexander von Lühmann",
+      "Do-Won Kim",
+      "Jan Mehnert",
+      "Han-Jeong Hwang",
+      "Klaus-Robert Müller"
+    ],
+    "year": 2018,
+    "venue": "Scientific Data",
+    "doi": "10.1038/sdata.2018.3",
+    "cited_by_count": 218,
+    "source": "work2_zotero_crossref",
+    "id": "p28",
+    "arxiv_id": null
+  },
+  {
+    "title": "Toward a reliable, automated method of individual alpha frequency (IAF) quantification",
+    "authors": [
+      "Andrew W. Corcoran",
+      "Phillip M. Alday",
+      "Matthias Schlesewsky",
+      "Ina Bornkessel‐Schlesewsky"
+    ],
+    "year": 2018,
+    "venue": "Psychophysiology",
+    "doi": "10.1111/psyp.13064",
+    "cited_by_count": 212,
+    "source": "work2_zotero_crossref",
+    "id": "p29",
+    "arxiv_id": null
+  },
+  {
+    "title": "Multimodal Dynamics: Dynamical Fusion for Trustworthy Multimodal Classification",
+    "authors": [
+      "Zongbo Han",
+      "Fan Yang",
+      "Junzhou Huang",
+      "Changqing Zhang",
+      "Jianhua Yao"
+    ],
+    "year": 2022,
+    "venue": "2022 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+    "doi": "10.1109/cvpr52688.2022.02005",
+    "cited_by_count": 209,
+    "source": "work2_zotero_crossref",
+    "id": "p30",
+    "arxiv_id": null
+  },
+  {
+    "title": "Mixed blocked/event-related designs separate transient and sustained activity in fMRI",
+    "authors": [
+      "Kristina M Visscher",
+      "Francis M Miezin",
+      "James E Kelly",
+      "Randy L Buckner",
+      "David I Donaldson",
+      "Mark P McAvoy",
+      "Vidya M Bhalodia",
+      "Steven E Petersen"
+    ],
+    "year": 2003,
+    "venue": "NeuroImage",
+    "doi": "10.1016/s1053-8119(03)00178-2",
+    "cited_by_count": 201,
+    "source": "work2_zotero_crossref",
+    "id": "p31",
+    "arxiv_id": null
+  },
+  {
+    "title": "Multimodal Fusion for Objective Assessment of Cognitive Workload: A Review",
+    "authors": [
+      "Essam Debie",
+      "Raul Fernandez Rojas",
+      "Justin Fidock",
+      "Michael Barlow",
+      "Kathryn Kasmarik",
+      "Sreenatha Anavatti",
+      "Matt Garratt",
+      "Hussein A. Abbass"
+    ],
+    "year": 2021,
+    "venue": "IEEE Transactions on Cybernetics",
+    "doi": "10.1109/tcyb.2019.2939399",
+    "cited_by_count": 188,
+    "source": "work2_zotero_crossref",
+    "id": "p32",
+    "arxiv_id": null
+  },
+  {
+    "title": "Respiration aligns perception with neural excitability",
+    "authors": [
+      "Daniel S Kluger",
+      "Elio Balestrieri",
+      "Niko A Busch",
+      "Joachim Gross"
+    ],
+    "year": 2021,
+    "venue": "eLife",
+    "doi": "10.7554/elife.70907",
+    "cited_by_count": 188,
+    "source": "work2_zotero_crossref",
+    "id": "p33",
+    "arxiv_id": null
+  },
+  {
+    "title": "Transfer learning for motor imagery based brain–computer interfaces: A tutorial",
+    "authors": [
+      "Dongrui Wu",
+      "Xue Jiang",
+      "Ruimin Peng"
+    ],
+    "year": 2022,
+    "venue": "Neural Networks",
+    "doi": "10.1016/j.neunet.2022.06.008",
+    "cited_by_count": 185,
+    "openalex_id": "https://openalex.org/W4282829678",
+    "query": "Riemannian Procrustes Analysis Transfer Learning for Brain-Computer Interfaces Rodrigues",
+    "id": "p34",
+    "arxiv_id": null
+  },
+  {
+    "title": "The mixed block/event-related design",
+    "authors": [
+      "Steven E. Petersen",
+      "Joseph W. Dubis"
+    ],
+    "year": 2012,
+    "venue": "NeuroImage",
+    "doi": "10.1016/j.neuroimage.2011.09.084",
+    "cited_by_count": 177,
+    "source": "work2_zotero_crossref",
+    "id": "p35",
+    "arxiv_id": null
+  },
+  {
+    "title": "Respiration modulates oscillatory neural network activity at rest",
+    "authors": [
+      "Daniel S. Kluger",
+      "Joachim Gross"
+    ],
+    "year": 2021,
+    "venue": "PLOS Biology",
+    "doi": "10.1371/journal.pbio.3001457",
+    "cited_by_count": 177,
+    "source": "work2_zotero_crossref",
+    "id": "p36",
+    "arxiv_id": null
+  },
+  {
+    "title": "Cardiac sympathetic-vagal activity initiates a functional brain–body response to emotional arousal",
+    "authors": [
+      "Diego Candia-Rivera",
+      "Vincenzo Catrambone",
+      "Julian F. Thayer",
+      "Claudio Gentili",
+      "Gaetano Valenza"
+    ],
+    "year": 2022,
+    "venue": "Proceedings of the National Academy of Sciences",
+    "doi": "10.1073/pnas.2119599119",
+    "cited_by_count": 176,
+    "source": "work2_zotero_crossref",
+    "id": "p37",
+    "arxiv_id": null
+  },
+  {
+    "title": "Improved Domain Adaptation Network Based on Wasserstein Distance for Motor Imagery EEG Classification",
+    "authors": [
+      "Qingshan She",
+      "Tie Chen",
+      "Feng Zhou Fang",
+      "Jianhai Zhang",
+      "Yunyuan Gao",
+      "Yingchun Zhang"
+    ],
+    "year": 2023,
+    "venue": "IEEE Transactions on Neural Systems and Rehabilitation Engineering",
+    "doi": "10.1109/tnsre.2023.3241846",
+    "cited_by_count": 149,
+    "openalex_id": "https://openalex.org/W4318833227",
+    "query": "Unsupervised domain adaptation motor imagery EEG covariance alignment",
+    "id": "p38",
+    "arxiv_id": null
+  },
+  {
+    "title": "SPD Domain-Specific Batch Normalization to Crack Interpretable Unsupervised Domain Adaptation in EEG",
+    "authors": [
+      "Reinmar J. Kobler",
+      "Jun-ichiro Hirayama",
+      "Qibin Zhao",
+      "Motoaki Kawanabe"
+    ],
+    "year": 2022,
+    "venue": "neural information processing systems",
+    "doi": "10.52202/068431-0450",
+    "cited_by_count": 137,
+    "openalex_id": "https://openalex.org/W7133201489",
+    "query": "SPD domain-specific batch normalization to crack interpretable unsupervised domain adaptation in EEG Kobler",
+    "id": "p39",
+    "arxiv_id": null
+  },
+  {
+    "title": "ADFCNN: Attention-Based Dual-Scale Fusion Convolutional Neural Network for Motor Imagery Brain–Computer Interface",
+    "authors": [
+      "Tao Wei",
+      "Ze Wang",
+      "Chi Man Wong",
+      "Ziyu Jia",
+      "Chang Li",
+      "Xun Chen",
+      "C. L. Philip Chen",
+      "Feng Wan"
+    ],
+    "year": 2023,
+    "venue": "IEEE Transactions on Neural Systems and Rehabilitation Engineering",
+    "doi": "10.1109/tnsre.2023.3342331",
+    "cited_by_count": 135,
+    "openalex_id": "https://openalex.org/W4389692426",
+    "query": "FBCNet A multi-view convolutional neural network for brain-computer interface Mane",
+    "id": "p40",
+    "arxiv_id": null
+  },
+  {
+    "title": "FGANet: fNIRS-Guided Attention Network for Hybrid EEG-fNIRS Brain-Computer Interfaces",
+    "authors": [
+      "Youngchul Kwak",
+      "Woo-Jin Song",
+      "Seong-Eun Kim"
+    ],
+    "year": 2022,
+    "venue": "IEEE Transactions on Neural Systems and Rehabilitation Engineering",
+    "doi": "10.1109/tnsre.2022.3149899",
+    "cited_by_count": 122,
+    "source": "work2_zotero_crossref",
+    "id": "p41",
+    "arxiv_id": null
+  },
+  {
+    "title": "Looking for a face in the crowd: Fixation-related potentials in an eye-movement visual search task",
+    "authors": [
+      "Lisandro N. Kaunitz",
+      "Juan E. Kamienkowski",
+      "Alexander Varatharajah",
+      "Mariano Sigman",
+      "Rodrigo Quian Quiroga",
+      "Matias J. Ison"
+    ],
+    "year": 2014,
+    "venue": "NeuroImage",
+    "doi": "10.1016/j.neuroimage.2013.12.006",
+    "cited_by_count": 110,
+    "source": "work2_zotero_crossref",
+    "id": "p42",
+    "arxiv_id": null
+  },
+  {
+    "title": "The CORAL+ Algorithm for Unsupervised Domain Adaptation of PLDA",
+    "authors": [
+      "Kong Aik Lee",
+      "Qiongqiong Wang",
+      "Takafumi Koshinaka"
+    ],
+    "year": 2019,
+    "venue": "IEEE International Conference on Acoustics Speech and Signal Processing",
+    "doi": "10.1109/icassp.2019.8682852",
+    "cited_by_count": 93,
+    "openalex_id": "https://openalex.org/W2906422836",
+    "query": "Return of frustratingly easy domain adaptation Sun CORAL",
+    "id": "p43",
+    "arxiv_id": null
+  },
+  {
+    "title": "Conditional Adversarial Domain Adaptation Neural Network for Motor Imagery EEG Decoding",
+    "authors": [
+      "Xingliang Tang",
+      "Xianrui Zhang"
+    ],
+    "year": 2020,
+    "venue": "Entropy",
+    "doi": "10.3390/e22010096",
+    "cited_by_count": 85,
+    "openalex_id": "https://openalex.org/W2999575688",
+    "query": "Unsupervised domain adaptation motor imagery EEG covariance alignment",
+    "id": "p44",
+    "arxiv_id": null
+  },
+  {
+    "title": "The Perils and Pitfalls of Block Design for EEG Classification Experiments",
+    "authors": [
+      "Ren Li",
+      "Jared S. Johansen",
+      "Hamad Ahmed",
+      "Thomas V. Ilyevsky",
+      "Ronnie B. Wilbur",
+      "Hari M. Bharadwaj",
+      "Jeffrey Mark Siskind"
+    ],
+    "year": 2020,
+    "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+    "doi": "10.1109/tpami.2020.2973153",
+    "cited_by_count": 85,
+    "source": "work2_zotero_crossref",
+    "id": "p45",
+    "arxiv_id": null
+  },
+  {
+    "title": "Rethinking Delayed Hemodynamic Responses for fNIRS Classification",
+    "authors": [
+      "Zenghui Wang",
+      "Jihong Fang",
+      "Jun Zhang"
+    ],
+    "year": 2023,
+    "venue": "IEEE Transactions on Neural Systems and Rehabilitation Engineering",
+    "doi": "10.1109/tnsre.2023.3330911",
+    "cited_by_count": 78,
+    "source": "work2_zotero_crossref",
+    "id": "p46",
+    "arxiv_id": null
+  },
+  {
+    "title": "CEAP-360VR: A Continuous Physiological and Behavioral Emotion Annotation Dataset for 360$^\\circ$ VR Videos",
+    "authors": [
+      "Tong Xue",
+      "Abdallah El Ali",
+      "Tianyi Zhang",
+      "Gangyi Ding",
+      "Pablo Cesar"
+    ],
+    "year": 2023,
+    "venue": "IEEE Transactions on Multimedia",
+    "doi": "10.1109/tmm.2021.3124080",
+    "cited_by_count": 73,
+    "source": "work2_zotero_crossref",
+    "id": "p47",
+    "arxiv_id": null
+  },
+  {
+    "title": "Distinguishing cognitive effort and working memory load using scale-invariance and alpha suppression in EEG",
+    "authors": [
+      "Omid Kardan",
+      "Kirsten C.S. Adam",
+      "Irida Mance",
+      "Nathan W. Churchill",
+      "Edward K. Vogel",
+      "Marc G. Berman"
+    ],
+    "year": 2020,
+    "venue": "NeuroImage",
+    "doi": "10.1016/j.neuroimage.2020.116622",
+    "cited_by_count": 69,
+    "source": "work2_zotero_crossref",
+    "id": "p48",
+    "arxiv_id": null
+  },
+  {
+    "title": "Robust learning from corrupted EEG with dynamic spatial filtering",
+    "authors": [
+      "Hubert J. Banville",
+      "Sean U. N. Wood",
+      "Chris Aimone",
+      "Denis Alexander Engemann",
+      "Alexandre Gramfort"
+    ],
+    "year": 2022,
+    "venue": "NeuroImage",
+    "doi": "10.1016/j.neuroimage.2022.118994",
+    "cited_by_count": 62,
+    "openalex_id": "https://openalex.org/W3165814049",
+    "query": "Optimizing Spatial filters for Robust EEG Single-Trial Analysis Blankertz",
+    "id": "p49",
+    "arxiv_id": null
+  },
+  {
+    "title": "Midfrontal theta and pupil dilation parametrically track subjective conflict (but also surprise) during intertemporal choice",
+    "authors": [
+      "Hause Lin",
+      "Blair Saunders",
+      "Cendri A. Hutcherson",
+      "Michael Inzlicht"
+    ],
+    "year": 2018,
+    "venue": "NeuroImage",
+    "doi": "10.1016/j.neuroimage.2017.10.055",
+    "cited_by_count": 62,
+    "source": "work2_zotero_crossref",
+    "id": "p50",
+    "arxiv_id": null
+  },
+  {
+    "title": "Enhancing fNIRS Analysis Using EEG Rhythmic Signatures: An EEG-Informed fNIRS Analysis Study",
+    "authors": [
+      "Rihui Li",
+      "Chunli Zhao",
+      "Chushan Wang",
+      "Jun Wang",
+      "Yingchun Zhang"
+    ],
+    "year": 2020,
+    "venue": "IEEE Transactions on Biomedical Engineering",
+    "doi": "10.1109/tbme.2020.2971679",
+    "cited_by_count": 48,
+    "source": "work2_zotero_crossref",
+    "id": "p51",
+    "arxiv_id": null
+  },
+  {
+    "title": "Towards Adaptive Classification using Riemannian Geometry approaches in Brain-Computer Interfaces",
+    "authors": [
+      "Satyam Kumar",
+      "Florian Yger",
+      "Fabien Lotte"
+    ],
+    "year": 2019,
+    "venue": "2019 7th International Winter Conference on Brain-Computer Interface (BCI)",
+    "doi": "10.1109/iww-bci.2019.8737349",
+    "cited_by_count": 47,
+    "source": "crossref",
+    "id": "p52",
+    "arxiv_id": null
+  },
+  {
+    "title": "Cognitive Load Prediction From Multimodal Physiological Signals Using Multiview Learning",
+    "authors": [
+      "Yingxin Liu",
+      "Yang Yu",
+      "Hong Tao",
+      "Zeqi Ye",
+      "Si Wang",
+      "Hao Li",
+      "Dewen Hu",
+      "Zongtan Zhou",
+      "Ling-Li Zeng"
+    ],
+    "year": 2025,
+    "venue": "IEEE Journal of Biomedical and Health Informatics",
+    "doi": "10.1109/jbhi.2023.3346205",
+    "cited_by_count": 45,
+    "source": "work2_zotero_crossref",
+    "id": "p53",
+    "arxiv_id": null
+  },
+  {
+    "title": "STA-Net: Spatial–temporal alignment network for hybrid EEG-fNIRS decoding",
+    "authors": [
+      "Mutian Liu",
+      "Banghua Yang",
+      "Lin Meng",
+      "Yonghuai Zhang",
+      "Shouwei Gao",
+      "Peng Zan",
+      "Xinxing Xia"
+    ],
+    "year": 2025,
+    "venue": "Information Fusion",
+    "doi": "10.1016/j.inffus.2025.103023",
+    "cited_by_count": 43,
+    "source": "work2_zotero_crossref",
+    "id": "p54",
+    "arxiv_id": null
+  },
+  {
+    "title": "Measures and Models of Brain-Heart Interactions",
+    "authors": [
+      "Diego Candia-Rivera",
+      "Luca Faes",
+      "Fabrizio de Vico Fallani",
+      "Mario Chavez"
+    ],
+    "year": 2026,
+    "venue": "IEEE Reviews in Biomedical Engineering",
+    "doi": "10.1109/rbme.2025.3529363",
+    "cited_by_count": 41,
+    "source": "work2_zotero_crossref",
+    "id": "p55",
+    "arxiv_id": null
+  },
+  {
+    "title": "A Multi-Modality Attention Network for Driver Fatigue Detection Based on Frontal EEG, EDA and PPG Signals",
+    "authors": [
+      "Yuanru Guo",
+      "Kunping Yang",
+      "Yi Wu"
+    ],
+    "year": 2025,
+    "venue": "IEEE Journal of Biomedical and Health Informatics",
+    "doi": "10.1109/jbhi.2025.3527964",
+    "cited_by_count": 40,
+    "source": "work2_zotero_crossref",
+    "id": "p56",
+    "arxiv_id": null
+  },
+  {
+    "title": "Neural markers of proactive and reactive cognitive control are altered during walking: A Mobile Brain-Body Imaging (MoBI) study",
+    "authors": [
+      "David P. Richardson",
+      "John J. Foxe",
+      "Kevin A. Mazurek",
+      "Nicholas Abraham",
+      "Edward G. Freedman"
+    ],
+    "year": 2022,
+    "venue": "NeuroImage",
+    "doi": "10.1016/j.neuroimage.2021.118853",
+    "cited_by_count": 33,
+    "source": "work2_zotero_crossref",
+    "id": "p57",
+    "arxiv_id": null
+  },
+  {
+    "title": "Classification of Working Memory Loads via Assessing Broken Detailed Balance of EEG-FNIRS Neurovascular Coupling Measures",
+    "authors": [
+      "Yunyuan Gao",
+      "Hongming Liu",
+      "Feng Fang",
+      "Yingchun Zhang"
+    ],
+    "year": 2023,
+    "venue": "IEEE Transactions on Biomedical Engineering",
+    "doi": "10.1109/tbme.2022.3204718",
+    "cited_by_count": 32,
+    "source": "work2_zotero_crossref",
+    "id": "p58",
+    "arxiv_id": null
+  },
+  {
+    "title": "Uncertainty-Aware Denoising Network for Artifact Removal in EEG Signals",
+    "authors": [
+      "Xiyuan Jin",
+      "Jing Wang",
+      "Lei Liu",
+      "Youfang Lin"
+    ],
+    "year": 2023,
+    "venue": "IEEE Transactions on Neural Systems and Rehabilitation Engineering",
+    "doi": "10.1109/tnsre.2023.3330963",
+    "cited_by_count": 27,
+    "source": "work2_zotero_crossref",
+    "id": "p59",
+    "arxiv_id": null
+  },
+  {
+    "title": "Explainability meets uncertainty quantification: Insights from feature-based model fusion on multimodal time series",
+    "authors": [
+      "Duarte Folgado",
+      "Marília Barandas",
+      "Lorenzo Famiglini",
+      "Ricardo Santos",
+      "Federico Cabitza",
+      "Hugo Gamboa"
+    ],
+    "year": 2023,
+    "venue": "Information Fusion",
+    "doi": "10.1016/j.inffus.2023.101955",
+    "cited_by_count": 25,
+    "source": "work2_zotero_crossref",
+    "id": "p60",
+    "arxiv_id": null
+  },
+  {
+    "title": "Multimodal Physiological Signals Fusion for Online Emotion Recognition",
+    "authors": [
+      "Tongjie Pan",
+      "Yalan Ye",
+      "Hecheng Cai",
+      "Shudong Huang",
+      "Yang Yang",
+      "Guoqing Wang"
+    ],
+    "year": 2023,
+    "venue": "Proceedings of the 31st ACM International Conference on Multimedia",
+    "doi": "10.1145/3581783.3612555",
+    "cited_by_count": 25,
+    "source": "work2_zotero_crossref",
+    "id": "p61",
+    "arxiv_id": null
+  },
+  {
+    "title": "Predicting and Explaining Cognitive Load, Attention, and Working Memory in Virtual Multitasking",
+    "authors": [
+      "Jyotirmay Nag Setu",
+      "Joshua M Le",
+      "Ripan Kumar Kundu",
+      "Barry Giesbrecht",
+      "Tobias Höllerer",
+      "Khaza Anuarul Hoque",
+      "Kevin Desai",
+      "John Quarles"
+    ],
+    "year": 2025,
+    "venue": "IEEE Transactions on Visualization and Computer Graphics",
+    "doi": "10.1109/tvcg.2025.3549850",
+    "cited_by_count": 22,
+    "source": "work2_zotero_crossref",
+    "id": "p62",
+    "arxiv_id": null
+  },
+  {
+    "title": "Transfer Learning for the Riemannian Tangent Space: Applications to Brain-Computer Interfaces",
+    "authors": [
+      "Alexandre Bleuzé",
+      "Jérémie Mattout",
+      "Marco Congedo"
+    ],
+    "year": 2021,
+    "venue": "International Conference on Engineering and Emerging Technologies (ICEET)",
+    "doi": "10.1109/iceet53442.2021.9659607",
+    "cited_by_count": 21,
+    "openalex_id": "https://openalex.org/W4200631478",
+    "query": "Riemannian Procrustes Analysis Transfer Learning for Brain-Computer Interfaces Rodrigues",
+    "id": "p63",
+    "arxiv_id": null
+  },
+  {
+    "title": "SPDIM: Source-Free Unsupervised Conditional and Label Shift Adaptation in EEG",
+    "authors": [
+      "Shanglin Li",
+      "Motoaki Kawanabe",
+      "Reinmar J. Kobler"
+    ],
+    "year": 2025,
+    "venue": "International Conference on Learning Representations",
+    "doi": "10.48550/arxiv.2411.07249",
+    "cited_by_count": 20,
+    "openalex_id": "https://openalex.org/W4404392023",
+    "query": "SPD domain-specific batch normalization to crack interpretable unsupervised domain adaptation in EEG Kobler",
+    "id": "p64",
+    "arxiv_id": null
+  },
+  {
+    "title": "Subject-Specific Modeling of EEG-fNIRS Neurovascular Coupling by Task-Related Tensor Decomposition",
+    "authors": [
+      "Jianeng Lin",
+      "Jiewei Lu",
+      "Zhilin Shu",
+      "Jianda Han",
+      "Ningbo Yu"
+    ],
+    "year": 2024,
+    "venue": "IEEE Transactions on Neural Systems and Rehabilitation Engineering",
+    "doi": "10.1109/tnsre.2024.3355121",
+    "cited_by_count": 17,
+    "source": "work2_zotero_crossref",
+    "id": "p65",
+    "arxiv_id": null
+  },
+  {
+    "title": "Multi-to-Single: Reducing Multimodal Dependency in Emotion Recognition Through Contrastive Learning",
+    "authors": [
+      "Yan-Kai Liu",
+      "Jinyu Cai",
+      "Bao-Liang Lu",
+      "Wei-Long Zheng"
+    ],
+    "year": 2025,
+    "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+    "doi": "10.1609/aaai.v39i2.32134",
+    "cited_by_count": 14,
+    "source": "work2_zotero_crossref",
+    "id": "p66",
+    "arxiv_id": null
+  },
+  {
+    "title": "Ergonomic assessment of mid-air interaction and device-assisted interactions under vibration environments based on task performance, muscle activity and user perceptions",
+    "authors": [
+      "Da Tao",
+      "Waner Luo",
+      "Yuzhuo Wu",
+      "Kunhua Yang",
+      "Hailiang Wang",
+      "Xingda Qu"
+    ],
+    "year": 2024,
+    "venue": "International Journal of Human-Computer Studies",
+    "doi": "10.1016/j.ijhcs.2024.103364",
+    "cited_by_count": 13,
+    "source": "work2_zotero_crossref",
+    "id": "p67",
+    "arxiv_id": null
+  },
+  {
+    "title": "Quantitative Estimation of Driver Cognitive Workload: A Dual-Stage Learning Approach",
+    "authors": [
+      "Jieyu Zhu",
+      "Chen Lv",
+      "Yanli Ma",
+      "Haohan Yang",
+      "Yaping Zhang"
+    ],
+    "year": 2024,
+    "venue": "IEEE Transactions on Intelligent Transportation Systems",
+    "doi": "10.1109/tits.2024.3451144",
+    "cited_by_count": 12,
+    "source": "work2_zotero_crossref",
+    "id": "p68",
+    "arxiv_id": null
+  },
+  {
+    "title": "Multilevel Longitudinal Analysis of Shooting Performance as a Function of Stress and Cardiovascular Responses",
+    "authors": [
+      "Derek P. Spangler",
+      "Sazedul Alam",
+      "Saad Rahman",
+      "Joshua Crone",
+      "Ryan Robucci",
+      "Nilanjan Banerjee",
+      "Scott E. Kerick",
+      "Justin R. Brooks"
+    ],
+    "year": 2021,
+    "venue": "IEEE Transactions on Affective Computing",
+    "doi": "10.1109/taffc.2020.2995769",
+    "cited_by_count": 11,
+    "source": "work2_zotero_crossref",
+    "id": "p69",
+    "arxiv_id": null
+  },
+  {
+    "title": "Rapid-IAF: Rapid Identification of Individual Alpha Frequency in EEG Data Using Sequential Bayesian Estimation",
+    "authors": [
+      "Seitaro Iwama",
+      "Junichi Ushiba"
+    ],
+    "year": 2024,
+    "venue": "IEEE Transactions on Neural Systems and Rehabilitation Engineering",
+    "doi": "10.1109/tnsre.2024.3365197",
+    "cited_by_count": 11,
+    "source": "work2_zotero_crossref",
+    "id": "p70",
+    "arxiv_id": null
+  },
+  {
+    "title": "Inter-Subject Transfer Learning Using Euclidean Alignment and Transfer Component Analysis for Motor Imagery-Based BCI",
+    "authors": [
+      "Orvin Demsy",
+      "David Achanccaray",
+      "Mitsuhiro Hayashibe"
+    ],
+    "year": 2021,
+    "venue": "2021 IEEE International Conference on Systems, Man, and Cybernetics (SMC)",
+    "doi": "10.1109/smc52423.2021.9658731",
+    "cited_by_count": 10,
+    "source": "crossref",
+    "id": "p71",
+    "arxiv_id": null
+  },
+  {
+    "title": "Parietal alpha frequency shapes own-body perception by modulating the temporal integration of bodily signals",
+    "authors": [
+      "Mariano D’Angelo",
+      "Renzo C. Lanfranco",
+      "Marie Chancel",
+      "H. Henrik Ehrsson"
+    ],
+    "year": 2026,
+    "venue": "Nature Communications",
+    "doi": "10.1038/s41467-025-67657-w",
+    "cited_by_count": 10,
+    "source": "work2_zotero_crossref",
+    "id": "p72",
+    "arxiv_id": null
+  },
+  {
+    "title": "The Synergy between Complex Channel-Specific FIR Filter and Spatial Filter for Single-Trial EEG Classification",
+    "authors": [
+      "Ke Yu",
+      "Yue Wang",
+      "Kaiquan Shen",
+      "Xiaoping Li"
+    ],
+    "year": 2013,
+    "venue": "PLoS ONE",
+    "doi": "10.1371/journal.pone.0076923",
+    "cited_by_count": 8,
+    "openalex_id": "https://openalex.org/W2170953274",
+    "query": "Optimizing Spatial filters for Robust EEG Single-Trial Analysis Blankertz",
+    "id": "p73",
+    "arxiv_id": null
+  },
+  {
+    "title": "A Domain Adaptation-Based Method for Classification of Motor Imagery EEG",
+    "authors": [
+      "Changsheng Li",
+      "Minyou Chen",
+      "Li Zhang"
+    ],
+    "year": 2022,
+    "venue": "Mathematics",
+    "doi": "10.3390/math10091588",
+    "cited_by_count": 8,
+    "openalex_id": "https://openalex.org/W4229376553",
+    "query": "Unsupervised domain adaptation motor imagery EEG covariance alignment",
+    "id": "p74",
+    "arxiv_id": null
+  },
+  {
+    "title": "A neuroergonomics model for evaluating nuclear power plants operators’ performance under heat stress driven by ECG time-frequency spectrums and fNIRS prefrontal cortex network: A CNN-GAT fusion model",
+    "authors": [
+      "Yan Zhang",
+      "Ming Jia",
+      "Tao Chen",
+      "Meng Li",
+      "Jianyu Wang",
+      "Xiangmin Hu",
+      "Zhihui Xu"
+    ],
+    "year": 2024,
+    "venue": "Advanced Engineering Informatics",
+    "doi": "10.1016/j.aei.2024.102563",
+    "cited_by_count": 7,
+    "source": "work2_zotero_crossref",
+    "id": "p75",
+    "arxiv_id": null
+  },
+  {
+    "title": "Robust multimodal mental workload classification: A cross-physiological condition machine learning approach",
+    "authors": [
+      "Anais Pontiggia",
+      "Michael Quiquempoix",
+      "Pierre Fabries",
+      "Vincent Beauchamps",
+      "Clémentine Jacques",
+      "Mathias Guillard",
+      "Pascal Van Beers",
+      "Carine Malle",
+      "Danielle Gomez-Merino",
+      "Nathalie Koulmann",
+      "Mounir Chennaoui",
+      "Fabien Sauvet"
+    ],
+    "year": 2026,
+    "venue": "Computer Methods and Programs in Biomedicine",
+    "doi": "10.1016/j.cmpb.2026.109251",
+    "cited_by_count": 5,
+    "source": "work2_zotero_crossref",
+    "id": "p76",
+    "arxiv_id": null
+  },
+  {
+    "title": "Investigating Virtual Reality for Alleviating Human-Computer Interaction Fatigue: A Multimodal Assessment and Comparison with Flat Video",
+    "authors": [
+      "Xinyi Wang",
+      "Jing Qu",
+      "Lingguo Bu",
+      "Shantong Zhu"
+    ],
+    "year": 2025,
+    "venue": "IEEE Transactions on Visualization and Computer Graphics",
+    "doi": "10.1109/tvcg.2025.3549581",
+    "cited_by_count": 5,
+    "source": "work2_zotero_crossref",
+    "id": "p77",
+    "arxiv_id": null
+  },
+  {
+    "title": "Overlapping filter bank convolutional neural network for multisubject multicategory motor imagery brain-computer interface",
+    "authors": [
+      "Jing Luo",
+      "Jundong Li",
+      "Qi Mao",
+      "Zhenghao Shi",
+      "Haiqin Liu",
+      "Xiaoyong Ren",
+      "Xinhong Hei"
+    ],
+    "year": 2023,
+    "venue": "BioData Mining",
+    "doi": "10.1186/s13040-023-00336-y",
+    "cited_by_count": 4,
+    "openalex_id": "https://openalex.org/W4383906885",
+    "query": "FBCNet A multi-view convolutional neural network for brain-computer interface Mane",
+    "id": "p78",
+    "arxiv_id": null
+  },
+  {
+    "title": "The impacts of temporal autocorrelations on EEG decoding",
+    "authors": [
+      "Xiran Xu",
+      "Bo Wang",
+      "Boda Xiao",
+      "Yadong Niu",
+      "Yiwen Wang",
+      "Xihong Wu",
+      "Heping Cheng",
+      "Jing Chen"
+    ],
+    "year": 2026,
+    "venue": "Biomedical Signal Processing and Control",
+    "doi": "10.1016/j.bspc.2025.108783",
+    "cited_by_count": 4,
+    "source": "work2_zotero_crossref",
+    "id": "p79",
+    "arxiv_id": null
+  },
+  {
+    "title": "A Theoretical Proof of Dynamic Multimodal Fusion Exacerbates Modality Greedy",
+    "authors": [
+      "Xiaorui Ding",
+      "Huan Ma",
+      "Changqing Zhang"
+    ],
+    "year": 2025,
+    "venue": "Proceedings of the 33rd ACM International Conference on Multimedia",
+    "doi": "10.1145/3746027.3754820",
+    "cited_by_count": 4,
+    "source": "work2_zotero_crossref",
+    "id": "p80",
+    "arxiv_id": null
+  },
+  {
+    "title": "Correlation Alignment in Filter Bank Riemannian Tangent Space for Motor Imagery Classification",
+    "authors": [
+      "Xiaokun Zou",
+      "Xiaofeng Xie",
+      "Feifei Qi"
+    ],
+    "year": 2021,
+    "venue": "2021 IEEE 3rd International Conference on Frontiers Technology of Information and Computer (ICFTIC)",
+    "doi": "10.1109/icftic54370.2021.9647102",
+    "cited_by_count": 3,
+    "source": "crossref",
+    "id": "p81",
+    "arxiv_id": null
+  },
+  {
+    "title": "MSTFDN: An EEG-fNIRS multimodal spatial-temporal fusion decoding network for personalized multi-task scenarios",
+    "authors": [
+      "Peng Ding",
+      "Liyong Yin",
+      "Zhengxuan Zhou",
+      "Yuwei Su",
+      "Minqian Zhang",
+      "Yingwei Li",
+      "Xiaoli Li"
+    ],
+    "year": 2026,
+    "venue": "Information Fusion",
+    "doi": "10.1016/j.inffus.2026.104187",
+    "cited_by_count": 3,
+    "source": "work2_zotero_crossref",
+    "id": "p82",
+    "arxiv_id": null
+  },
+  {
+    "title": "SPD-DANN: An SPD manifold unsupervised domain adaptation method for cross subject motor imagery EEG decoding",
+    "authors": [
+      "Junshi Cheng",
+      "Ruisheng Ran",
+      "Bin Fang"
+    ],
+    "year": 2026,
+    "venue": "Neural Networks",
+    "doi": "10.1016/j.neunet.2026.109076",
+    "cited_by_count": 2,
+    "openalex_id": "https://openalex.org/W7160909763",
+    "query": "SPD domain-specific batch normalization to crack interpretable unsupervised domain adaptation in EEG Kobler",
+    "id": "p83",
+    "arxiv_id": null
+  },
+  {
+    "title": "Spatial Filter Optimization Using Gaussian Kernel for Single Electro- Encephalo Gram (EEG) Trial Classification",
+    "authors": [
+      "Aarti Bhalla"
+    ],
+    "year": 2014,
+    "venue": "International Journal of Innovative Research in Science Engineering and Technology",
+    "doi": "10.15680/ijirset.2014.0312047",
+    "cited_by_count": 1,
+    "openalex_id": "https://openalex.org/W2109052158",
+    "query": "Optimizing Spatial filters for Robust EEG Single-Trial Analysis Blankertz",
+    "id": "p84",
+    "arxiv_id": null
+  },
+  {
+    "title": "Classification of Visual Imagery and Imagined Speech EEG based Brain Computer Interfaces using 1D Convolutional Neural Network",
+    "authors": [
+      "Diane Le"
+    ],
+    "year": 2024,
+    "venue": "posted-content",
+    "doi": "10.1101/2024.12.11.627386",
+    "cited_by_count": 1,
+    "source": "crossref",
+    "id": "p85",
+    "arxiv_id": null
+  },
+  {
+    "title": "Low-energy minimum mean-distance algorithm for wireless sensor networks",
+    "authors": [
+      "Wei Peng",
+      "D.J. Edwards"
+    ],
+    "year": 2008,
+    "venue": "IET Seminar Digests",
+    "doi": "10.1049/ic.2008.0691",
+    "cited_by_count": 1,
+    "source": "crossref",
+    "id": "p86",
+    "arxiv_id": null
+  },
+  {
+    "title": "Attenuated Task-Related Changes of Heart-Brain Coupling During Cognitive Load in Post-Stroke Cognitive Impairment: An EEG–ECG Maximal Information Coefficient Study",
+    "authors": [
+      "Hanrui Dong",
+      "Wei Liu",
+      "Han Xia",
+      "Chunyan Jiang",
+      "Pu Wang",
+      "Wanqing Wu"
+    ],
+    "year": 2026,
+    "venue": "IEEE Transactions on Neural Systems and Rehabilitation Engineering",
+    "doi": "10.1109/tnsre.2026.3692911",
+    "cited_by_count": 1,
+    "source": "work2_zotero_crossref",
+    "id": "p87",
+    "arxiv_id": null
+  },
+  {
+    "title": "Modified version of the Physionet database \"MIT Normal Sinus Rhythm\" as Machine Learning dataset",
+    "authors": [
+      "Andreas Dominik"
+    ],
+    "year": 2022,
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "doi": "10.5281/zenodo.6522746",
+    "cited_by_count": 0,
+    "openalex_id": "https://openalex.org/W4393537402",
+    "query": "PhysioBank PhysioToolkit and PhysioNet Components of a New Research Resource Goldberger",
+    "id": "p88",
+    "arxiv_id": null
+  },
+  {
+    "title": "Non-Uniform Filter Banks-based Minimum Distance to Riemannian Mean Classification in Motor Imagery BCI",
+    "authors": [
+      "Ping Tan",
+      "Xiaomeng Su",
+      "Lingli Yu",
+      "Yi Shen"
+    ],
+    "year": 2023,
+    "venue": "2023 IEEE 13th International Conference on CYBER Technology in Automation, Control, and Intelligent Systems (CYBER)",
+    "doi": "10.1109/cyber59472.2023.10256504",
+    "cited_by_count": 0,
+    "source": "crossref",
+    "id": "p89",
+    "arxiv_id": null
+  },
+  {
+    "title": "ASDL-EEG: Asymmetric Spatio–Temporal Representation Learning with Geometric Alignment for Motor Imagery EEG Decoding_supp1-3701990.mp4",
+    "authors": [
+      "Zhao Rui"
+    ],
+    "year": null,
+    "venue": "component",
+    "doi": "10.1109/jiot.2026.3701990/mm1",
+    "cited_by_count": 0,
+    "source": "crossref",
+    "id": "p90",
+    "arxiv_id": null
+  },
+  {
+    "title": "A DTCWT-based compact two-subband Riemannian tangent-space method for motor imagery EEG classification",
+    "authors": [
+      "Hao Wen",
+      "Li Li"
+    ],
+    "year": 2026,
+    "venue": "Journal of Physics: Conference Series",
+    "doi": "10.1088/1742-6596/3366/1/012027",
+    "cited_by_count": 0,
+    "source": "crossref",
+    "id": "p91",
+    "arxiv_id": null
+  },
+  {
+    "title": "CAAL: EEG-guided cross-modal adaptive alignment for learning consistent representations in EEG-fNIRS fusion",
+    "authors": [
+      "Baole Fu",
+      "Jinwu Gao",
+      "Shengyan Hou",
+      "Zhihuan Jia",
+      "Yinhua Liu",
+      "Keum-Shik Hong"
+    ],
+    "year": 2027,
+    "venue": "Information Fusion",
+    "doi": "10.1016/j.inffus.2026.104729",
+    "cited_by_count": 0,
+    "source": "work2_zotero_crossref",
+    "id": "p92",
+    "arxiv_id": null
+  },
+  {
+    "title": "True Consensus from Subtleties - Detecting Cognitive Synchrony in Two-person Interactions Based on Multimodal Physiological and Behavioral Signals",
+    "authors": [
+      "Tianyi Wu",
+      "Erick Purwanto",
+      "Hai-Ning Liang"
+    ],
+    "year": 2026,
+    "venue": "Proceedings of the 34th ACM International Conference on Multimedia",
+    "doi": "10.1145/3767308.3835554",
+    "cited_by_count": 0,
+    "source": "work2_zotero_crossref",
+    "id": "p93",
+    "arxiv_id": null
+  },
+  {
+    "title": "AFE: Fusing fMRI–EEG from a Neurovascular Coupling Perspective for Neurological Disease Diagnosis",
+    "authors": [
+      "Yan Zhang",
+      "Min Li"
+    ],
+    "year": 2026,
+    "venue": "Proceedings of the 34th ACM International Conference on Multimedia",
+    "doi": "10.1145/3767308.3836589",
+    "cited_by_count": 0,
+    "source": "work2_zotero_crossref",
+    "id": "p94",
+    "arxiv_id": null
+  },
+  {
+    "id": "p95",
+    "title": "EMG contamination of EEG: spectral and topographical characteristics",
+    "authors": [
+      "I.I Goncharova",
+      "D.J McFarland",
+      "T.M Vaughan",
+      "J.R Wolpaw"
+    ],
+    "year": 2003,
+    "venue": "Clinical Neurophysiology",
+    "doi": "10.1016/s1388-2457(03)00093-2",
+    "cited_by_count": 668,
+    "source": "crossref_direct"
+  },
+  {
+    "id": "p96",
+    "title": "Statistics of extremes by oracle estimation",
+    "authors": [
+      "Ion Grama",
+      "Vladimir Spokoiny"
+    ],
+    "year": 2008,
+    "venue": "The Annals of Statistics",
+    "doi": "10.1214/07-aos535",
+    "cited_by_count": 20,
+    "source": "crossref_direct"
+  }
+]

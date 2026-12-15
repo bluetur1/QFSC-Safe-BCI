@@ -1,0 +1,131 @@
+{
+  "clean": {
+    "Idea1_QFSC_Safe_SLPlus": {
+      "acc_mean": 0.8083,
+      "acc_std": 0.1592,
+      "bacc_mean": 0.8083,
+      "f1_mean": 0.7771,
+      "auroc_mean": 0.89,
+      "per_subject_acc": [
+        0.9,
+        0.75,
+        1.0,
+        0.5,
+        0.9,
+        0.8
+      ]
+    },
+    "Idea1_Broadband_EA_Ablation": {
+      "acc_mean": 0.6083,
+      "acc_std": 0.1902,
+      "bacc_mean": 0.6083,
+      "f1_mean": 0.5583,
+      "auroc_mean": 0.8133,
+      "per_subject_acc": [
+        0.85,
+        0.5,
+        0.45,
+        0.45,
+        0.5,
+        0.9
+      ]
+    },
+    "Idea2_Naive_EarlyConcat": {
+      "acc_mean": 0.5667,
+      "acc_std": 0.1067,
+      "bacc_mean": 0.5667,
+      "f1_mean": 0.4665,
+      "auroc_mean": 0.7117,
+      "per_subject_acc": [
+        0.55,
+        0.8,
+        0.5,
+        0.5,
+        0.55,
+        0.5
+      ]
+    },
+    "Idea3_End2End_RawMSTCN": {
+      "acc_mean": 0.5583,
+      "acc_std": 0.1304,
+      "bacc_mean": 0.5583,
+      "f1_mean": 0.4959,
+      "auroc_mean": 0.5417,
+      "per_subject_acc": [
+        0.4,
+        0.6,
+        0.5,
+        0.8,
+        0.6,
+        0.45
+      ]
+    }
+  },
+  "stress_30pct": {
+    "Idea1_QFSC_Safe_SLPlus": {
+      "acc_mean": 0.8083,
+      "acc_std": 0.1304,
+      "bacc_mean": 0.8083,
+      "f1_mean": 0.7875,
+      "auroc_mean": 0.86,
+      "per_subject_acc": [
+        0.9,
+        0.85,
+        0.95,
+        0.55,
+        0.75,
+        0.85
+      ]
+    },
+    "Idea1_Broadband_EA_Ablation": {
+      "acc_mean": 0.6333,
+      "acc_std": 0.1404,
+      "bacc_mean": 0.6333,
+      "f1_mean": 0.5828,
+      "auroc_mean": 0.8283,
+      "per_subject_acc": [
+        0.9,
+        0.5,
+        0.65,
+        0.55,
+        0.5,
+        0.7
+      ]
+    },
+    "Idea2_Naive_EarlyConcat": {
+      "acc_mean": 0.6167,
+      "acc_std": 0.085,
+      "bacc_mean": 0.6167,
+      "f1_mean": 0.5543,
+      "auroc_mean": 0.7517,
+      "per_subject_acc": [
+        0.6,
+        0.75,
+        0.7,
+        0.5,
+        0.55,
+        0.6
+      ]
+    },
+    "Idea3_End2End_RawMSTCN": {
+      "acc_mean": 0.5583,
+      "acc_std": 0.0975,
+      "bacc_mean": 0.5583,
+      "f1_mean": 0.4975,
+      "auroc_mean": 0.5067,
+      "per_subject_acc": [
+        0.45,
+        0.65,
+        0.45,
+        0.7,
+        0.6,
+        0.5
+      ]
+    }
+  },
+  "meta": {
+    "pilot_cohort": "PhysioNet EEGMAT Subjects 00-05 (n=6, strictly isolated from main evaluation Subjects 06-35)",
+    "protocol": "Exact 1:1 balanced horizon (12 Low vs 12 High non-overlapping 4s windows/subject), identical 18s trailing ECG buffer, stream-level 15-95 Hz broadband surface-EMG/flatline/dropout injection, LOSO-CV",
+    "elapsed_sec": 26.96
+  }
+}

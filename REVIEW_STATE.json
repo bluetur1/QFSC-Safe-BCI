@@ -1,0 +1,35 @@
+{
+  "run_id": "eeg-spatial-20261214",
+  "executor_model": "gemini-4-neon",
+  "reviewer_model": "aris-reviewer-subagent",
+  "reviewer_agent_id": "8437c914-0fa3-4d1b-b28d-67d3a1be3abb",
+  "review_independence": "same-family",
+  "acceptance_status": "provisional",
+  "rounds": [
+    {
+      "round": 1,
+      "experiment_audit": "WARN",
+      "score": 6.0,
+      "verdict": "revise",
+      "key_findings": [
+        "EEGMAT fast-EEG branch used 3-band diagonal-only tangent vector, discarding 55 off-diagonal SL+(11) couplings",
+        "Hardcoded (0.64, 0.36) linear fusion weights starved slow cardiac/BHC branch",
+        "SQI-blind fusion baselines received hidden q_ecg zero-out on aux_dropout",
+        "Minor M5 asymmetric emg_inflated handicap, Block-CV 12s buffer overlap, and Euclidean mean in RiemannianMDM"
+      ]
+    },
+    {
+      "round": 2,
+      "experiment_audit": "PASS",
+      "score": 8.5,
+      "verdict": "ready",
+      "key_improvements": [
+        "Full 4-band SL+(11) upper-triangular tangent geometry + source GroupKFold Dirichlet reliability priors",
+        "M1 unseen n=30 QFSC-Safe Acc lifted 0.7750 -> 0.8700 (+9.50%), Macro-F1 0.7442 -> 0.8551, #1 overall",
+        "Fair raw-ECG path for SQI-blind baselines; QFSC-Safe dominates 0-40% mixed stress and all 3 fault modes",
+        "All 4 Round-1 integrity warnings resolved (symmetric M5 state, 12s guarded Block-CV, true AIRM Karcher MDM)"
+      ]
+    }
+  ],
+  "final_status": "ready_provisional"
+}

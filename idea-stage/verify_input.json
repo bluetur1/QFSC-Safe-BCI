@@ -1,0 +1,566 @@
+[
+  {
+    "id": "p01",
+    "arxiv_id": null,
+    "doi": "10.1161/01.cir.101.23.e215",
+    "title": "PhysioBank, PhysioToolkit, and PhysioNet"
+  },
+  {
+    "id": "p02",
+    "arxiv_id": null,
+    "doi": "10.1088/1741-2552/aace8c",
+    "title": "EEGNet: a compact convolutional neural network for EEG-based brain\u2013computer interfaces"
+  },
+  {
+    "id": "p03",
+    "arxiv_id": null,
+    "doi": "10.1007/978-3-319-49409-8_35",
+    "title": "Deep CORAL: Correlation Alignment for Deep Domain Adaptation"
+  },
+  {
+    "id": "p04",
+    "arxiv_id": null,
+    "doi": "10.1002/hbm.23730",
+    "title": "Deep learning with convolutional neural networks for EEG decoding and visualization"
+  },
+  {
+    "id": "p05",
+    "arxiv_id": null,
+    "doi": "10.1016/s0047-259x(03)00096-4",
+    "title": "A well-conditioned estimator for large-dimensional covariance matrices"
+  },
+  {
+    "id": "p06",
+    "arxiv_id": null,
+    "doi": "10.1109/tbme.2004.827072",
+    "title": "BCI2000: A General-Purpose Brain-Computer Interface (BCI) System"
+  },
+  {
+    "id": "p07",
+    "arxiv_id": null,
+    "doi": "10.1609/aaai.v30i1.10306",
+    "title": "Return of Frustratingly Easy Domain Adaptation"
+  },
+  {
+    "id": "p08",
+    "arxiv_id": null,
+    "doi": "10.1088/1741-2552/aab2f2",
+    "title": "A review of classification algorithms for EEG-based brain\u2013computer interfaces: a 10 year update"
+  },
+  {
+    "id": "p09",
+    "arxiv_id": null,
+    "doi": "10.1109/msp.2008.4408441",
+    "title": "Optimizing Spatial filters for Robust EEG Single-Trial Analysis"
+  },
+  {
+    "id": "p10",
+    "arxiv_id": null,
+    "doi": "10.1167/8.3.33",
+    "title": "Vergence\u2013accommodation conflicts hinder visual performance and cause visual fatigue"
+  },
+  {
+    "id": "p11",
+    "arxiv_id": null,
+    "doi": "10.1109/tnsre.2022.3230250",
+    "title": "EEG Conformer: Convolutional Transformer for EEG Decoding and Visualization"
+  },
+  {
+    "id": "p12",
+    "arxiv_id": null,
+    "doi": "10.3389/fnins.2012.00055",
+    "title": "Review of the BCI Competition IV"
+  },
+  {
+    "id": "p13",
+    "arxiv_id": null,
+    "doi": "10.1109/tbme.2011.2172210",
+    "title": "Multiclass Brain\u2013Computer Interface Classification by Riemannian Geometry"
+  },
+  {
+    "id": "p14",
+    "arxiv_id": null,
+    "doi": "10.1088/1741-2560/8/2/025005",
+    "title": "Towards passive brain\u2013computer interfaces: applying brain\u2013computer interface technology to human\u2013machine systems in general"
+  },
+  {
+    "id": "p15",
+    "arxiv_id": null,
+    "doi": "10.1109/ijcnn.2008.4634130",
+    "title": "Filter Bank Common Spatial Pattern (FBCSP) in Brain-Computer Interface"
+  },
+  {
+    "id": "p16",
+    "arxiv_id": null,
+    "doi": "10.1523/jneurosci.2586-16.2016",
+    "title": "Nasal Respiration Entrains Human Limbic Oscillations and Modulates Cognitive Function"
+  },
+  {
+    "id": "p17",
+    "arxiv_id": null,
+    "doi": "10.1109/tpami.2022.3171983",
+    "title": "Trusted Multi-View Classification With Dynamic Evidential Fusion"
+  },
+  {
+    "id": "p18",
+    "arxiv_id": null,
+    "doi": "10.1109/tbme.2019.2913914",
+    "title": "Transfer Learning for Brain\u2013Computer Interfaces: A Euclidean Space Data Alignment Approach"
+  },
+  {
+    "id": "p19",
+    "arxiv_id": null,
+    "doi": "10.1016/j.intcom.2008.10.011",
+    "title": "Fundamentals of physiological computing"
+  },
+  {
+    "id": "p20",
+    "arxiv_id": null,
+    "doi": "10.1109/tbme.2017.2742541",
+    "title": "Transfer Learning: A Riemannian Geometry Framework With Applications to Brain\u2013Computer Interfaces"
+  },
+  {
+    "id": "p21",
+    "arxiv_id": null,
+    "doi": "10.1109/rbme.2021.3066072",
+    "title": "Review of Eye Tracking Metrics Involved in Emotional and Cognitive Processes"
+  },
+  {
+    "id": "p22",
+    "arxiv_id": null,
+    "doi": "10.48550/arxiv.2104.01233",
+    "title": "FBCNet: A Multi-view Convolutional Neural Network for Brain-Computer Interface"
+  },
+  {
+    "id": "p23",
+    "arxiv_id": null,
+    "doi": "10.3390/data4010014",
+    "title": "Electroencephalograms during Mental Arithmetic Task Performance"
+  },
+  {
+    "id": "p24",
+    "arxiv_id": null,
+    "doi": "10.1109/tbme.2018.2889705",
+    "title": "Riemannian Procrustes Analysis: Transfer Learning for Brain\u2013Computer Interfaces"
+  },
+  {
+    "id": "p25",
+    "arxiv_id": null,
+    "doi": "10.1038/s44360-026-00096-z",
+    "title": "PhysioNet as a global platform for biomedical research"
+  },
+  {
+    "id": "p26",
+    "arxiv_id": null,
+    "doi": "10.5334/jors.bi",
+    "title": "An Open-source Toolbox for Analysing and Processing PhysioNet Databases in MATLAB and Octave"
+  },
+  {
+    "id": "p27",
+    "arxiv_id": null,
+    "doi": "10.1088/1741-2552/aadea0",
+    "title": "MOABB: trustworthy algorithm benchmarking for BCIs"
+  },
+  {
+    "id": "p28",
+    "arxiv_id": null,
+    "doi": "10.1038/sdata.2018.3",
+    "title": "Simultaneous acquisition of EEG and NIRS during cognitive tasks for an open access dataset"
+  },
+  {
+    "id": "p29",
+    "arxiv_id": null,
+    "doi": "10.1111/psyp.13064",
+    "title": "Toward a reliable, automated method of individual alpha frequency (IAF) quantification"
+  },
+  {
+    "id": "p30",
+    "arxiv_id": null,
+    "doi": "10.1109/cvpr52688.2022.02005",
+    "title": "Multimodal Dynamics: Dynamical Fusion for Trustworthy Multimodal Classification"
+  },
+  {
+    "id": "p31",
+    "arxiv_id": null,
+    "doi": "10.1016/s1053-8119(03)00178-2",
+    "title": "Mixed blocked/event-related designs separate transient and sustained activity in fMRI"
+  },
+  {
+    "id": "p32",
+    "arxiv_id": null,
+    "doi": "10.1109/tcyb.2019.2939399",
+    "title": "Multimodal Fusion for Objective Assessment of Cognitive Workload: A Review"
+  },
+  {
+    "id": "p33",
+    "arxiv_id": null,
+    "doi": "10.7554/elife.70907",
+    "title": "Respiration aligns perception with neural excitability"
+  },
+  {
+    "id": "p34",
+    "arxiv_id": null,
+    "doi": "10.1016/j.neunet.2022.06.008",
+    "title": "Transfer learning for motor imagery based brain\u2013computer interfaces: A tutorial"
+  },
+  {
+    "id": "p35",
+    "arxiv_id": null,
+    "doi": "10.1016/j.neuroimage.2011.09.084",
+    "title": "The mixed block/event-related design"
+  },
+  {
+    "id": "p36",
+    "arxiv_id": null,
+    "doi": "10.1371/journal.pbio.3001457",
+    "title": "Respiration modulates oscillatory neural network activity at rest"
+  },
+  {
+    "id": "p37",
+    "arxiv_id": null,
+    "doi": "10.1073/pnas.2119599119",
+    "title": "Cardiac sympathetic-vagal activity initiates a functional brain\u2013body response to emotional arousal"
+  },
+  {
+    "id": "p38",
+    "arxiv_id": null,
+    "doi": "10.1109/tnsre.2023.3241846",
+    "title": "Improved Domain Adaptation Network Based on Wasserstein Distance for Motor Imagery EEG Classification"
+  },
+  {
+    "id": "p39",
+    "arxiv_id": null,
+    "doi": "10.52202/068431-0450",
+    "title": "SPD Domain-Specific Batch Normalization to Crack Interpretable Unsupervised Domain Adaptation in EEG"
+  },
+  {
+    "id": "p40",
+    "arxiv_id": null,
+    "doi": "10.1109/tnsre.2023.3342331",
+    "title": "ADFCNN: Attention-Based Dual-Scale Fusion Convolutional Neural Network for Motor Imagery Brain\u2013Computer Interface"
+  },
+  {
+    "id": "p41",
+    "arxiv_id": null,
+    "doi": "10.1109/tnsre.2022.3149899",
+    "title": "FGANet: fNIRS-Guided Attention Network for Hybrid EEG-fNIRS Brain-Computer Interfaces"
+  },
+  {
+    "id": "p42",
+    "arxiv_id": null,
+    "doi": "10.1016/j.neuroimage.2013.12.006",
+    "title": "Looking for a face in the crowd: Fixation-related potentials in an eye-movement visual search task"
+  },
+  {
+    "id": "p43",
+    "arxiv_id": null,
+    "doi": "10.1109/icassp.2019.8682852",
+    "title": "The CORAL+ Algorithm for Unsupervised Domain Adaptation of PLDA"
+  },
+  {
+    "id": "p44",
+    "arxiv_id": null,
+    "doi": "10.3390/e22010096",
+    "title": "Conditional Adversarial Domain Adaptation Neural Network for Motor Imagery EEG Decoding"
+  },
+  {
+    "id": "p45",
+    "arxiv_id": null,
+    "doi": "10.1109/tpami.2020.2973153",
+    "title": "The Perils and Pitfalls of Block Design for EEG Classification Experiments"
+  },
+  {
+    "id": "p46",
+    "arxiv_id": null,
+    "doi": "10.1109/tnsre.2023.3330911",
+    "title": "Rethinking Delayed Hemodynamic Responses for fNIRS Classification"
+  },
+  {
+    "id": "p47",
+    "arxiv_id": null,
+    "doi": "10.1109/tmm.2021.3124080",
+    "title": "CEAP-360VR: A Continuous Physiological and Behavioral Emotion Annotation Dataset for 360$^\\circ$ VR Videos"
+  },
+  {
+    "id": "p48",
+    "arxiv_id": null,
+    "doi": "10.1016/j.neuroimage.2020.116622",
+    "title": "Distinguishing cognitive effort and working memory load using scale-invariance and alpha suppression in EEG"
+  },
+  {
+    "id": "p49",
+    "arxiv_id": null,
+    "doi": "10.1016/j.neuroimage.2022.118994",
+    "title": "Robust learning from corrupted EEG with dynamic spatial filtering"
+  },
+  {
+    "id": "p50",
+    "arxiv_id": null,
+    "doi": "10.1016/j.neuroimage.2017.10.055",
+    "title": "Midfrontal theta and pupil dilation parametrically track subjective conflict (but also surprise) during intertemporal choice"
+  },
+  {
+    "id": "p51",
+    "arxiv_id": null,
+    "doi": "10.1109/tbme.2020.2971679",
+    "title": "Enhancing fNIRS Analysis Using EEG Rhythmic Signatures: An EEG-Informed fNIRS Analysis Study"
+  },
+  {
+    "id": "p52",
+    "arxiv_id": null,
+    "doi": "10.1109/iww-bci.2019.8737349",
+    "title": "Towards Adaptive Classification using Riemannian Geometry approaches in Brain-Computer Interfaces"
+  },
+  {
+    "id": "p53",
+    "arxiv_id": null,
+    "doi": "10.1109/jbhi.2023.3346205",
+    "title": "Cognitive Load Prediction From Multimodal Physiological Signals Using Multiview Learning"
+  },
+  {
+    "id": "p54",
+    "arxiv_id": null,
+    "doi": "10.1016/j.inffus.2025.103023",
+    "title": "STA-Net: Spatial\u2013temporal alignment network for hybrid EEG-fNIRS decoding"
+  },
+  {
+    "id": "p55",
+    "arxiv_id": null,
+    "doi": "10.1109/rbme.2025.3529363",
+    "title": "Measures and Models of Brain-Heart Interactions"
+  },
+  {
+    "id": "p56",
+    "arxiv_id": null,
+    "doi": "10.1109/jbhi.2025.3527964",
+    "title": "A Multi-Modality Attention Network for Driver Fatigue Detection Based on Frontal EEG, EDA and PPG Signals"
+  },
+  {
+    "id": "p57",
+    "arxiv_id": null,
+    "doi": "10.1016/j.neuroimage.2021.118853",
+    "title": "Neural markers of proactive and reactive cognitive control are altered during walking: A Mobile Brain-Body Imaging (MoBI) study"
+  },
+  {
+    "id": "p58",
+    "arxiv_id": null,
+    "doi": "10.1109/tbme.2022.3204718",
+    "title": "Classification of Working Memory Loads via Assessing Broken Detailed Balance of EEG-FNIRS Neurovascular Coupling Measures"
+  },
+  {
+    "id": "p59",
+    "arxiv_id": null,
+    "doi": "10.1109/tnsre.2023.3330963",
+    "title": "Uncertainty-Aware Denoising Network for Artifact Removal in EEG Signals"
+  },
+  {
+    "id": "p60",
+    "arxiv_id": null,
+    "doi": "10.1016/j.inffus.2023.101955",
+    "title": "Explainability meets uncertainty quantification: Insights from feature-based model fusion on multimodal time series"
+  },
+  {
+    "id": "p61",
+    "arxiv_id": null,
+    "doi": "10.1145/3581783.3612555",
+    "title": "Multimodal Physiological Signals Fusion for Online Emotion Recognition"
+  },
+  {
+    "id": "p62",
+    "arxiv_id": null,
+    "doi": "10.1109/tvcg.2025.3549850",
+    "title": "Predicting and Explaining Cognitive Load, Attention, and Working Memory in Virtual Multitasking"
+  },
+  {
+    "id": "p63",
+    "arxiv_id": null,
+    "doi": "10.1109/iceet53442.2021.9659607",
+    "title": "Transfer Learning for the Riemannian Tangent Space: Applications to Brain-Computer Interfaces"
+  },
+  {
+    "id": "p64",
+    "arxiv_id": null,
+    "doi": "10.48550/arxiv.2411.07249",
+    "title": "SPDIM: Source-Free Unsupervised Conditional and Label Shift Adaptation in EEG"
+  },
+  {
+    "id": "p65",
+    "arxiv_id": null,
+    "doi": "10.1109/tnsre.2024.3355121",
+    "title": "Subject-Specific Modeling of EEG-fNIRS Neurovascular Coupling by Task-Related Tensor Decomposition"
+  },
+  {
+    "id": "p66",
+    "arxiv_id": null,
+    "doi": "10.1609/aaai.v39i2.32134",
+    "title": "Multi-to-Single: Reducing Multimodal Dependency in Emotion Recognition Through Contrastive Learning"
+  },
+  {
+    "id": "p67",
+    "arxiv_id": null,
+    "doi": "10.1016/j.ijhcs.2024.103364",
+    "title": "Ergonomic assessment of mid-air interaction and device-assisted interactions under vibration environments based on task performance, muscle activity and user perceptions"
+  },
+  {
+    "id": "p68",
+    "arxiv_id": null,
+    "doi": "10.1109/tits.2024.3451144",
+    "title": "Quantitative Estimation of Driver Cognitive Workload: A Dual-Stage Learning Approach"
+  },
+  {
+    "id": "p69",
+    "arxiv_id": null,
+    "doi": "10.1109/taffc.2020.2995769",
+    "title": "Multilevel Longitudinal Analysis of Shooting Performance as a Function of Stress and Cardiovascular Responses"
+  },
+  {
+    "id": "p70",
+    "arxiv_id": null,
+    "doi": "10.1109/tnsre.2024.3365197",
+    "title": "Rapid-IAF: Rapid Identification of Individual Alpha Frequency in EEG Data Using Sequential Bayesian Estimation"
+  },
+  {
+    "id": "p71",
+    "arxiv_id": null,
+    "doi": "10.1109/smc52423.2021.9658731",
+    "title": "Inter-Subject Transfer Learning Using Euclidean Alignment and Transfer Component Analysis for Motor Imagery-Based BCI"
+  },
+  {
+    "id": "p72",
+    "arxiv_id": null,
+    "doi": "10.1038/s41467-025-67657-w",
+    "title": "Parietal alpha frequency shapes own-body perception by modulating the temporal integration of bodily signals"
+  },
+  {
+    "id": "p73",
+    "arxiv_id": null,
+    "doi": "10.1371/journal.pone.0076923",
+    "title": "The Synergy between Complex Channel-Specific FIR Filter and Spatial Filter for Single-Trial EEG Classification"
+  },
+  {
+    "id": "p74",
+    "arxiv_id": null,
+    "doi": "10.3390/math10091588",
+    "title": "A Domain Adaptation-Based Method for Classification of Motor Imagery EEG"
+  },
+  {
+    "id": "p75",
+    "arxiv_id": null,
+    "doi": "10.1016/j.aei.2024.102563",
+    "title": "A neuroergonomics model for evaluating nuclear power plants operators\u2019 performance under heat stress driven by ECG time-frequency spectrums and fNIRS prefrontal cortex network: A CNN-GAT fusion model"
+  },
+  {
+    "id": "p76",
+    "arxiv_id": null,
+    "doi": "10.1016/j.cmpb.2026.109251",
+    "title": "Robust multimodal mental workload classification: A cross-physiological condition machine learning approach"
+  },
+  {
+    "id": "p77",
+    "arxiv_id": null,
+    "doi": "10.1109/tvcg.2025.3549581",
+    "title": "Investigating Virtual Reality for Alleviating Human-Computer Interaction Fatigue: A Multimodal Assessment and Comparison with Flat Video"
+  },
+  {
+    "id": "p78",
+    "arxiv_id": null,
+    "doi": "10.1186/s13040-023-00336-y",
+    "title": "Overlapping filter bank convolutional neural network for multisubject multicategory motor imagery brain-computer interface"
+  },
+  {
+    "id": "p79",
+    "arxiv_id": null,
+    "doi": "10.1016/j.bspc.2025.108783",
+    "title": "The impacts of temporal autocorrelations on EEG decoding"
+  },
+  {
+    "id": "p80",
+    "arxiv_id": null,
+    "doi": "10.1145/3746027.3754820",
+    "title": "A Theoretical Proof of Dynamic Multimodal Fusion Exacerbates Modality Greedy"
+  },
+  {
+    "id": "p81",
+    "arxiv_id": null,
+    "doi": "10.1109/icftic54370.2021.9647102",
+    "title": "Correlation Alignment in Filter Bank Riemannian Tangent Space for Motor Imagery Classification"
+  },
+  {
+    "id": "p82",
+    "arxiv_id": null,
+    "doi": "10.1016/j.inffus.2026.104187",
+    "title": "MSTFDN: An EEG-fNIRS multimodal spatial-temporal fusion decoding network for personalized multi-task scenarios"
+  },
+  {
+    "id": "p83",
+    "arxiv_id": null,
+    "doi": "10.1016/j.neunet.2026.109076",
+    "title": "SPD-DANN: An SPD manifold unsupervised domain adaptation method for cross subject motor imagery EEG decoding"
+  },
+  {
+    "id": "p84",
+    "arxiv_id": null,
+    "doi": "10.15680/ijirset.2014.0312047",
+    "title": "Spatial Filter Optimization Using Gaussian Kernel for Single Electro- Encephalo Gram (EEG) Trial Classification"
+  },
+  {
+    "id": "p85",
+    "arxiv_id": null,
+    "doi": "10.1101/2024.12.11.627386",
+    "title": "Classification of Visual Imagery and Imagined Speech EEG based Brain Computer Interfaces using 1D Convolutional Neural Network"
+  },
+  {
+    "id": "p86",
+    "arxiv_id": null,
+    "doi": "10.1049/ic.2008.0691",
+    "title": "Low-energy minimum mean-distance algorithm for wireless sensor networks"
+  },
+  {
+    "id": "p87",
+    "arxiv_id": null,
+    "doi": "10.1109/tnsre.2026.3692911",
+    "title": "Attenuated Task-Related Changes of Heart-Brain Coupling During Cognitive Load in Post-Stroke Cognitive Impairment: An EEG\u2013ECG Maximal Information Coefficient Study"
+  },
+  {
+    "id": "p88",
+    "arxiv_id": null,
+    "doi": "10.5281/zenodo.6522746",
+    "title": "Modified version of the Physionet database \"MIT Normal Sinus Rhythm\" as Machine Learning dataset"
+  },
+  {
+    "id": "p89",
+    "arxiv_id": null,
+    "doi": "10.1109/cyber59472.2023.10256504",
+    "title": "Non-Uniform Filter Banks-based Minimum Distance to Riemannian Mean Classification in Motor Imagery BCI"
+  },
+  {
+    "id": "p90",
+    "arxiv_id": null,
+    "doi": "10.1109/jiot.2026.3701990/mm1",
+    "title": "ASDL-EEG: Asymmetric Spatio\u2013Temporal Representation Learning with Geometric Alignment for Motor Imagery EEG Decoding_supp1-3701990.mp4"
+  },
+  {
+    "id": "p91",
+    "arxiv_id": null,
+    "doi": "10.1088/1742-6596/3366/1/012027",
+    "title": "A DTCWT-based compact two-subband Riemannian tangent-space method for motor imagery EEG classification"
+  },
+  {
+    "id": "p92",
+    "arxiv_id": null,
+    "doi": "10.1016/j.inffus.2026.104729",
+    "title": "CAAL: EEG-guided cross-modal adaptive alignment for learning consistent representations in EEG-fNIRS fusion"
+  },
+  {
+    "id": "p93",
+    "arxiv_id": null,
+    "doi": "10.1145/3767308.3835554",
+    "title": "True Consensus from Subtleties - Detecting Cognitive Synchrony in Two-person Interactions Based on Multimodal Physiological and Behavioral Signals"
+  },
+  {
+    "id": "p94",
+    "arxiv_id": null,
+    "doi": "10.1145/3767308.3836589",
+    "title": "AFE: Fusing fMRI\u2013EEG from a Neurovascular Coupling Perspective for Neurological Disease Diagnosis"
+  }
+]

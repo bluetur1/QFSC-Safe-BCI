@@ -1,0 +1,443 @@
+{
+  "main_comparison": {
+    "Behavioral_Staircase_WorkI": {
+      "flow_residence_mean": 0.1424,
+      "flow_residence_std": 0.0968,
+      "neural_efficiency_mean": -0.202,
+      "oscillation_rate_mean": 0.4536,
+      "false_escalation_rate_mean": 0.0995,
+      "end_fatigue_mean": 0.9445,
+      "per_subject_flow": [
+        0.1875,
+        0.1458,
+        0.0208,
+        0.0,
+        0.25,
+        0.375,
+        0.0,
+        0.1667,
+        0.1875,
+        0.1875,
+        0.125,
+        0.125,
+        0.0833,
+        0.0,
+        0.125,
+        0.25,
+        0.125,
+        0.2083
+      ]
+    },
+    "Instant_Neural_Unshielded": {
+      "flow_residence_mean": 0.5613,
+      "flow_residence_std": 0.2109,
+      "neural_efficiency_mean": 0.0992,
+      "oscillation_rate_mean": 0.0389,
+      "false_escalation_rate_mean": 0.1528,
+      "end_fatigue_mean": 0.8413,
+      "per_subject_flow": [
+        0.8542,
+        0.75,
+        0.5417,
+        0.7917,
+        0.6667,
+        0.4375,
+        0.1667,
+        0.6042,
+        0.6042,
+        0.6458,
+        0.8542,
+        0.6458,
+        0.3958,
+        0.2292,
+        0.5,
+        0.7917,
+        0.4167,
+        0.2083
+      ]
+    },
+    "v1_Rule_Unshielded": {
+      "flow_residence_mean": 0.8831,
+      "flow_residence_std": 0.1537,
+      "neural_efficiency_mean": 0.2198,
+      "oscillation_rate_mean": 0.0915,
+      "false_escalation_rate_mean": 0.1111,
+      "end_fatigue_mean": 0.5656,
+      "per_subject_flow": [
+        0.8333,
+        0.9792,
+        1.0,
+        0.9792,
+        1.0,
+        0.6875,
+        0.5417,
+        0.9792,
+        0.9583,
+        0.9792,
+        1.0,
+        1.0,
+        0.5625,
+        0.8333,
+        0.875,
+        1.0,
+        1.0,
+        0.6875
+      ]
+    },
+    "v1_Rule_3LockShield": {
+      "flow_residence_mean": 0.9062,
+      "flow_residence_std": 0.1336,
+      "neural_efficiency_mean": 0.2335,
+      "oscillation_rate_mean": 0.059,
+      "false_escalation_rate_mean": 0.0,
+      "end_fatigue_mean": 0.5731,
+      "per_subject_flow": [
+        0.9583,
+        0.9583,
+        0.9792,
+        0.9792,
+        1.0,
+        0.8958,
+        0.5417,
+        0.9583,
+        0.9583,
+        0.9792,
+        1.0,
+        1.0,
+        0.6042,
+        0.75,
+        0.875,
+        1.0,
+        1.0,
+        0.875
+      ]
+    },
+    "Offline_DQN_Unshielded": {
+      "flow_residence_mean": 0.7604,
+      "flow_residence_std": 0.1567,
+      "neural_efficiency_mean": 0.2966,
+      "oscillation_rate_mean": 0.4804,
+      "false_escalation_rate_mean": 0.2986,
+      "end_fatigue_mean": 0.1865,
+      "per_subject_flow": [
+        0.5417,
+        0.7917,
+        0.9583,
+        0.8333,
+        0.9792,
+        0.8333,
+        0.6458,
+        0.6875,
+        0.8125,
+        0.4583,
+        0.7292,
+        0.8958,
+        0.4583,
+        0.7708,
+        0.7917,
+        0.6667,
+        0.8333,
+        1.0
+      ]
+    },
+    "Offline_DQN_3LockShield": {
+      "flow_residence_mean": 0.7118,
+      "flow_residence_std": 0.2144,
+      "neural_efficiency_mean": 0.3481,
+      "oscillation_rate_mean": 0.2321,
+      "false_escalation_rate_mean": 0.0,
+      "end_fatigue_mean": 0.1495,
+      "per_subject_flow": [
+        0.2708,
+        0.625,
+        0.8542,
+        0.9583,
+        0.75,
+        0.4792,
+        0.9583,
+        0.7917,
+        0.7292,
+        0.4167,
+        0.875,
+        0.875,
+        0.3125,
+        0.8125,
+        0.9167,
+        0.6667,
+        0.5833,
+        0.9375
+      ]
+    },
+    "v2_UncertCQL_Unshielded": {
+      "flow_residence_mean": 0.875,
+      "flow_residence_std": 0.1223,
+      "neural_efficiency_mean": 0.2977,
+      "oscillation_rate_mean": 0.2645,
+      "false_escalation_rate_mean": 0.0463,
+      "end_fatigue_mean": 0.4009,
+      "per_subject_flow": [
+        0.8333,
+        1.0,
+        1.0,
+        0.9375,
+        0.9583,
+        0.8333,
+        0.7708,
+        1.0,
+        0.8125,
+        0.6458,
+        1.0,
+        0.9792,
+        0.625,
+        0.8333,
+        0.7083,
+        0.8542,
+        0.9792,
+        0.9792
+      ]
+    },
+    "v2_UncertCQL_3LockShield_Ours": {
+      "flow_residence_mean": 0.8808,
+      "flow_residence_std": 0.1102,
+      "neural_efficiency_mean": 0.2893,
+      "oscillation_rate_mean": 0.2531,
+      "false_escalation_rate_mean": 0.0,
+      "end_fatigue_mean": 0.421,
+      "per_subject_flow": [
+        0.8333,
+        1.0,
+        1.0,
+        0.9375,
+        0.9375,
+        0.875,
+        0.7708,
+        1.0,
+        0.8542,
+        0.75,
+        1.0,
+        0.9792,
+        0.625,
+        0.8125,
+        0.7083,
+        0.8542,
+        0.9375,
+        0.9792
+      ]
+    },
+    "Yoked_Replay_CondC": {
+      "flow_residence_mean": 0.5359,
+      "flow_residence_std": 0.3558,
+      "neural_efficiency_mean": 0.2688,
+      "oscillation_rate_mean": 0.2531,
+      "false_escalation_rate_mean": 0.0741,
+      "end_fatigue_mean": 0.4219,
+      "per_subject_flow": [
+        0.875,
+        0.5625,
+        0.875,
+        0.1042,
+        0.7708,
+        0.6667,
+        0.7917,
+        1.0,
+        0.0625,
+        0.0417,
+        1.0,
+        0.5625,
+        0.0208,
+        0.7083,
+        0.1667,
+        0.9792,
+        0.1667,
+        0.2917
+      ]
+    }
+  },
+  "wilcoxon_holm_vs_ours_flow": {
+    "Behavioral_Staircase_WorkI": {
+      "mean_diff": 0.7384,
+      "cohen_dz": 5.1461,
+      "p_raw": 0.000196,
+      "p_holm": 0.001566
+    },
+    "Instant_Neural_Unshielded": {
+      "mean_diff": 0.3194,
+      "cohen_dz": 1.5155,
+      "p_raw": 0.000232,
+      "p_holm": 0.001627
+    },
+    "v1_Rule_Unshielded": {
+      "mean_diff": -0.0023,
+      "cohen_dz": -0.0174,
+      "p_raw": 0.585379,
+      "p_holm": 1.0
+    },
+    "v1_Rule_3LockShield": {
+      "mean_diff": -0.0255,
+      "cohen_dz": -0.2357,
+      "p_raw": 0.294894,
+      "p_holm": 0.884682
+    },
+    "Offline_DQN_Unshielded": {
+      "mean_diff": 0.1204,
+      "cohen_dz": 0.9987,
+      "p_raw": 0.001435,
+      "p_holm": 0.008611
+    },
+    "Offline_DQN_3LockShield": {
+      "mean_diff": 0.169,
+      "cohen_dz": 0.8377,
+      "p_raw": 0.006898,
+      "p_holm": 0.027592
+    },
+    "v2_UncertCQL_Unshielded": {
+      "mean_diff": 0.0058,
+      "cohen_dz": 0.1869,
+      "p_raw": 0.874478,
+      "p_holm": 1.0
+    },
+    "Yoked_Replay_CondC": {
+      "mean_diff": 0.3449,
+      "cohen_dz": 1.0351,
+      "p_raw": 0.002133,
+      "p_holm": 0.010666
+    }
+  },
+  "lag_misspecification_sweep": {
+    "1": {
+      "Behavioral_Staircase_WorkI": {
+        "flow_residence": 0.1759,
+        "oscillation_rate": 0.5041,
+        "false_escalation_rate": 0.081
+      },
+      "Instant_Neural_Unshielded": {
+        "flow_residence": 0.5255,
+        "oscillation_rate": 0.0185,
+        "false_escalation_rate": 0.1898
+      },
+      "v1_Rule_3LockShield": {
+        "flow_residence": 0.89,
+        "oscillation_rate": 0.1284,
+        "false_escalation_rate": 0.0
+      },
+      "Offline_DQN_3LockShield": {
+        "flow_residence": 0.7234,
+        "oscillation_rate": 0.2388,
+        "false_escalation_rate": 0.0
+      },
+      "v2_UncertCQL_3LockShield_Ours": {
+        "flow_residence": 0.8843,
+        "oscillation_rate": 0.2489,
+        "false_escalation_rate": 0.0
+      }
+    },
+    "2": {
+      "Behavioral_Staircase_WorkI": {
+        "flow_residence": 0.1748,
+        "oscillation_rate": 0.4655,
+        "false_escalation_rate": 0.0741
+      },
+      "Instant_Neural_Unshielded": {
+        "flow_residence": 0.5278,
+        "oscillation_rate": 0.0159,
+        "false_escalation_rate": 0.0949
+      },
+      "v1_Rule_3LockShield": {
+        "flow_residence": 0.8993,
+        "oscillation_rate": 0.1731,
+        "false_escalation_rate": 0.0
+      },
+      "Offline_DQN_3LockShield": {
+        "flow_residence": 0.765,
+        "oscillation_rate": 0.2283,
+        "false_escalation_rate": 0.0
+      },
+      "v2_UncertCQL_3LockShield_Ours": {
+        "flow_residence": 0.875,
+        "oscillation_rate": 0.265,
+        "false_escalation_rate": 0.0
+      }
+    },
+    "3": {
+      "Behavioral_Staircase_WorkI": {
+        "flow_residence": 0.1169,
+        "oscillation_rate": 0.4549,
+        "false_escalation_rate": 0.0602
+      },
+      "Instant_Neural_Unshielded": {
+        "flow_residence": 0.5394,
+        "oscillation_rate": 0.0249,
+        "false_escalation_rate": 0.1458
+      },
+      "v1_Rule_3LockShield": {
+        "flow_residence": 0.8981,
+        "oscillation_rate": 0.1173,
+        "false_escalation_rate": 0.0
+      },
+      "Offline_DQN_3LockShield": {
+        "flow_residence": 0.7963,
+        "oscillation_rate": 0.2035,
+        "false_escalation_rate": 0.0
+      },
+      "v2_UncertCQL_3LockShield_Ours": {
+        "flow_residence": 0.9028,
+        "oscillation_rate": 0.2329,
+        "false_escalation_rate": 0.0
+      }
+    },
+    "4": {
+      "Behavioral_Staircase_WorkI": {
+        "flow_residence": 0.1875,
+        "oscillation_rate": 0.4576,
+        "false_escalation_rate": 0.1551
+      },
+      "Instant_Neural_Unshielded": {
+        "flow_residence": 0.4734,
+        "oscillation_rate": 0.0331,
+        "false_escalation_rate": 0.0671
+      },
+      "v1_Rule_3LockShield": {
+        "flow_residence": 0.8553,
+        "oscillation_rate": 0.1183,
+        "false_escalation_rate": 0.0
+      },
+      "Offline_DQN_3LockShield": {
+        "flow_residence": 0.765,
+        "oscillation_rate": 0.2651,
+        "false_escalation_rate": 0.0
+      },
+      "v2_UncertCQL_3LockShield_Ours": {
+        "flow_residence": 0.8981,
+        "oscillation_rate": 0.2232,
+        "false_escalation_rate": 0.0
+      }
+    },
+    "5": {
+      "Behavioral_Staircase_WorkI": {
+        "flow_residence": 0.1597,
+        "oscillation_rate": 0.4562,
+        "false_escalation_rate": 0.088
+      },
+      "Instant_Neural_Unshielded": {
+        "flow_residence": 0.5741,
+        "oscillation_rate": 0.0139,
+        "false_escalation_rate": 0.1551
+      },
+      "v1_Rule_3LockShield": {
+        "flow_residence": 0.9016,
+        "oscillation_rate": 0.1598,
+        "false_escalation_rate": 0.0
+      },
+      "Offline_DQN_3LockShield": {
+        "flow_residence": 0.7604,
+        "oscillation_rate": 0.2182,
+        "false_escalation_rate": 0.0
+      },
+      "v2_UncertCQL_3LockShield_Ours": {
+        "flow_residence": 0.8935,
+        "oscillation_rate": 0.2456,
+        "false_escalation_rate": 0.0
+      }
+    }
+  }
+}

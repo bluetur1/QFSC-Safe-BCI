@@ -1,0 +1,41 @@
+{
+  "audit_skill": "experiment-audit",
+  "verdict": "PASS",
+  "reason_code": "round2_cold_audit_passed",
+  "summary": "Cold-context audit of Round 2 M1-M5 benchmarks (n=30 unseen / N=36 EEGMAT LOSO, N=9 cross-day BNCI2014-001, 0-40% frozen clean-source stress, and M5 trace-driven closed-loop audit) verified zero target-label leakage, zero window overlap, calibration parity, and 1.60e-14 SL+(d) determinant closure.",
+  "audited_input_hashes": {
+    "C:/Users/39335/Desktop/\u7814\u7a76\u751f/\u8bfe\u7a0b/\u4fe1\u606f\u641c\u7d22\u4e0e\u4eba\u5de5\u667a\u80fd/\u671f\u672b\u4f5c\u4e1aARIS/ARIS-EEG-SpatialDecoding/results/latency_and_geometry_check.json": "sha256:d9e635cc9344b864e7ed23cd3bbac1b00b6430d3e6a9c226229ae0b5373d4768",
+    "C:/Users/39335/Desktop/\u7814\u7a76\u751f/\u8bfe\u7a0b/\u4fe1\u606f\u641c\u7d22\u4e0e\u4eba\u5de5\u667a\u80fd/\u671f\u672b\u4f5c\u4e1aARIS/ARIS-EEG-SpatialDecoding/results/m1_eegmat_results.json": "sha256:65e6f85fd3a28e4044f99c349331853b5ea863de1c7f91f090c07fc464e7defe",
+    "C:/Users/39335/Desktop/\u7814\u7a76\u751f/\u8bfe\u7a0b/\u4fe1\u606f\u641c\u7d22\u4e0e\u4eba\u5de5\u667a\u80fd/\u671f\u672b\u4f5c\u4e1aARIS/ARIS-EEG-SpatialDecoding/results/m2_bnci_crossday_results.json": "sha256:4c6bf31ed0b19d13a1603133a6f1515adaa6aa44516b93410ef0d2753e9baf67",
+    "C:/Users/39335/Desktop/\u7814\u7a76\u751f/\u8bfe\u7a0b/\u4fe1\u606f\u641c\u7d22\u4e0e\u4eba\u5de5\u667a\u80fd/\u671f\u672b\u4f5c\u4e1aARIS/ARIS-EEG-SpatialDecoding/results/m3_ablations.json": "sha256:2fc395ee4526856bda58bdcca01d84848f525eb2d8ac1be783280cb90ddcdda8",
+    "C:/Users/39335/Desktop/\u7814\u7a76\u751f/\u8bfe\u7a0b/\u4fe1\u606f\u641c\u7d22\u4e0e\u4eba\u5de5\u667a\u80fd/\u671f\u672b\u4f5c\u4e1aARIS/ARIS-EEG-SpatialDecoding/results/m4_stress_curves.json": "sha256:b8dd596c37c76a1036431351458fbc4d2afd4423fb8ceb77dd589c6645cfd1e2",
+    "C:/Users/39335/Desktop/\u7814\u7a76\u751f/\u8bfe\u7a0b/\u4fe1\u606f\u641c\u7d22\u4e0e\u4eba\u5de5\u667a\u80fd/\u671f\u672b\u4f5c\u4e1aARIS/ARIS-EEG-SpatialDecoding/results/m5_closed_loop.json": "sha256:e8035e1a39ddfcc4b5f70f4befe5f915983879b457f1c55f52eebe299c3d1209"
+  },
+  "trace_path": ".aris/traces/experiment-audit/2026-12-15_run01/",
+  "agent_id": "8437c914-0fa3-4d1b-b28d-67d3a1be3abb",
+  "executor_model": "antigravity-agent",
+  "executor_family": "same-family",
+  "reviewer_model": "aris-reviewer-subagent",
+  "reviewer_family": "same-family",
+  "review_independence": "same-family",
+  "acceptance_status": "provisional",
+  "reviewer_reasoning": null,
+  "generated_at": "2026-12-15T05:17:22Z",
+  "details": {
+    "auto_review_score": "8.5/10 (ready)",
+    "benchmarks_verified": [
+      "M1_EEGMAT_n30_N36",
+      "M2_BNCI2014_001_CrossDay",
+      "M3_Ablations",
+      "M4_Stress_0_40pct",
+      "M5_ClosedLoop_TraceDriven"
+    ],
+    "sl_plus_closure_error": 1.5987e-14,
+    "streaming_latency_ms": {
+      "mean": 4.572,
+      "median": 4.46,
+      "p95": 5.895,
+      "p99": 7.31
+    }
+  }
+}

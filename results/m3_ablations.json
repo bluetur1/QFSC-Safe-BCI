@@ -1,0 +1,102 @@
+{
+  "clean": {
+    "1_Full_QFSC_Safe_Ours": {
+      "acc_mean": 0.87,
+      "macro_f1_mean": 0.8551,
+      "auroc_mean": 0.904,
+      "ece_mean": 0.2412
+    },
+    "2_wo_SLPlus_ScaleShape_BroadbandEA": {
+      "acc_mean": 0.8617,
+      "macro_f1_mean": 0.8392,
+      "auroc_mean": 0.9047,
+      "ece_mean": 0.2454
+    },
+    "3_wo_RestingCalibration_Uncalibrated": {
+      "acc_mean": 0.8,
+      "macro_f1_mean": 0.7785,
+      "auroc_mean": 0.8877,
+      "ece_mean": 0.2291
+    },
+    "4_wo_IAF_FixedBands": {
+      "acc_mean": 0.8767,
+      "macro_f1_mean": 0.8617,
+      "auroc_mean": 0.911,
+      "ece_mean": 0.2309
+    },
+    "5_FastEEG_Only_wo_SlowCardiacBHC": {
+      "acc_mean": 0.7167,
+      "macro_f1_mean": 0.684,
+      "auroc_mean": 0.812,
+      "ece_mean": 0.2289
+    },
+    "6_SlowCardiac_Only_wo_FastEEG": {
+      "acc_mean": 0.8483,
+      "macro_f1_mean": 0.8243,
+      "auroc_mean": 0.9117,
+      "ece_mean": 0.182
+    },
+    "7_StaticEqualLateFusion_wo_SQIGate": {
+      "acc_mean": 0.8267,
+      "macro_f1_mean": 0.8082,
+      "auroc_mean": 0.9007,
+      "ece_mean": 0.1933
+    },
+    "8_SingleElectrode_Fz_wo_MultiChROI": {
+      "acc_mean": 0.6067,
+      "macro_f1_mean": 0.5361,
+      "auroc_mean": 0.6833,
+      "ece_mean": 0.1933
+    }
+  },
+  "stress_30pct": {
+    "1_Full_QFSC_Safe_Ours": {
+      "acc_mean": 0.8567,
+      "macro_f1_mean": 0.8471,
+      "auroc_mean": 0.8963,
+      "ece_mean": 0.2245
+    },
+    "2_wo_SLPlus_ScaleShape_BroadbandEA": {
+      "acc_mean": 0.8467,
+      "macro_f1_mean": 0.8317,
+      "auroc_mean": 0.8987,
+      "ece_mean": 0.2296
+    },
+    "3_wo_RestingCalibration_Uncalibrated": {
+      "acc_mean": 0.7967,
+      "macro_f1_mean": 0.7769,
+      "auroc_mean": 0.8937,
+      "ece_mean": 0.2294
+    },
+    "4_wo_IAF_FixedBands": {
+      "acc_mean": 0.8617,
+      "macro_f1_mean": 0.8497,
+      "auroc_mean": 0.9037,
+      "ece_mean": 0.223
+    },
+    "5_FastEEG_Only_wo_SlowCardiacBHC": {
+      "acc_mean": 0.69,
+      "macro_f1_mean": 0.6685,
+      "auroc_mean": 0.7737,
+      "ece_mean": 0.2394
+    },
+    "6_SlowCardiac_Only_wo_FastEEG": {
+      "acc_mean": 0.835,
+      "macro_f1_mean": 0.8111,
+      "auroc_mean": 0.913,
+      "ece_mean": 0.1802
+    },
+    "7_StaticEqualLateFusion_wo_SQIGate": {
+      "acc_mean": 0.805,
+      "macro_f1_mean": 0.7913,
+      "auroc_mean": 0.8787,
+      "ece_mean": 0.2078
+    },
+    "8_SingleElectrode_Fz_wo_MultiChROI": {
+      "acc_mean": 0.6067,
+      "macro_f1_mean": 0.5367,
+      "auroc_mean": 0.6803,
+      "ece_mean": 0.1924
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "run_id": "eeg-spatial-20261214",
+  "executor_model": "gemini-4-carbon-high",
+  "executor_family": "google",
+  "policy": {
+    "provisional_advances": false
+  },
+  "created": "2026-12-14T02:27:49Z",
+  "updated": "2026-12-15T05:18:46Z",
+  "gates": {},
+  "phases": [
+    {
+      "phase": "idea-discovery",
+      "status": "done",
+      "artifact": "idea-stage/IDEA_REPORT.md",
+      "verdict_id": null,
+      "reviewer": null,
+      "reviewer_family": null,
+      "review_independence": null,
+      "acceptance_status": null,
+      "executor_model": "gemini-4-carbon-high",
+      "executor_family": "google",
+      "updated": "2026-12-14T08:18:08Z"
+    },
+    {
+      "phase": "experiment-bridge",
+      "status": "accepted",
+      "artifact": "results/m1_eegmat_results.json",
+      "verdict_id": "deterministic:m1-m5-completed",
+      "reviewer": "deterministic:experiment-bridge",
+      "reviewer_family": "deterministic",
+      "review_independence": "deterministic",
+      "acceptance_status": "accepted",
+      "executor_model": "gemini-4-carbon-high",
+      "executor_family": "google",
+      "updated": "2026-12-14T09:30:05Z"
+    },
+    {
+      "phase": "auto-review-loop",
+      "status": "done",
+      "artifact": "REVIEW_STATE.json",
+      "verdict_id": null,
+      "reviewer": null,
+      "reviewer_family": null,
+      "review_independence": null,
+      "acceptance_status": null,
+      "executor_model": "gemini-4-carbon-high",
+      "executor_family": "google",
+      "updated": "2026-12-14T16:20:15Z"
+    },
+    {
+      "phase": "summary",
+      "status": "accepted",
+      "artifact": "NARRATIVE_REPORT.md",
+      "verdict_id": "deterministic:narrative-report-written",
+      "reviewer": "deterministic:summary",
+      "reviewer_family": "deterministic",
+      "review_independence": "deterministic",
+      "acceptance_status": "accepted",
+      "executor_model": "gemini-4-carbon-high",
+      "executor_family": "google",
+      "updated": "2026-12-14T16:20:15Z"
+    },
+    {
+      "phase": "paper-writing",
+      "status": "done",
+      "artifact": "paper/main.pdf",
+      "verdict_id": null,
+      "reviewer": null,
+      "reviewer_family": null,
+      "review_independence": null,
+      "acceptance_status": null,
+      "executor_model": "gemini-4-carbon-high",
+      "executor_family": "google",
+      "updated": "2026-12-15T05:18:46Z"
+    }
+  ]
+}
